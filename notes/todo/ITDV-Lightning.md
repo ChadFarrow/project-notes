@@ -6,3 +6,5 @@
   - [ ] Computer: Make the BoostBot token in a Terminal window (step 1). It goes into the Keychain as `shared/itdv-boostbot-webhook-token`, and into Vercel as `BOOSTBOT_WEBHOOK_TOKEN` (Production, Sensitive).
   - [ ] Computer: Deploy BoostBot on the Ubuntu server (step 2; the commands are in ChadFarrow/Helipad-to-Nostr-BoostBot#26). Check that the dashboard's Access field "Helipad webhook token" has a token: forwarding stays off without it. If it is blank, put a new token in the Helipad trigger's "Auth token" first, then in that field. Then fill in Forward streams on its dashboard.
   - [ ] Computer: In your Helipad, tick Stream and Auto on the trigger that sends to BoostBot, and turn on payment metadata fetching (step 3).
+
+- [ ] Before merge: Review and merge #26 (review gate: checks.sh, PR CI, review routes). An agent may not merge it: checks.sh, the CI workflow, the routes and the new tsx devDependency are on the approver's escalate list. CI and the Vercel preview pass. The merge deploys main with no app code change.
