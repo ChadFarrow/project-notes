@@ -1,1 +1,0 @@
-- [ ] Before merge: #24: Review and merge the review gate (`checks.sh`, the PR check `checks.yml` and the `review-routes` block). The agent does not merge it: these files are on the approver's escalate list. CI passed; the daily playlist job is unchanged.
