@@ -16,9 +16,6 @@
   - [ ] Computer: decide how playlists get into Podcast Index on their own (your words, 2026-11-22: "leave all of that like it is for now, until I come up with a solution"). Ideas: ask the Podcast Index team, a key with write permission, or musicindex (InTheMorning/musicindex-studio). Two keyless `hub/pubnotify` calls for a new playlist answered 200 and added nothing in 34 minutes (2026-11-23); the add form added it at once. Until then you add each playlist by hand from /admin, "Not in Podcast Index" (#667). docs/feeds.md has the details
   - [ ] Computer: when the playlist maker launches on the live sites, put `GITHUB_ARCHIVE_TOKEN` on Production of both Vercel projects (`boostmebitch` and `boostmebuddy`) and redeploy both. Beta has it since 2026-11-22. Your token is named "Boost Me Buddy playlist copy"; only you have its value, so use it again or make a new one
 
-- [ ] After merge: #667 each PUBLISH and SAVE announces the playlist to Podcast Index with no button (two keyless `hub/pubnotify`, the podping, then a lookup of the PI id). It is on main and on beta
-  - [ ] Computer: add the 3 columns and 1 index of #667 to the playlist database. In a Terminal window, run `node ~/Vibe/agent-dispatcher/handoffs/bmb-community-schema.mjs`. Paste the `COMMUNITY_DB_URL` (the input is hidden). It checks that the database holds the playlists that beta lists, shows the plan, and changes nothing until you type `y`. Beta and production use the same database, so one run covers both. Vercel did not give the value back to Claude (type sensitive), so Claude could not run it. Until it runs, beta sends no pubnotify and no podping
-
 - [ ] In development: check the Goal draft and answer the questions under "To plan" in the boostmebitch roadmap (`roadmaps/boostmebitch.md`, in the `roadmaps` folder of the vault). Write the answers in the roadmap, or tell Claude
 
 
