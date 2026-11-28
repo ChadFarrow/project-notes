@@ -35,8 +35,9 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (10)
+### Pull requests (11)
 
+- [#725 fix(player): the Android session keeper plays its silence at 48 kHz stereo](https://github.com/ChadFarrow/boostmebitch/pull/725) — opened 2026-11-28 · checks failing · by ReedBTC
 - [#723 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/723) — opened 2026-11-28 · draft
 - [#716 \[Libre stack L5/5\] Sign out & remove the Libre wallet from this device](https://github.com/ChadFarrow/boostmebitch/pull/716) — opened 2026-11-28 · draft
 - [#715 \[Libre stack L4/5\] Libre in the wallet screens: one live-WebLN answer, labels, the approval sheet](https://github.com/ChadFarrow/boostmebitch/pull/715) — opened 2026-11-28 · draft
