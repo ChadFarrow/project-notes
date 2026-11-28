@@ -22,6 +22,10 @@ A user-friendly Nostr client for exploring relay feeds
 
 - **Repo:** [ChadFarrow/jumble](https://github.com/ChadFarrow/jumble) · TypeScript · fork of CodyTseng/jumble
 
+### Pull requests (1)
+
+- [#8 feat(fork): review gate — checks.sh, fork-checks CI, review routes](https://github.com/ChadFarrow/jumble/pull/8) — opened 2026-11-28 · checks pending
+
 ### Branches with no open PR (17)
 
 - [`beta`](https://github.com/ChadFarrow/jumble/tree/beta)
