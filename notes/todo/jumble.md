@@ -1,0 +1,1 @@
+- [ ] Before merge: #8: Merge the review gate for this fork: `checks.sh`, the Fork checks CI job and the review routes. They are on the approver's escalate list, so the merge is yours. `checks.sh` passes on the Mac mini and in CI.
