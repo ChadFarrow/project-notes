@@ -1,3 +1,1 @@
 - [ ] In development: decide how StableKraft moves past Next 15.5.28 (#318). Next 15.5.29 strips `Content-Encoding` from route responses, so route-level gzip stops working. Options: a new way to compress the catalog JSON (agent work), or raw JSON (about 10 times the egress on the catalog routes). Either path also needs a Safari audio check, because 15.5.29 sends audio range responses without `Content-Length`
-
-- [ ] Before merge: review and merge #325, the review gate (checks.sh, CI runs it, the review routes). Its checks.sh, CI and routes are on the approver escalate list, so Chad merges it. It changes no app code
