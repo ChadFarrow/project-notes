@@ -53,10 +53,6 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
 
-### Opened elsewhere for this project (1)
-
-- [vibe-kit](vibe-kit.md) — 1 PR · private repo, counts only
-
 ### Branches with no open PR (5)
 
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
