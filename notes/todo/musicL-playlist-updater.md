@@ -1,1 +1,1 @@
-- [ ] In development: decide whether `'` may also pass in a feed URL (`checks.sh` config step, after #26). It is legal in a URL, and it stays refused for now
+- [ ] Before merge: merge #27 (`'` passes the `checks.sh` config step, as `&` does). `checks.sh` is on the escalate list, and the gate runs the copy on `main`, so it cannot test this change. CI passes
