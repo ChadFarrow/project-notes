@@ -35,8 +35,9 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (9)
+### Pull requests (10)
 
+- [#728 fix(review-gate): checks.sh blocks DNS too, and a net step proves it](https://github.com/ChadFarrow/boostmebitch/pull/728) — opened 2026-11-29 · checks pending
 - [#716 \[Libre stack L5/5\] Sign out & remove the Libre wallet from this device](https://github.com/ChadFarrow/boostmebitch/pull/716) — opened 2026-11-28 · draft
 - [#715 \[Libre stack L4/5\] Libre in the wallet screens: one live-WebLN answer, labels, the approval sheet](https://github.com/ChadFarrow/boostmebitch/pull/715) — opened 2026-11-28 · draft
 - [#714 \[Libre stack L3/5\] Streaming never waits on the Libre wallet's approval](https://github.com/ChadFarrow/boostmebitch/pull/714) — opened 2026-11-28 · draft
