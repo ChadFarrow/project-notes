@@ -1,0 +1,1 @@
+- [ ] Before merge: #26 merge it yourself. It changes `checks.sh` and the approver's escalate list (daily-job code merges on APPROVE; `&` passes the config step), so the gate cannot approve it. CI passes. Decide too whether `'` may also pass in a feed URL (it stays refused)
