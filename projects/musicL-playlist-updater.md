@@ -27,7 +27,5 @@ Playlist updater tool
 - **Repo:** [ChadFarrow/musicL-playlist-updater](https://github.com/ChadFarrow/musicL-playlist-updater) · JavaScript
 - **Uses:** [msp-podping-service](msp-podping-service.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work)
 
-### Pull requests (1)
-
-- [#25 Escape every value the musicL generator writes](https://github.com/ChadFarrow/musicL-playlist-updater/pull/25) — opened 2026-11-28
+_No open work._
 <!-- AUTO:END -->
