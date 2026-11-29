@@ -1,1 +1,0 @@
-- [ ] Before merge: merge #27 (`'` passes the `checks.sh` config step, as `&` does). `checks.sh` is on the escalate list, and the gate runs the copy on `main`, so it cannot test this change. CI passes
