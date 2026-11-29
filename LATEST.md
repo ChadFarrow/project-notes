@@ -1,4 +1,4 @@
-# Dashboard — 2026-11-29 18:24 UTC
+# Dashboard — 2026-11-29 18:51 UTC
 
 33 open PRs · 13 open issues · 143 branches with no PR · 45 tracked repos (13 not tracked)
 
@@ -14,7 +14,7 @@
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#736 Spark wallet compatibility with OnlyBoosts: keep the "don't restore" mark on Nostr](https://github.com/ChadFarrow/boostmebitch/issues/736) — opened 5 hours ago · by ReedBTC
+- [#736 Spark wallet compatibility with OnlyBoosts: keep the "don't restore" mark on Nostr](https://github.com/ChadFarrow/boostmebitch/issues/736) — opened 6 hours ago · by ReedBTC
 - [#708 Moved feeds: \`podcasts/byguid\` can return a stale duplicate entry](https://github.com/ChadFarrow/boostmebitch/issues/708) — opened 2 days ago · by ReedBTC
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 21 days ago · 4 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 58 days ago · 1 comment
@@ -100,8 +100,8 @@
 - PR [#716 \[Libre stack L5/5\] Sign out & remove the Libre wallet from this device](https://github.com/ChadFarrow/boostmebitch/pull/716) — opened 1 day ago · draft
 - PR [#715 \[Libre stack L4/5\] Libre in the wallet screens: one live-WebLN answer, labels, the approval sheet](https://github.com/ChadFarrow/boostmebitch/pull/715) — opened 1 day ago · draft
 - PR [#711 \[Libre stack L1/5\] A WebLN payment Libre says is still in flight is ?, not ✗](https://github.com/ChadFarrow/boostmebitch/pull/711) — opened 1 day ago · draft
-- PR [#120 Add Libre Wallet as an in-page roaming rail (wallet-embed) — EXPERIMENTAL, do not merge yet](https://github.com/ChadFarrow/boostmebitch/pull/120) — opened 4 months ago · draft
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 9 days ago · draft
+- PR [#120 Add Libre Wallet as an in-page roaming rail (wallet-embed) — EXPERIMENTAL, do not merge yet](https://github.com/ChadFarrow/boostmebitch/pull/120) — opened 4 months ago · draft · merge conflict
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 9 days ago · draft · merge conflict
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`fix/note-no-show-fallback-link`](https://github.com/ChadFarrow/boostmebitch/tree/fix/note-no-show-fallback-link) — no PR
