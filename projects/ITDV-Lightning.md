@@ -29,5 +29,5 @@ Lightning implementation for ITDV
 
 ### Pull requests (1)
 
-- [#27 Helipad docs: no NEXT\_PUBLIC\_ site nsec; match the webhook code](https://github.com/ChadFarrow/ITDV-Lightning/pull/27) — opened 2026-11-29 · checks pending
+- [#27 Helipad docs: no NEXT\_PUBLIC\_ site nsec; match the webhook code](https://github.com/ChadFarrow/ITDV-Lightning/pull/27) — opened 2026-11-29
 <!-- AUTO:END -->
