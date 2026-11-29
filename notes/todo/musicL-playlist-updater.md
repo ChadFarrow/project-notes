@@ -1,2 +1,1 @@
-- [ ] Before merge: #26 merge it yourself. It changes `checks.sh` and the approver's escalate list (daily-job code merges on APPROVE; `&` passes the config step), so the gate cannot approve it. CI passes
-    - [ ] In development: decide whether `'` may also pass in a feed URL. It is legal in a URL, and it stays refused for now
+- [ ] In development: decide whether `'` may also pass in a feed URL (`checks.sh` config step, after #26). It is legal in a URL, and it stays refused for now
