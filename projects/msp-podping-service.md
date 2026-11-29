@@ -26,7 +26,5 @@ Podping notification service for MSP-2.0 — notifies subscribers when podcast/m
 - **Repo:** [ChadFarrow/msp-podping-service](https://github.com/ChadFarrow/msp-podping-service) · TypeScript
 - **Used by:** [MSP-2.0](MSP-2.0.md), [MSP-2.0-Desktop-App](MSP-2.0-Desktop-App.md), [musicL-playlist-updater](musicL-playlist-updater.md), [podcast-index-notify](podcast-index-notify.md), [stablekraft-app](stablekraft-app.md)
 
-### Pull requests (1)
-
-- [#16 checks.sh: block DNS too, and prove the block in a net step](https://github.com/ChadFarrow/msp-podping-service/pull/16) — opened 2026-11-29
+_No open work._
 <!-- AUTO:END -->
