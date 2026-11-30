@@ -16,5 +16,6 @@ The long-term plan for [MSP-2.0](https://github.com/ChadFarrow/MSP-2.0): what is
 ## To plan
 
 - Revisit onboarding, starting from [#71](https://github.com/ChadFarrow/MSP-2.0/pull/71) (branch `new-onboarding-v2`): Chad wants to redo it with what he now knows (2026-11-26).
+- nsite gateway for Blossom-hosted feeds (2026-11-30): plan on branch `nsite-gateway-plan` (`docs/superpowers/specs/2026-11-30-nsite-gateway-design.md`); gateway repo [msp-nsite-gateway](https://github.com/ChadFarrow/msp-nsite-gateway). Railway setup and DNS wait for Chad; the nsite save mode stays dev-only.
 
 ## Done

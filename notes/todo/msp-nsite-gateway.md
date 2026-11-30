@@ -1,0 +1,1 @@
+- [ ] In development: Computer: Set up the gateway on Railway. Follow "Deploy on Railway" in the README of msp-nsite-gateway: a new project, a volume at /data, the domain *.nsite.musicsideproject.com. Then add the 3 DNS records that Railway shows at Squarespace. Tell Claude when the certificate is issued, so it runs the checks.
