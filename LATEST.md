@@ -1,6 +1,6 @@
-# Dashboard — 2026-11-30 04:50 UTC
+# Dashboard — 2026-11-30 14:09 UTC
 
-34 open PRs · 11 open issues · 143 branches with no PR · 45 tracked repos (13 not tracked)
+35 open PRs · 11 open issues · 143 branches with no PR · 45 tracked repos (13 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -8,7 +8,7 @@
 
 ### Ready to merge — idle 7+ days (6)
 
-- **small-group-scoop** [6 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 9 to 11 days · private repo, counts only
+- **small-group-scoop** [6 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 9 to 12 days · private repo, counts only
 
 ### Open issues (11)
 
@@ -91,7 +91,7 @@
 
 10 PRs · 2 issues · 6 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 1 hour ago · draft
+- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 10 hours ago · draft
 - PR [#674 feat(playlists): ⚡ ZAP the maker of a community playlist](https://github.com/ChadFarrow/boostmebitch/pull/674) — opened 4 days ago · draft · merge conflict
 - PR [#673 feat(playlists): "+ PLAYLIST" saves the playing song to a playlist, not favorites](https://github.com/ChadFarrow/boostmebitch/pull/673) — opened 4 days ago · draft
 - PR [#713 \[Libre stack L2/5\] The Libre wallet core, off unless its gate is open](https://github.com/ChadFarrow/boostmebitch/pull/713) — opened 2 days ago · draft
@@ -100,7 +100,7 @@
 - PR [#715 \[Libre stack L4/5\] Libre in the wallet screens: one live-WebLN answer, labels, the approval sheet](https://github.com/ChadFarrow/boostmebitch/pull/715) — opened 2 days ago · draft
 - PR [#711 \[Libre stack L1/5\] A WebLN payment Libre says is still in flight is ?, not ✗](https://github.com/ChadFarrow/boostmebitch/pull/711) — opened 2 days ago · draft
 - PR [#120 Add Libre Wallet as an in-page roaming rail (wallet-embed) — EXPERIMENTAL, do not merge yet](https://github.com/ChadFarrow/boostmebitch/pull/120) — opened 4 months ago · draft · merge conflict
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 9 days ago · draft · merge conflict
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 10 days ago · draft · merge conflict
 - Branch [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
@@ -118,19 +118,20 @@
 
 ### Music publishing
 
-#### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
-
-1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (2 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
-
-- Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
-
 #### [MSP-2.0](projects/MSP-2.0.md)
 
-2 PRs · 4 issues · 1 branch with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
+3 PRs · 4 issues · 1 branch with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
+- PR [#194 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/194) — opened 1 minute ago · draft
 - PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 5 months ago · draft · merge conflict
 - PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 27 days ago · draft · merge conflict
 - Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
+
+#### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
+
+1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (3 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
+
+- Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
 
 #### [RSS-music-site-template](projects/RSS-music-site-template.md)
 
