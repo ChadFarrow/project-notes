@@ -7,5 +7,5 @@
 - [ ] In development: Tell Bacalao (Carlos): his album 'Technopolymère' (PI 7932079, https://bacalao.ch/podcast2/technopolymere/Technopolyme_re.xml) lists https://paypal.me/carlosbacalao as the Lightning recipient with split 80 (type node). No app can pay a PayPal link, so boosts skip his share. His album 'Bakalator' (PI 7719044) is fine (a walletofsatoshi Lightning address with split 100). The 'MSP 2.0' split of 1 shows the feed was made with MSP 2.0.
 - [ ] After merge: #189: Decide the Desktop fork: keep the review gate in MSP-2.0-Desktop-App, or delete checks.sh there after the sync copies it. Tell Claude which.
 
-- [ ] Before merge: #194 (UI batch, holds #193: the first-visit welcome modal with Øys's MSP 2.0 tutorial link, also in the ☰ menu). Merge #194 when its preview looks right, or tell Claude what to change.
+- [ ] Before merge: #194 (UI batch, holds #193, #195, #196 and #197: the first-visit welcome modal with Oystein's MSP 2.0 tutorial link, also in the ☰ menu). Merge #194 when its preview looks right, or tell Claude what to change.
   - [ ] Every existing MSP user sees the welcome modal once after the deploy. Keep that, or tell Claude to skip browsers that already hold MSP feed data.
