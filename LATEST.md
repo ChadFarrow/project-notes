@@ -1,6 +1,6 @@
-# Dashboard — 2026-11-30 16:34 UTC
+# Dashboard — 2026-11-30 16:40 UTC
 
-35 open PRs · 11 open issues · 143 branches with no PR · 45 tracked repos (13 not tracked)
+35 open PRs · 11 open issues · 144 branches with no PR · 45 tracked repos (13 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -118,20 +118,21 @@
 
 ### Music publishing
 
-#### [MSP-2.0](projects/MSP-2.0.md)
-
-3 PRs · 4 issues · 1 branch with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
-
-- PR [#194 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/194) — opened 2 hours ago · draft · checks pending
-- PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 5 months ago · draft · merge conflict
-- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 27 days ago · draft · merge conflict
-- Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
-
 #### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
 
-1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (3 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
+1 PR · 1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (2 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
 
+- PR [#119 Sync updates from web repo](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/119) — opened 1 minute ago · checks pending
 - Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
+
+#### [MSP-2.0](projects/MSP-2.0.md)
+
+2 PRs · 4 issues · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
+
+- PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 5 months ago · draft
+- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 27 days ago · draft
+- Branch [`nsite-gateway-plan`](https://github.com/ChadFarrow/MSP-2.0/tree/nsite-gateway-plan) — no PR
+- Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
 
 #### [RSS-music-site-template](projects/RSS-music-site-template.md)
 
