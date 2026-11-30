@@ -24,6 +24,11 @@
 - [ ] After merge: #691 the read index (`services/nostr-index`) retries a failed event write, and caps the `p`-tags that one note adds to its tracked set. It merged to main on 2026-11-27 (ca2a90b2). Railway does not follow main, so the index runs the code of its last upload until you deploy it.
   - [ ] Computer: deploy it. Export the merged commit with `git archive` to a folder outside every repo, run `railway up` from its `services/nostr-index`, and check that the DEPLOY log names `boostmebitch-nostr-index` (`docs/ops.md`).
 
+- [ ] Before merge: #743 BMB writes the Spark backup's "retired" tag (#736, part 2): Disconnect, or a switch from a connected Spark to NWC or WebLN, marks the backup turned off; Restore from Nostr turns it back on. The review gate found no defect and escalated, because it signs and rewrites the backup event that holds the seed. Draft with `hold`, so only you release it. The approver's questions are in the PR comment
+  - [ ] Computer: decide the cross-app effect. After #743, a Disconnect in BMB turns the Spark wallet off in OnlyBoosts and on your other devices too, and Restore turns it back on everywhere. Tell Claude: keep it, or change it
+  - [ ] Computer: decide the signer prompt. On Amber or Clave, Disconnect and a switch away from Spark now ask for a signature; with no answer in 120 s, the wallet window says "Spark is turned off on this device only". Tell Claude: keep it, or change it
+  - [ ] Computer: accept or refuse the limits in `docs/wallets.md`, "Known limits, accepted" (a relay the read never reached, clock skew, NWC's restore counts as the press). Then merge #743 into `ui-batch`, or tell Claude to
+
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
