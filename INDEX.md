@@ -85,6 +85,7 @@ One note per repository in [`projects/`](projects/). The [dashboard](LATEST.md) 
 - [IRL_QR](projects/IRL_QR.md) - No description (`JavaScript`) · not tracked
 - [is-this-thing-on](projects/is-this-thing-on.md) - No description (`JavaScript`) · not tracked
 - [jumble](projects/jumble.md) - A user-friendly Nostr client for exploring relay feeds (`TypeScript`) · fork
+- [msp-nsite-gateway](projects/msp-nsite-gateway.md) - MSP's nsite gateway: serves Blossom-hosted podcast feeds (NIP-5A) at \*.nsite.musicsideproject.com. Upstream hzrd149/nsite-gateway behind a feed-only Caddy filter. (`Shell`)
 - [onlyboosts](projects/onlyboosts.md) - A nostr client of only podcasting 2.0 boosts with stats, social features and podcasts.  (`JavaScript`) · fork
 - [small-group-scoop](projects/small-group-scoop.md) · fork · private
 - [sovereign-feeds](projects/sovereign-feeds.md) · private
