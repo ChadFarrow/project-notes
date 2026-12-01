@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-01 02:19 UTC
+# Dashboard — 2026-12-01 02:22 UTC
 
 30 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
 
@@ -91,8 +91,8 @@
 
 5 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#747 feat(demu): an Epoch Radio badge on its albums](https://github.com/ChadFarrow/boostmebitch/pull/747) — opened 12 minutes ago · draft
-- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 22 hours ago · draft · merge conflict
+- PR [#748 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/748) — opened just now · draft
+- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 23 hours ago · draft · merge conflict
 - PR [#674 feat(playlists): ⚡ ZAP the maker of a community playlist](https://github.com/ChadFarrow/boostmebitch/pull/674) — opened 5 days ago · draft · merge conflict
 - PR [#673 feat(playlists): "+ PLAYLIST" saves the playing song to a playlist, not favorites](https://github.com/ChadFarrow/boostmebitch/pull/673) — opened 5 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 10 days ago · draft · merge conflict
@@ -129,7 +129,7 @@
 2 PRs · 4 issues · 1 branch with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
 - PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 5 months ago · draft · merge conflict
-- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 27 days ago · draft · merge conflict
+- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 28 days ago · draft · merge conflict
 - Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
 
 #### [RSS-music-site-template](projects/RSS-music-site-template.md)
@@ -191,7 +191,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 1 PR · 17 branches with no PR
 
-- PR [#11 chore(fork): no review gate; agents build, test, merge and install](https://github.com/ChadFarrow/jumble/pull/11) — opened just now · checks pending
+- PR [#11 chore(fork): no review gate; agents build, test, merge and install](https://github.com/ChadFarrow/jumble/pull/11) — opened 3 minutes ago · checks pending
 - Branch [`beta`](https://github.com/ChadFarrow/jumble/tree/beta) — no PR
 - Branch [`feat/cod-93-mute-note-notifications`](https://github.com/ChadFarrow/jumble/tree/feat/cod-93-mute-note-notifications) — no PR
 - Branch [`feat/cod-6-follow-lists`](https://github.com/ChadFarrow/jumble/tree/feat/cod-6-follow-lists) — no PR
