@@ -12,6 +12,13 @@ MSP's nsite gateway: serves Blossom-hosted podcast feeds (NIP-5A) at \*.nsite.mu
 
 ## Notes
 <!-- Add your notes here -->
+**Parked 2026-11-30 (Chad's choice).** The gateway is built, but it is not deployed. Chad: "let's park it for now. So that's kind of a thing I've just been working on in the background in case it ever becomes something." The Railway setup was not done. The nsite save mode in MSP-2.0 stays dev-only.
+
+To start it again, when a musician asks for nsite feeds (Chad's steps take about 15 minutes, an estimate):
+
+1. Follow "Deploy on Railway" in the [README](https://github.com/ChadFarrow/msp-nsite-gateway#deploy-on-railway): a new Railway project, a volume at `/data`, the domain `*.nsite.musicsideproject.com`.
+2. Add the 3 DNS records that Railway shows at Squarespace.
+3. Tell Claude when the certificate is issued, so it runs the checks: the container probe of "After the first deploy" and the README's Test section.
 
 ## TODOs
 - [ ]
