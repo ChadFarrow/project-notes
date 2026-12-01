@@ -48,7 +48,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
 
-### Branches with no open PR (12)
+### Branches with no open PR (13)
 
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
 - [`docs/week-review-2026-09-25`](https://github.com/ChadFarrow/boostmebitch/tree/docs/week-review-2026-09-25)
@@ -61,5 +61,6 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet)
 - [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove)
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
+- [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
 <!-- AUTO:END -->

@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-01 02:12 UTC
+# Dashboard — 2026-12-01 02:19 UTC
 
-30 open PRs · 11 open issues · 149 branches with no PR · 46 tracked repos (12 not tracked)
+30 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -81,7 +81,7 @@
 - PR [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 2 days ago
 - PR [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — opened 2 days ago
 - PR [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — opened 2 days ago
-- PR [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — opened 2 days ago
+- PR [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — opened 3 days ago
 - PR [#9 \[Info\] Mobile browser extension feasibility note (not for merge)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/9) — opened 4 months ago · draft
 - Branch [`feat/lsps2-jit-m1`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/feat/lsps2-jit-m1) — no PR
 
@@ -89,13 +89,14 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-5 PRs · 2 issues · 12 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+5 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#747 feat(demu): an Epoch Radio badge on its albums](https://github.com/ChadFarrow/boostmebitch/pull/747) — opened 5 minutes ago · draft
+- PR [#747 feat(demu): an Epoch Radio badge on its albums](https://github.com/ChadFarrow/boostmebitch/pull/747) — opened 12 minutes ago · draft
 - PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 22 hours ago · draft · merge conflict
 - PR [#674 feat(playlists): ⚡ ZAP the maker of a community playlist](https://github.com/ChadFarrow/boostmebitch/pull/674) — opened 5 days ago · draft · merge conflict
 - PR [#673 feat(playlists): "+ PLAYLIST" saves the playing song to a playlist, not favorites](https://github.com/ChadFarrow/boostmebitch/pull/673) — opened 5 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 10 days ago · draft · merge conflict
+- Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
 - Branch [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
@@ -105,8 +106,7 @@
 - Branch [`libre-l2-core`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l2-core) — no PR
 - Branch [`libre-l1-pending`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l1-pending) — no PR
 - Branch [`fix/note-no-show-fallback-link`](https://github.com/ChadFarrow/boostmebitch/tree/fix/note-no-show-fallback-link) — no PR
-- Branch [`feat/beta-next-prefetch`](https://github.com/ChadFarrow/boostmebitch/tree/feat/beta-next-prefetch) — no PR
-- [2 more branches with no PR](projects/boostmebitch.md)
+- [3 more branches with no PR](projects/boostmebitch.md)
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
@@ -191,7 +191,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 1 PR · 17 branches with no PR
 
-- PR [#10 UI batch: changes for Chad to test](https://github.com/ChadFarrow/jumble/pull/10) — opened 1 minute ago · draft · checks pending
+- PR [#11 chore(fork): no review gate; agents build, test, merge and install](https://github.com/ChadFarrow/jumble/pull/11) — opened just now · checks pending
 - Branch [`beta`](https://github.com/ChadFarrow/jumble/tree/beta) — no PR
 - Branch [`feat/cod-93-mute-note-notifications`](https://github.com/ChadFarrow/jumble/tree/feat/cod-93-mute-note-notifications) — no PR
 - Branch [`feat/cod-6-follow-lists`](https://github.com/ChadFarrow/jumble/tree/feat/cod-6-follow-lists) — no PR

@@ -24,7 +24,7 @@ A user-friendly Nostr client for exploring relay feeds
 
 ### Pull requests (1)
 
-- [#10 UI batch: changes for Chad to test](https://github.com/ChadFarrow/jumble/pull/10) — opened 2026-12-01 · draft · checks pending
+- [#11 chore(fork): no review gate; agents build, test, merge and install](https://github.com/ChadFarrow/jumble/pull/11) — opened 2026-12-01 · checks pending
 
 ### Branches with no open PR (17)
 
