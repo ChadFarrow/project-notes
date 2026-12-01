@@ -29,8 +29,9 @@
   - [ ] Computer: decide the signer prompt. On Amber or Clave, Disconnect and a switch away from Spark now ask for a signature; with no answer in 120 s, the wallet window says "Spark is turned off on this device only". Tell Claude: keep it, or change it
   - [ ] Computer: accept or refuse the limits in `docs/wallets.md`, "Known limits, accepted" (a relay the read never reached, clock skew, NWC's restore counts as the press). Then merge #743 into `ui-batch`, or tell Claude to
 
-- [ ] Before merge: #748 the UI batch. It holds #747: an Epoch Radio badge on /demu in place of "Self-hosted". The list of albums does not change. It is a draft with `hold`, so only you release it
-  - [ ] Computer: look at /demu on the #748 preview, search "Marina Osk", then merge #748
+- [ ] Before merge: #748 the UI batch. It holds #747 (an Epoch Radio badge on /demu in place of "Self-hosted") and #750 (the own icon of 18 self-hosted sites on 80 albums, in place of the emu). The list of albums does not change. It is a draft with `hold`, so only you release it
+  - [ ] Computer: look at /demu on the #748 preview, search "Marina Osk" and "Henrik Flyman", then merge #748
+  - [ ] Computer: say if JustCast, Blubrry and Podcast Index feeds keep the logo of that host, or show the emu
 
 ## Already works
 
