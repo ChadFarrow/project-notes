@@ -3,7 +3,8 @@
 **Category:** Uncategorized  
 **Uses:**  
 **Track:** no  
-**Repo:** https://github.com/ChadFarrow/IRL_QR
+**Repo:** https://github.com/ChadFarrow/IRL_QR  
+**Archived:** 2026-11-30, at Chad's request. The project is abandoned. PR #19 was closed, not merged.
 
 <!-- The sync reads: Category (grouping), Uses (comma-separated repo names), Track (yes | no | upstream). -->
 
