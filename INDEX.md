@@ -82,7 +82,6 @@ One note per repository in [`projects/`](projects/). The [dashboard](LATEST.md) 
 
 - [alby-go](projects/alby-go.md) - Alby Go - The easiest mobile app to use bitcoin on the Go and that works great with Alby Hub. (`TypeScript`) · fork
 - [Command-Center](projects/Command-Center.md) · private
-- [IRL_QR](projects/IRL_QR.md) - No description (`JavaScript`) · not tracked
 - [is-this-thing-on](projects/is-this-thing-on.md) - No description (`JavaScript`) · not tracked
 - [jumble](projects/jumble.md) - A user-friendly Nostr client for exploring relay feeds (`TypeScript`) · fork
 - [msp-nsite-gateway](projects/msp-nsite-gateway.md) - MSP's nsite gateway: serves Blossom-hosted podcast feeds (NIP-5A) at \*.nsite.musicsideproject.com. Upstream hzrd149/nsite-gateway behind a feed-only Caddy filter. (`Shell`)
