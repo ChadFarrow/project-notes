@@ -1,6 +1,6 @@
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
-- [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists show on beta only, so test on beta
+- [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
   - [ ] Computer: decide the words of a note for a playlist song. Now it is the shared wording (#588): "… to <song> by <artist> from <playlist> via <app>", and the links name the song's own album. Tell Claude: keep it, or give the words you want
   - [ ] Computer: decide the app name in a note for a playlist song. On beta the note says "via BoostMeBuddy", because the playlist feeds are on boostmebuddy.com, while the payment says BoostMeBitch. Tell Claude: keep it, or name BoostMeBitch as the payment does
   - [ ] Phone: decide if the "Heard on" line stays. The sentence names the playlist too now, so the line says it twice. The line also gives the maker. Its playlist link was removed on 2026-11-19
@@ -14,12 +14,11 @@
 
 - [ ] After merge: #605 each publish copies the feed to GitHub and sends it to Podcast Index, test playlists too. It shipped to main in #633 (2026-11-20), and it is on beta
   - [ ] Computer: decide how playlists get into Podcast Index on their own (your words, 2026-11-22: "leave all of that like it is for now, until I come up with a solution"). Ideas: ask the Podcast Index team, a key with write permission, or musicindex (InTheMorning/musicindex-studio). Two keyless `hub/pubnotify` calls for a new playlist answered 200 and added nothing in 34 minutes (2026-11-23); the add form added it at once. Until then you add each playlist by hand from /admin, "Not in Podcast Index" (#667). docs/feeds.md has the details
-  - [ ] Computer: when the playlist maker launches on the live sites, put `GITHUB_ARCHIVE_TOKEN` on Production of both Vercel projects (`boostmebitch` and `boostmebuddy`) and redeploy both. Beta has it since 2026-11-22. Your token is named "Boost Me Buddy playlist copy"; only you have its value, so use it again or make a new one
+  - [ ] Computer: the playlist maker is on the live sites since 2026-12-02: put `GITHUB_ARCHIVE_TOKEN` on Production of both Vercel projects (`boostmebitch` and `boostmebuddy`) and redeploy both. Beta has it since 2026-11-22. Your token is named "Boost Me Buddy playlist copy"; only you have its value, so use it again or make a new one
 
 - [ ] In development: check the Goal draft and answer the questions under "To plan" in the boostmebitch roadmap (`roadmaps/boostmebitch.md`, in the `roadmaps` folder of the vault). Write the answers in the roadmap, or tell Claude
 
 
-- [ ] Before merge: #674 the playlist ZAP lights up at once on a first visit, from the maker's Lightning address saved with each playlist (column `maker_ln`). Beta only: a draft with `hold`, so only you release it. It is on beta, and the column is in the database since 2026-11-29
 
 - [ ] After merge: #691 the read index (`services/nostr-index`) retries a failed event write, and caps the `p`-tags that one note adds to its tracked set. It merged to main on 2026-11-27 (ca2a90b2). Railway does not follow main, so the index runs the code of its last upload until you deploy it.
   - [ ] Computer: deploy it. Export the merged commit with `git archive` to a folder outside every repo, run `railway up` from its `services/nostr-index`, and check that the DEPLOY log names `boostmebitch-nostr-index` (`docs/ops.md`).
