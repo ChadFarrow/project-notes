@@ -28,7 +28,7 @@
   - [ ] Computer: decide the signer prompt. On Amber or Clave, Disconnect and a switch away from Spark now ask for a signature; with no answer in 120 s, the wallet window says "Spark is turned off on this device only". Tell Claude: keep it, or change it
   - [ ] Computer: accept or refuse the limits in `docs/wallets.md`, "Known limits, accepted" (a relay the read never reached, clock skew, NWC's restore counts as the press). Then merge #743 into `ui-batch`, or tell Claude to
 
-- [ ] Before merge: #776 the UI batch. It holds #775 (add a whole album to a playlist at once). It is a draft with `hold`, so only you release it
+- [ ] Before merge: #776 the UI batch. It holds #775 (add a whole album to a playlist at once) and #779 (/demu puts what is new on top). It is a draft with `hold`, so only you release it
   - [ ] Computer: merge #776. #775 is on beta since 2026-12-03, and the test steps are in the PR
 
 - [ ] Before merge: Computer: #777 sends each change to `lib/demu-copy.ts` and `lib/vercel-runtime.ts` to the security reviewer. The review found no problem, and there is nothing to test. Remove the label `hold`, mark it ready, and merge it on GitHub
