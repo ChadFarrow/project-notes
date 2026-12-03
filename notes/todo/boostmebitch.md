@@ -32,6 +32,9 @@
   - [ ] Computer: look at /demu on the #748 preview, search "Marina Osk" and "Henrik Flyman", then merge #748
   - [ ] Computer: say if JustCast, Blubrry and Podcast Index feeds keep the logo of that host, or show the emu
 
+- [ ] Before merge: #776 the UI batch. It holds #775 (add a whole album to a playlist at once). It is a draft with `hold`, so only you release it
+  - [ ] Computer: say if #775 may go to beta, because a PR preview has no playlist maker. Then merge #776
+
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
