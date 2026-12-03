@@ -33,7 +33,7 @@
   - [ ] Computer: say if JustCast, Blubrry and Podcast Index feeds keep the logo of that host, or show the emu
 
 - [ ] Before merge: #776 the UI batch. It holds #775 (add a whole album to a playlist at once). It is a draft with `hold`, so only you release it
-  - [ ] Computer: say if #775 may go to beta, because a PR preview has no playlist maker. Then merge #776
+  - [ ] Computer: merge #776. #775 is on beta since 2026-12-03, and the test steps are in the PR
 
 ## Already works
 
