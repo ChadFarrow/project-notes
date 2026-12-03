@@ -29,7 +29,10 @@
   - [ ] Computer: accept or refuse the limits in `docs/wallets.md`, "Known limits, accepted" (a relay the read never reached, clock skew, NWC's restore counts as the press). Then merge #743 into `ui-batch`, or tell Claude to
 
 - [ ] Before merge: #776 the UI batch. It holds #775 (add a whole album to a playlist at once) and #779 (/demu puts what is new on top). It is a draft with `hold`, so only you release it
-  - [ ] Computer: merge #776. #775 is on beta since 2026-12-03, and the test steps are in the PR
+  - [ ] Computer: merge #776. Both are on beta since 2026-12-03, and the test list is in the PR. #764, #776 and #777 merge in any order
+
+- [ ] Before merge: #764 the DeMu explainer page. The review said yes (2026-12-03, head f841ff0f), and it is on beta. It is a draft with `hold`, so only you release it
+  - [ ] Computer: merge #764: remove `hold`, press Ready for review, then Squash and merge. Take "(HOLD)" out of the title and empty the message box
 
 - [ ] Before merge: Computer: #777 sends each change to `lib/demu-copy.ts` and `lib/vercel-runtime.ts` to the security reviewer. The review found no problem, and there is nothing to test. Remove the label `hold`, mark it ready, and merge it on GitHub
 
