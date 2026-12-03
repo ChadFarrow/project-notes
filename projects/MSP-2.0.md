@@ -47,8 +47,9 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - **Used by:** [MSP-2.0-Desktop-App](MSP-2.0-Desktop-App.md)
 - **Watch:** [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-### Pull requests (2)
+### Pull requests (3)
 
+- [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 2026-12-03 · draft
 - [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 2026-11-03 · draft · merge conflict
 - [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 2026-06-04 · draft · merge conflict
 
