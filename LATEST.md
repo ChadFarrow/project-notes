@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-03 22:26 UTC
+# Dashboard — 2026-12-03 22:38 UTC
 
-31 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
+30 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -89,11 +89,10 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-3 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+2 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#780 chore(review-routes): send lib/demu-new.ts to the security reviewer](https://github.com/ChadFarrow/boostmebitch/pull/780) — opened 2 minutes ago · draft
-- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 3 days ago · draft · merge conflict
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 13 days ago · draft · merge conflict
+- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 3 days ago · draft
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 13 days ago · draft
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
