@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-03 18:14 UTC
+# Dashboard — 2026-12-03 18:42 UTC
 
 33 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
 
@@ -91,11 +91,11 @@
 
 5 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
+- PR [#777 chore(review-routes): send the DeMu copy and the Vercel runtime store to the security reviewer](https://github.com/ChadFarrow/boostmebitch/pull/777) — opened 5 minutes ago · draft
 - PR [#776 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/776) — opened 5 hours ago · draft
-- PR [#774 test(demu): a tag X holds for a feed the new-feed check adds, on the first answer](https://github.com/ChadFarrow/boostmebitch/pull/774) — opened 18 hours ago · draft
 - PR [#764 feat(demu): a "how this list is made" page, a total, and logos for more tools (HOLD)](https://github.com/ChadFarrow/boostmebitch/pull/764) — opened 1 day ago
-- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 3 days ago · draft · merge conflict
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 13 days ago · draft · merge conflict
+- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 3 days ago · draft
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 13 days ago · draft
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
@@ -122,7 +122,7 @@
 
 3 PRs · 4 issues · 1 branch with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 51 minutes ago · draft
+- PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 1 hour ago · draft
 - PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft · merge conflict
 - PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 30 days ago · draft · merge conflict
 - Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
