@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-03 22:38 UTC
+# Dashboard — 2026-12-04 10:02 UTC
 
-30 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
+36 open PRs · 11 open issues · 151 branches with no PR · 46 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -8,19 +8,19 @@
 
 ### Ready to merge — idle 7+ days (6)
 
-- **small-group-scoop** [6 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 12 to 15 days · private repo, counts only
+- **small-group-scoop** [6 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 13 to 16 days · private repo, counts only
 
 ### Open issues (11)
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 25 days ago · 4 comments
+- [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 26 days ago · 4 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2 months ago · 1 comment
 
 **[MSP-2.0](projects/MSP-2.0.md)**
 
-- [#182 Publisher roles: add engineer, studio, songwriter, composer, musician and a custom role](https://github.com/ChadFarrow/MSP-2.0/issues/182) — opened 16 days ago · 1 comment
-- [#179 Podping: offer to send a feed URL with spaces as %20, or keep refusing it?](https://github.com/ChadFarrow/MSP-2.0/issues/179) — opened 27 days ago
+- [#182 Publisher roles: add engineer, studio, songwriter, composer, musician and a custom role](https://github.com/ChadFarrow/MSP-2.0/issues/182) — opened 17 days ago · 1 comment
+- [#179 Podping: offer to send a feed URL with spaces as %20, or keep refusing it?](https://github.com/ChadFarrow/MSP-2.0/issues/179) — opened 28 days ago
 - [#21 Make feed layout match the DeMu template.](https://github.com/ChadFarrow/MSP-2.0/issues/21) — opened 10 months ago
 - [#13 Support \<podcast:category\> - RFC](https://github.com/ChadFarrow/MSP-2.0/issues/13) — opened 10 months ago · by Kolomona
 
@@ -80,8 +80,8 @@
 - PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 5 days ago
 - PR [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 5 days ago
 - PR [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — opened 5 days ago
-- PR [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — opened 5 days ago
-- PR [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — opened 5 days ago
+- PR [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — opened 6 days ago
+- PR [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — opened 6 days ago
 - PR [#9 \[Info\] Mobile browser extension feasibility note (not for merge)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/9) — opened 5 months ago · draft
 - Branch [`feat/lsps2-jit-m1`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/feat/lsps2-jit-m1) — no PR
 
@@ -89,9 +89,11 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-2 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+4 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 3 days ago · draft
+- PR [#787 feat(sign-out): ask "Still saving" when a save is still on its way](https://github.com/ChadFarrow/boostmebitch/pull/787) — opened 39 minutes ago · draft
+- PR [#784 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/784) — opened 8 hours ago · draft
+- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 4 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 13 days ago · draft
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
@@ -119,16 +121,16 @@
 
 3 PRs · 4 issues · 1 branch with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 5 hours ago · draft
+- PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 16 hours ago · draft
 - PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft · merge conflict
-- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 30 days ago · draft · merge conflict
+- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 31 days ago · draft · merge conflict
 - Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
 
 #### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
 
 1 PR · 1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (3 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
 
-- PR [#121 Sync updates from web repo](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/121) — opened 23 hours ago · checks failing
+- PR [#121 Sync updates from web repo](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/121) — opened 1 day ago · checks failing
 - Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
 
 #### [RSS-music-site-template](projects/RSS-music-site-template.md)
@@ -170,7 +172,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [candr.space](projects/candr.space.md)
 
-[2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches) · private repo, counts only
+[4 PRs](https://github.com/ChadFarrow/candr.space/pulls) (4 drafts) · [2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches) · private repo, counts only
 
 #### [chadf-landing-page](projects/chadf-landing-page.md)
 
@@ -188,7 +190,11 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [Command-Center](projects/Command-Center.md)
 
-[3 PRs](https://github.com/ChadFarrow/Command-Center/pulls) (3 drafts, 1 merge conflict) · private repo, counts only
+[3 PRs](https://github.com/ChadFarrow/Command-Center/pulls) (2 drafts, 1 merge conflict) · [1 branch with no PR](https://github.com/ChadFarrow/Command-Center/branches) · private repo, counts only
+
+#### [small-group-scoop](projects/small-group-scoop.md)
+
+[10 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) (4 merge conflicts) · private repo, counts only · watches [SpencerPearson/small-group-scoop](https://github.com/SpencerPearson/small-group-scoop) (private · 1 PR, 5 issues · 3 opened by you)
 
 #### [jumble](projects/jumble.md)
 
@@ -205,10 +211,6 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 - Branch [`bot/issue-68-profile-card-clicks`](https://github.com/ChadFarrow/jumble/tree/bot/issue-68-profile-card-clicks) — no PR
 - Branch [`bot/issue-59-navigation-restore`](https://github.com/ChadFarrow/jumble/tree/bot/issue-59-navigation-restore) — no PR
 - [7 more branches with no PR](projects/jumble.md)
-
-#### [small-group-scoop](projects/small-group-scoop.md)
-
-[10 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) (4 merge conflicts) · private repo, counts only · watches [SpencerPearson/small-group-scoop](https://github.com/SpencerPearson/small-group-scoop) (private · 1 PR, 5 issues · 3 opened by you)
 
 #### [alby-go](projects/alby-go.md)
 
