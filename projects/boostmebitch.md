@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (3)
 
-- [#784 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/784) — opened 2026-12-04 · draft
+- [#792 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/792) — opened 2026-12-04 · draft
 - [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 2026-11-30 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
