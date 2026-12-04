@@ -36,6 +36,12 @@ test('gitIgnored still knows a deleted path is ignored, so its deletion is never
   assert.deepEqual([...gitIgnored(repo, ['notes/todo/secret.md'])], ['notes/todo/secret.md']);
 });
 
+test('this repo ignores all of research/, so no research note reaches GitHub', () => {
+  const root = path.resolve(import.meta.dirname, '..');
+  const paths = ['research/README.md', 'research/topic.md', 'research/sub/deep note.md'];
+  assert.deepEqual([...gitIgnored(root, paths)].sort(), [...paths].sort());
+});
+
 test('gitIgnored throws outside a git repo rather than call every path tracked', () => {
   const plain = mkdtempSync(path.join(tmpdir(), 'not-git-'));
   try {

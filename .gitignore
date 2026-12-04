@@ -58,3 +58,8 @@ roadmaps/vibe-kit *.md
 # Private working notes (reviews and plans that name private repos): notes/private-*.md.
 # Same rule as above: this checkout and the vault only. Never `git add -f` them.
 notes/private-*.md
+
+# Chad's research notes (CLAUDE.md, "Research"): the whole folder is private. It lives in
+# this checkout on the Mac mini and in the vault only. Never `git add -f` a file in it.
+# scripts/vault-sync.mjs refuses to sync research/ when this line is missing.
+research/

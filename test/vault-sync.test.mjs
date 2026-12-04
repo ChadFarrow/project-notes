@@ -136,6 +136,46 @@ test('a git-ignored to-do note syncs with the vault, but never reaches the remot
   assert.equal(git(repo, 'status', '--porcelain'), '');
 });
 
+test('research/ syncs both ways only while git ignores it, and never reaches the remote', () => {
+  const tracked = () => git(seed, 'ls-tree', '-r', '--name-only', 'origin/main');
+
+  // Without the .gitignore line, the sync refuses the folder and syncs nothing.
+  const before = originLog();
+  write(vault, 'research/topic.md', '# topic\n\nprivate notes\n');
+  write(vault, 'notes/public-2.md', 'public\n');
+  let r = run();
+  assert.equal(r.status, 1, r.out);
+  assert.match(r.out, /not git-ignored, so not synced: research\/topic\.md/);
+  assert.equal(existsSync(path.join(repo, 'research/topic.md')), false);
+  assert.equal(existsSync(path.join(repo, 'notes/public-2.md')), false);
+  assert.equal(originLog(), before);
+
+  // With it, the note reaches the checkout and the public file alone is committed.
+  pushFromSeed({ '.gitignore': 'notes/todo/secret.md\nresearch/\n' }, 'Keep research out of git');
+  r = run();
+  assert.equal(r.status, 0, r.out);
+  assert.equal(read(repo, 'research/topic.md'), '# topic\n\nprivate notes\n');
+  assert.equal(originLog().split('\n')[0], 'Sync 1 file from the Obsidian vault');
+  assert.ok(tracked().split('\n').includes('notes/public-2.md'));
+  assert.ok(!tracked().includes('research'));
+  assert.equal(git(repo, 'status', '--porcelain'), '');
+
+  // An agent's edit in the checkout reaches the vault, and a delete in the vault reaches
+  // the checkout, with no commit.
+  const after = originLog();
+  write(repo, 'research/topic.md', '# topic\n\nprivate notes, and what an agent learned\n');
+  r = run();
+  assert.equal(r.status, 0, r.out);
+  assert.equal(read(vault, 'research/topic.md'), '# topic\n\nprivate notes, and what an agent learned\n');
+  rmSync(path.join(vault, 'research/topic.md'));
+  r = run();
+  assert.equal(r.status, 0, r.out);
+  assert.equal(existsSync(path.join(repo, 'research/topic.md')), false);
+  assert.equal(originLog(), after);
+  assert.ok(!tracked().includes('research'));
+  assert.equal(git(repo, 'status', '--porcelain'), '');
+});
+
 test('a new AUTO block and dashboard from the remote reach the vault and keep the vault text', () => {
   pushFromSeed({ 'projects/a.md': note('mine, plus a TODO', 'block v2'), 'LATEST.md': 'dashboard v2\n' }, 'Auto-sync');
   const commits = originLog();
