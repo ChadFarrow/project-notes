@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-04 10:02 UTC
+# Dashboard — 2026-12-04 13:40 UTC
 
-36 open PRs · 11 open issues · 151 branches with no PR · 46 tracked repos (12 not tracked)
+32 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -91,10 +91,10 @@
 
 4 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#787 feat(sign-out): ask "Still saving" when a save is still on its way](https://github.com/ChadFarrow/boostmebitch/pull/787) — opened 39 minutes ago · draft
-- PR [#784 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/784) — opened 8 hours ago · draft
-- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 4 days ago · draft
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 13 days ago · draft
+- PR [#788 fix(sign-in): the extension's account check acts only for the account it started for](https://github.com/ChadFarrow/boostmebitch/pull/788) — opened 13 minutes ago · draft
+- PR [#784 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/784) — opened 11 hours ago · draft
+- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 4 days ago · draft · merge conflict
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 14 days ago · draft · merge conflict
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
@@ -121,7 +121,7 @@
 
 3 PRs · 4 issues · 1 branch with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 16 hours ago · draft
+- PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 20 hours ago · draft
 - PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft · merge conflict
 - PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 31 days ago · draft · merge conflict
 - Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
@@ -172,7 +172,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [candr.space](projects/candr.space.md)
 
-[4 PRs](https://github.com/ChadFarrow/candr.space/pulls) (4 drafts) · [2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches) · private repo, counts only
+[2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches) · private repo, counts only
 
 #### [chadf-landing-page](projects/chadf-landing-page.md)
 
@@ -190,7 +190,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [Command-Center](projects/Command-Center.md)
 
-[3 PRs](https://github.com/ChadFarrow/Command-Center/pulls) (2 drafts, 1 merge conflict) · [1 branch with no PR](https://github.com/ChadFarrow/Command-Center/branches) · private repo, counts only
+[3 PRs](https://github.com/ChadFarrow/Command-Center/pulls) (2 drafts) · private repo, counts only
 
 #### [small-group-scoop](projects/small-group-scoop.md)
 
