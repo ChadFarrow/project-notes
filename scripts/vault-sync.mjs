@@ -2,7 +2,8 @@
 // Two-way sync between this repo and the Obsidian vault in iCloud, so notes can be
 // read and written on the phone. Run by the launchd agent
 // com.chadfarrow.project-notes-vault (see scripts/com.chadfarrow.project-notes-vault.plist):
-// when the vault's projects/ or notes/ folder changes, and every 15 minutes.
+// when the vault's projects/, notes/, notes/todo/, roadmaps/ or research/ folder changes,
+// and every 15 minutes.
 //
 //   node scripts/vault-sync.mjs         wait 30 s for a burst of saves to end, then sync
 //   node scripts/vault-sync.mjs --now   sync at once
@@ -32,6 +33,8 @@ const STATE = env.PN_STATE ?? path.join(REPO, '.git', 'vault-sync-state.json');
 const LOCK = env.PN_LOCK ?? path.join(tmpdir(), 'project-notes-vault-sync.lock');
 const MAX_DELETES = 5;
 const SYNC_COMMIT = / from the Obsidian vault$/;
+// Folders that are private as a whole: they must be git-ignored, or the sync refuses them.
+const PRIVATE_DIRS = ['research/'];
 
 const log = (msg) => console.log(`${new Date().toLocaleString('sv-SE')}  ${msg}`);
 function notify(msg) {
@@ -151,6 +154,15 @@ async function sync() {
     repo: repoSide.files, vault: vaultSide.files, state, stamp: stamp(),
     skip: new Set([...repoSide.skip, ...vaultSide.skip]),
   });
+
+  // A private folder (research/) syncs only while git ignores it. Without the .gitignore
+  // line, a note saved on the phone would be committed and pushed to the public repo.
+  const privateWrites = [...plan.toRepo.keys()].filter((p) => PRIVATE_DIRS.some((d) => p.startsWith(d)));
+  const privateIgnored = gitIgnored(REPO, privateWrites);
+  const exposed = privateWrites.filter((p) => !privateIgnored.has(p));
+  if (exposed.length) {
+    return fail(`not git-ignored, so not synced: ${exposed.join(', ')}. Add the folder to .gitignore; nothing synced`);
+  }
 
   const deletes = [...plan.toRepo.values()].filter((c) => c === null).length;
   if (deletes > MAX_DELETES && !process.argv.includes('--allow-deletes')) {
