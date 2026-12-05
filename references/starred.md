@@ -44,6 +44,7 @@
 - [podcast-platform-links](https://github.com/nathangathright/podcast-platform-links) - No description
 
 ## Other
+- [gruuv](https://github.com/hardran3/gruuv) - No description
 - [ai-music-detector](https://github.com/v4vmusic/ai-music-detector) - A library for detecting ai generated songs
 - [HitIt](https://github.com/InTheMorning/HitIt) - Hit It! is a tool for discovering, curating, and broadcasting RSS-based music using a local audio file library.
 - [fsearch](https://github.com/cboxdoerfer/fsearch) - A fast file search utility for Unix-like systems based on GTK3
@@ -117,4 +118,4 @@
 - [podverse-rn](https://github.com/podverse/podverse-rn) - Podverse mobile app written in React Native for iOS, Android, and F-Droid
 
 ---
-*Last synced: 2026-12-05 13:19 UTC*
+*Last synced: 2026-12-05 22:30 UTC*

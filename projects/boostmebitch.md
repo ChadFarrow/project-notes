@@ -35,9 +35,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (4)
+### Pull requests (5)
 
-- [#800 New shows every row; DOWNLOAD + QUEUE ALL takes the whole list](https://github.com/ChadFarrow/boostmebitch/pull/800) — opened 2026-12-05 · draft
+- [#815 Favorites experiment: item-first tag + relay test (HOLD: never merge)](https://github.com/ChadFarrow/boostmebitch/pull/815) — opened 2026-12-05 · draft · for [PC20-Nostr](PC20-Nostr.md)
+- [#814 Live streams: start ~30 s behind, hold a stall until ~10 s is buffered, mute + volume (to main, Chad's OK)](https://github.com/ChadFarrow/boostmebitch/pull/814) — opened 2026-12-05 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 2026-11-30 · draft · merge conflict
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft · merge conflict
