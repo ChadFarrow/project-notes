@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-04 21:22 UTC
+# Dashboard — 2026-12-05 02:04 UTC
 
-29 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
+29 open PRs · 12 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -10,17 +10,18 @@
 
 - **small-group-scoop** [6 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 13 to 16 days · private repo, counts only
 
-### Open issues (11)
+### Open issues (12)
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 26 days ago · 4 comments
+- [#793 \[BMB\] I go to favorites and check the new episodes, I remove anything from the list…](https://github.com/ChadFarrow/boostmebitch/issues/793) — opened 2 hours ago · 2 comments
+- [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 27 days ago · 4 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2 months ago · 1 comment
 
 **[MSP-2.0](projects/MSP-2.0.md)**
 
-- [#182 Publisher roles: add engineer, studio, songwriter, composer, musician and a custom role](https://github.com/ChadFarrow/MSP-2.0/issues/182) — opened 17 days ago · 1 comment
-- [#179 Podping: offer to send a feed URL with spaces as %20, or keep refusing it?](https://github.com/ChadFarrow/MSP-2.0/issues/179) — opened 28 days ago
+- [#182 Publisher roles: add engineer, studio, songwriter, composer, musician and a custom role](https://github.com/ChadFarrow/MSP-2.0/issues/182) — opened 18 days ago · 1 comment
+- [#179 Podping: offer to send a feed URL with spaces as %20, or keep refusing it?](https://github.com/ChadFarrow/MSP-2.0/issues/179) — opened 29 days ago
 - [#21 Make feed layout match the DeMu template.](https://github.com/ChadFarrow/MSP-2.0/issues/21) — opened 10 months ago
 - [#13 Support \<podcast:category\> - RFC](https://github.com/ChadFarrow/MSP-2.0/issues/13) — opened 10 months ago · by Kolomona
 
@@ -45,16 +46,16 @@
 
 ### Boosts
 
-#### [Helipad-to-Nostr-BoostBot](projects/Helipad-to-Nostr-BoostBot.md)
-
-[1 PR](https://github.com/ChadFarrow/Helipad-to-Nostr-BoostBot/pulls) (1 draft) · private repo, counts only
-
 #### [boostbox](projects/boostbox.md)
 
 1 PR · 1 branch with no PR · used by [boostmebitch](projects/boostmebitch.md), [stablekraft-app](projects/stablekraft-app.md)
 
 - PR [#50 docs(spec): MSP 2.0 Nostr posts from a checkbox on the split](https://github.com/ChadFarrow/boostbox/pull/50) — opened 2 months ago · draft
 - Branch [`docs/msp-nostr-optin`](https://github.com/ChadFarrow/boostbox/tree/docs/msp-nostr-optin) — no PR
+
+#### [Helipad-to-Nostr-BoostBot](projects/Helipad-to-Nostr-BoostBot.md)
+
+[1 PR](https://github.com/ChadFarrow/Helipad-to-Nostr-BoostBot/pulls) (1 draft) · private repo, counts only
 
 #### [helipad](projects/helipad.md)
 
@@ -91,10 +92,19 @@
 
 ### Music apps & sites
 
+#### [stablekraft-app](projects/stablekraft-app.md)
+
+1 PR · 1 issue · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+
+- PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
+- Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
+- Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
+
 #### [boostmebitch](projects/boostmebitch.md)
 
-2 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+3 PRs · 3 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
+- PR [#796 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/796) — opened 59 minutes ago · draft
 - PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 4 days ago · draft · merge conflict
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 14 days ago · draft · merge conflict
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
@@ -108,14 +118,6 @@
 - Branch [`libre-l1-pending`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l1-pending) — no PR
 - Branch [`fix/note-no-show-fallback-link`](https://github.com/ChadFarrow/boostmebitch/tree/fix/note-no-show-fallback-link) — no PR
 - [3 more branches with no PR](projects/boostmebitch.md)
-
-#### [stablekraft-app](projects/stablekraft-app.md)
-
-1 PR · 1 issue · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
-
-- PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
-- Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
-- Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
 
 ### Music publishing
 
@@ -191,7 +193,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [Command-Center](projects/Command-Center.md)
 
-[2 PRs](https://github.com/ChadFarrow/Command-Center/pulls) (2 drafts, 1 merge conflict) · private repo, counts only
+[1 PR](https://github.com/ChadFarrow/Command-Center/pulls) (1 draft) · private repo, counts only
 
 #### [small-group-scoop](projects/small-group-scoop.md)
 
