@@ -21,7 +21,6 @@
 ## Live status
 
 - **Repo:** [ChadFarrow/sovereign-feeds](https://github.com/ChadFarrow/sovereign-feeds) · private
-- **Open work:** [1 PR](https://github.com/ChadFarrow/sovereign-feeds/pulls) (1 draft)
 
-_A private repo: this public note shows counts only, never a title or a branch name._
+_No open work._
 <!-- AUTO:END -->

@@ -22,5 +22,8 @@ A nostr client of only podcasting 2.0 boosts with stats, social features and pod
 
 - **Repo:** [ChadFarrow/onlyboosts](https://github.com/ChadFarrow/onlyboosts) · JavaScript · fork of ReedBTC/onlyboosts
 
-_No open work._
+### Branches with no open PR (2)
+
+- [`favorites-created-after-read`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-created-after-read)
+- [`favorites-legacy-two-elements`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-legacy-two-elements)
 <!-- AUTO:END -->

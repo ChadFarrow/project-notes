@@ -35,12 +35,9 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (6)
+### Pull requests (3)
 
-- [#817 Live HLS: desktop Chrome plays through hls.js (A and B reach it), capped to the player's size](https://github.com/ChadFarrow/boostmebitch/pull/817) — opened 2026-12-05 · draft
-- [#816 Downloads: a full store says so with the browser's numbers, links to the downloads, and stops what it would refuse next](https://github.com/ChadFarrow/boostmebitch/pull/816) — opened 2026-12-05 · draft
-- [#815 Favorites experiment: item-first tag + relay test (HOLD: never merge)](https://github.com/ChadFarrow/boostmebitch/pull/815) — opened 2026-12-05 · draft · for [PC20-Nostr](PC20-Nostr.md)
-- [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft · checks pending
+- [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 2026-11-30 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
@@ -53,7 +50,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 - [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (15)
+### Branches with no open PR (13)
 
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
 - [`docs/week-review-2026-09-25`](https://github.com/ChadFarrow/boostmebitch/tree/docs/week-review-2026-09-25)
@@ -65,8 +62,6 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`libre-l3-streaming`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l3-streaming)
 - [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet)
 - [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove)
-- [`live-chrome-hlsjs`](https://github.com/ChadFarrow/boostmebitch/tree/live-chrome-hlsjs)
-- [`live-start-depth`](https://github.com/ChadFarrow/boostmebitch/tree/live-start-depth)
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
