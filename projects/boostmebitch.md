@@ -35,12 +35,14 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (4)
+### Pull requests (6)
 
+- [#801 fix(menus): MORE and the ⋯ menus stay on screen (measure the panel width)](https://github.com/ChadFarrow/boostmebitch/pull/801) — opened 2026-12-05 · draft
+- [#800 New shows every row; DOWNLOAD + QUEUE ALL takes the whole list](https://github.com/ChadFarrow/boostmebitch/pull/800) — opened 2026-12-05 · draft
 - [#799 Say "music playlists" where only music is meant](https://github.com/ChadFarrow/boostmebitch/pull/799) — opened 2026-12-05 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
-- [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 2026-11-30 · draft
-- [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
+- [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 2026-11-30 · draft · merge conflict
+- [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft · merge conflict
 
 ### Issues (2)
 

@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-05 12:23 UTC
+# Dashboard — 2026-12-05 12:44 UTC
 
-30 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
+32 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -89,20 +89,16 @@
 
 ### Music apps & sites
 
-#### [ITDV-Lightning](projects/ITDV-Lightning.md)
-
-1 PR · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
-
-- PR [#30 fix(boostbox): store boost metadata through a server route](https://github.com/ChadFarrow/ITDV-Lightning/pull/30) — opened 11 minutes ago · draft
-
 #### [boostmebitch](projects/boostmebitch.md)
 
-4 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+6 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#799 Say "music playlists" where only music is meant](https://github.com/ChadFarrow/boostmebitch/pull/799) — opened 6 minutes ago · draft
-- PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 7 hours ago · draft
-- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 5 days ago · draft
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 14 days ago · draft
+- PR [#799 Say "music playlists" where only music is meant](https://github.com/ChadFarrow/boostmebitch/pull/799) — opened 27 minutes ago · draft
+- PR [#801 fix(menus): MORE and the ⋯ menus stay on screen (measure the panel width)](https://github.com/ChadFarrow/boostmebitch/pull/801) — opened 2 minutes ago · draft
+- PR [#800 New shows every row; DOWNLOAD + QUEUE ALL takes the whole list](https://github.com/ChadFarrow/boostmebitch/pull/800) — opened 5 minutes ago · draft
+- PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 8 hours ago · draft
+- PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 5 days ago · draft · merge conflict
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 14 days ago · draft · merge conflict
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
@@ -114,6 +110,12 @@
 - Branch [`libre-l1-pending`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l1-pending) — no PR
 - Branch [`fix/note-no-show-fallback-link`](https://github.com/ChadFarrow/boostmebitch/tree/fix/note-no-show-fallback-link) — no PR
 - [3 more branches with no PR](projects/boostmebitch.md)
+
+#### [ITDV-Lightning](projects/ITDV-Lightning.md)
+
+1 PR · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
+
+- PR [#30 fix(boostbox): store boost metadata through a server route](https://github.com/ChadFarrow/ITDV-Lightning/pull/30) — opened 33 minutes ago · draft
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
@@ -197,7 +199,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [Command-Center](projects/Command-Center.md)
 
-[1 PR](https://github.com/ChadFarrow/Command-Center/pulls) (1 draft) · private repo, counts only
+[1 PR](https://github.com/ChadFarrow/Command-Center/pulls) (1 draft, 1 merge conflict) · private repo, counts only
 
 #### [small-group-scoop](projects/small-group-scoop.md)
 
