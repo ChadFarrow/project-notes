@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-05 12:44 UTC
+# Dashboard — 2026-12-05 13:19 UTC
 
-32 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
+29 open PRs · 11 open issues · 150 branches with no PR · 46 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -91,11 +91,9 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-6 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+4 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#799 Say "music playlists" where only music is meant](https://github.com/ChadFarrow/boostmebitch/pull/799) — opened 27 minutes ago · draft
-- PR [#801 fix(menus): MORE and the ⋯ menus stay on screen (measure the panel width)](https://github.com/ChadFarrow/boostmebitch/pull/801) — opened 2 minutes ago · draft
-- PR [#800 New shows every row; DOWNLOAD + QUEUE ALL takes the whole list](https://github.com/ChadFarrow/boostmebitch/pull/800) — opened 5 minutes ago · draft
+- PR [#800 New shows every row; DOWNLOAD + QUEUE ALL takes the whole list](https://github.com/ChadFarrow/boostmebitch/pull/800) — opened 40 minutes ago · draft
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 8 hours ago · draft
 - PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 5 days ago · draft · merge conflict
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 14 days ago · draft · merge conflict
@@ -110,12 +108,6 @@
 - Branch [`libre-l1-pending`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l1-pending) — no PR
 - Branch [`fix/note-no-show-fallback-link`](https://github.com/ChadFarrow/boostmebitch/tree/fix/note-no-show-fallback-link) — no PR
 - [3 more branches with no PR](projects/boostmebitch.md)
-
-#### [ITDV-Lightning](projects/ITDV-Lightning.md)
-
-1 PR · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
-
-- PR [#30 fix(boostbox): store boost metadata through a server route](https://github.com/ChadFarrow/ITDV-Lightning/pull/30) — opened 33 minutes ago · draft
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
@@ -239,7 +231,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 ### Quiet — no open work
 
-[castr.me](projects/castr.me.md) · [Helipad-to-Nostr-BoostBot](projects/Helipad-to-Nostr-BoostBot.md) · [HGH-checker](projects/HGH-checker.md) · [lnaddress-music](projects/lnaddress-music.md) · [lnurl-test-feed](projects/lnurl-test-feed.md) · [msp-nsite-gateway](projects/msp-nsite-gateway.md) · [msp-podping-service](projects/msp-podping-service.md) · [musicL-playlist-updater](projects/musicL-playlist-updater.md) · [obsidian-candr](projects/obsidian-candr.md) · [onlyboosts](projects/onlyboosts.md) · [pc20-archive](projects/pc20-archive.md) · [pc20-clips](projects/pc20-clips.md) · [pc20-timeline](projects/pc20-timeline.md) · [pc20-wiki](projects/pc20-wiki.md) · [podcast-index-notify](projects/podcast-index-notify.md) · [project-notes](projects/project-notes.md) · [sidecar](projects/sidecar.md) · [sovereign-feeds](projects/sovereign-feeds.md) · [square-my-art](projects/square-my-art.md) · [thelounge-candr](projects/thelounge-candr.md) · [TRM-Lightning](projects/TRM-Lightning.md) · [v4v-core-rs](projects/v4v-core-rs.md) · [v4v-toolkit](projects/v4v-toolkit.md) · [vibe-kit](projects/vibe-kit.md) · [web-ui](projects/web-ui.md)
+[castr.me](projects/castr.me.md) · [Helipad-to-Nostr-BoostBot](projects/Helipad-to-Nostr-BoostBot.md) · [HGH-checker](projects/HGH-checker.md) · [ITDV-Lightning](projects/ITDV-Lightning.md) · [lnaddress-music](projects/lnaddress-music.md) · [lnurl-test-feed](projects/lnurl-test-feed.md) · [msp-nsite-gateway](projects/msp-nsite-gateway.md) · [msp-podping-service](projects/msp-podping-service.md) · [musicL-playlist-updater](projects/musicL-playlist-updater.md) · [obsidian-candr](projects/obsidian-candr.md) · [onlyboosts](projects/onlyboosts.md) · [pc20-archive](projects/pc20-archive.md) · [pc20-clips](projects/pc20-clips.md) · [pc20-timeline](projects/pc20-timeline.md) · [pc20-wiki](projects/pc20-wiki.md) · [podcast-index-notify](projects/podcast-index-notify.md) · [project-notes](projects/project-notes.md) · [sidecar](projects/sidecar.md) · [sovereign-feeds](projects/sovereign-feeds.md) · [square-my-art](projects/square-my-art.md) · [thelounge-candr](projects/thelounge-candr.md) · [TRM-Lightning](projects/TRM-Lightning.md) · [v4v-core-rs](projects/v4v-core-rs.md) · [v4v-toolkit](projects/v4v-toolkit.md) · [vibe-kit](projects/vibe-kit.md) · [web-ui](projects/web-ui.md)
 
 ## Stale — no push in 180+ days
 
