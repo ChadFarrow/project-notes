@@ -6,6 +6,7 @@
 - [ ] In development: Several publisher feeds for one album (role feeds for engineers, studios and songwriters): you asked the person who sent this feedback whether the Beta controls miss anything. Tell Claude their answer, then decide issue #182: A (the album side only) or B (MSP also makes role feeds).
 - [ ] In development: Tell Bacalao (Carlos): his album 'Technopolymère' (PI 7932079, https://bacalao.ch/podcast2/technopolymere/Technopolyme_re.xml) lists https://paypal.me/carlosbacalao as the Lightning recipient with split 80 (type node). No app can pay a PayPal link, so boosts skip his share. His album 'Bakalator' (PI 7719044) is fine (a walletofsatoshi Lightning address with split 100). The 'MSP 2.0' split of 1 shows the feed was made with MSP 2.0.
 - [ ] After merge: #189: Decide the Desktop fork: keep the review gate in MSP-2.0-Desktop-App, or delete checks.sh there after the sync copies it. Tell Claude which.
+- [ ] In development: #203 (podcast:person groups and podcast:pinned as the namespace spec says): the review gate approved it, but it conflicts with #201 in `ui-batch` (two lines; the fix keeps both sides). Tell Claude "resolve", or resolve it on GitHub yourself.
 - [ ] Before merge: #202: UI batch with #201 (real file sizes, marked guesses and larger art for Bandzoogle feeds).
   - [ ] Test it on the preview, https://msp-2-0-git-ui-batch-chadfs-projects.vercel.app (the steps are in #202).
   - [ ] Remove the label `hold`, mark #202 ready, and merge it.
