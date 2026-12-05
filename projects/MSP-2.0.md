@@ -49,7 +49,7 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 
 ### Pull requests (4)
 
-- [#203 Write podcast:person groups and podcast:pinned as the namespace spec says](https://github.com/ChadFarrow/MSP-2.0/pull/203) — opened 2026-12-05 · draft · merge conflict
+- [#203 Write podcast:person groups and podcast:pinned as the namespace spec says](https://github.com/ChadFarrow/MSP-2.0/pull/203) — opened 2026-12-05 · merge conflict
 - [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 2026-12-03 · draft
 - [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 2026-11-03 · draft · merge conflict
 - [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 2026-06-04 · draft · merge conflict
