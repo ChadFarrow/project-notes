@@ -28,9 +28,6 @@
   - [ ] Computer: decide the signer prompt. On Amber or Clave, Disconnect and a switch away from Spark now ask for a signature; with no answer in 120 s, the wallet window says "Spark is turned off on this device only". Tell Claude: keep it, or change it
   - [ ] Computer: accept or refuse the limits in `docs/wallets.md`, "Known limits, accepted" (a relay the read never reached, clock skew, NWC's restore counts as the press). Then merge #743 into `ui-batch`, or tell Claude to
 
-- [ ] After merge: #830 the alpha site. https://alpha.boostmebitch.com serves the branch `alpha`, which holds the `ui-batch` code with an ALPHA tag. It merged into `ui-batch` on 2026-12-06 (791567a3), and its build passed the ALPHA test
-  - [ ] Computer: at Namecheap, add a DNS record for boostmebitch.com: type A, host `alpha`, value `76.76.21.21` (the same as `beta`). Then open https://alpha.boostmebitch.com on your phone and add it to the home screen. Remove the record only together with the Vercel domain
-
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
