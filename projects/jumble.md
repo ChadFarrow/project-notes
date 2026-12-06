@@ -22,10 +22,9 @@ A user-friendly Nostr client for exploring relay feeds
 
 - **Repo:** [ChadFarrow/jumble](https://github.com/ChadFarrow/jumble) · TypeScript · fork of CodyTseng/jumble
 
-### Pull requests (2)
+### Pull requests (1)
 
 - [#13 Plan: sync Jumble Chad settings between the Mac and the laptop (Chad decides)](https://github.com/ChadFarrow/jumble/pull/13) — opened 2026-12-06 · draft
-- [#12 feat(fork): Jumble Chad for the Linux laptop (AppImage, install over ssh)](https://github.com/ChadFarrow/jumble/pull/12) — opened 2026-12-06
 
 ### Branches with no open PR (17)
 
