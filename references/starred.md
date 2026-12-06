@@ -44,6 +44,7 @@
 - [podcast-platform-links](https://github.com/nathangathright/podcast-platform-links) - No description
 
 ## Other
+- [cc-intelligent-ui](https://github.com/razorback16/cc-intelligent-ui) - Claude's answers, rendered: Markdown, math, charts and diagrams drawn in the Claude Code terminal. Independent project, not affiliated with Anthropic.
 - [gruuv](https://github.com/hardran3/gruuv) - No description
 - [ai-music-detector](https://github.com/v4vmusic/ai-music-detector) - A library for detecting ai generated songs
 - [HitIt](https://github.com/InTheMorning/HitIt) - Hit It! is a tool for discovering, curating, and broadcasting RSS-based music using a local audio file library.
@@ -118,4 +119,4 @@
 - [podverse-rn](https://github.com/podverse/podverse-rn) - Podverse mobile app written in React Native for iOS, Android, and F-Droid
 
 ---
-*Last synced: 2026-12-06 16:40 UTC*
+*Last synced: 2026-12-06 20:47 UTC*
