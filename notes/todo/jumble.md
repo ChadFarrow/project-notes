@@ -1,1 +1,0 @@
-- [ ] In development: Phone: settings sync between the Mac and the laptop (#13). Answer 3 questions: how you sign in to Jumble Chad (nsec or Clave); option A, A2 or B; all write relays or only Haven
