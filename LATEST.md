@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-06 16:01 UTC
+# Dashboard — 2026-12-06 16:12 UTC
 
-32 open PRs · 11 open issues · 152 branches with no PR · 46 tracked repos (12 not tracked)
+31 open PRs · 11 open issues · 153 branches with no PR · 46 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -13,8 +13,8 @@
 - **libre-listener-wallet-monorepo** [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — idle 8 days · checks passing
 - **libre-listener-wallet-monorepo** [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — idle 8 days · checks passing
 - **libre-listener-wallet-monorepo** [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — idle 8 days · checks passing
-- **libre-listener-wallet-monorepo** [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — idle 7 days · checks passing
-- **libre-listener-wallet-monorepo** [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — idle 7 days · checks passing
+- **libre-listener-wallet-monorepo** [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — idle 8 days · checks passing
+- **libre-listener-wallet-monorepo** [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — idle 8 days · checks passing
 - **libre-listener-wallet-monorepo** [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — idle 7 days · checks passing
 - **libre-listener-wallet-monorepo** [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — idle 7 days · checks passing
 
@@ -84,8 +84,8 @@
 
 - PR [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — opened 7 days ago
 - PR [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — opened 7 days ago
-- PR [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — opened 7 days ago
-- PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 7 days ago
+- PR [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — opened 8 days ago
+- PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 8 days ago
 - PR [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 8 days ago
 - PR [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — opened 8 days ago
 - PR [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — opened 8 days ago
@@ -130,7 +130,7 @@
 
 4 PRs · 4 issues · 1 branch with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 5 minutes ago · draft
+- PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 15 minutes ago · draft
 - PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 2 days ago · draft
 - PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft · merge conflict
 - PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 33 days ago · draft · merge conflict
@@ -201,9 +201,9 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [jumble](projects/jumble.md)
 
-1 PR · 17 branches with no PR
+18 branches with no PR
 
-- PR [#13 Plan: sync Jumble Chad settings between the Mac and the laptop (Chad decides)](https://github.com/ChadFarrow/jumble/pull/13) — opened 40 minutes ago · draft
+- Branch [`fork/settings-sync-plan`](https://github.com/ChadFarrow/jumble/tree/fork/settings-sync-plan) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/jumble/tree/beta) — no PR
 - Branch [`feat/cod-93-mute-note-notifications`](https://github.com/ChadFarrow/jumble/tree/feat/cod-93-mute-note-notifications) — no PR
 - Branch [`feat/cod-6-follow-lists`](https://github.com/ChadFarrow/jumble/tree/feat/cod-6-follow-lists) — no PR
@@ -213,8 +213,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 - Branch [`feat/android`](https://github.com/ChadFarrow/jumble/tree/feat/android) — no PR
 - Branch [`chore/dependency-upgrades`](https://github.com/ChadFarrow/jumble/tree/chore/dependency-upgrades) — no PR
 - Branch [`bot/issue-68-profile-card-clicks`](https://github.com/ChadFarrow/jumble/tree/bot/issue-68-profile-card-clicks) — no PR
-- Branch [`bot/issue-59-navigation-restore`](https://github.com/ChadFarrow/jumble/tree/bot/issue-59-navigation-restore) — no PR
-- [7 more branches with no PR](projects/jumble.md)
+- [8 more branches with no PR](projects/jumble.md)
 
 #### [onlyboosts](projects/onlyboosts.md)
 

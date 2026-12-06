@@ -22,11 +22,7 @@ A user-friendly Nostr client for exploring relay feeds
 
 - **Repo:** [ChadFarrow/jumble](https://github.com/ChadFarrow/jumble) · TypeScript · fork of CodyTseng/jumble
 
-### Pull requests (1)
-
-- [#13 Plan: sync Jumble Chad settings between the Mac and the laptop (Chad decides)](https://github.com/ChadFarrow/jumble/pull/13) — opened 2026-12-06 · draft
-
-### Branches with no open PR (17)
+### Branches with no open PR (18)
 
 - [`beta`](https://github.com/ChadFarrow/jumble/tree/beta)
 - [`bot/issue-23-web-update-prompt`](https://github.com/ChadFarrow/jumble/tree/bot/issue-23-web-update-prompt)
@@ -44,5 +40,6 @@ A user-friendly Nostr client for exploring relay feeds
 - [`feat/relay-observability`](https://github.com/ChadFarrow/jumble/tree/feat/relay-observability)
 - [`fix/prevent-double-zaps`](https://github.com/ChadFarrow/jumble/tree/fix/prevent-double-zaps)
 - [`fix/xss-content-isolation`](https://github.com/ChadFarrow/jumble/tree/fix/xss-content-isolation)
+- [`fork/settings-sync-plan`](https://github.com/ChadFarrow/jumble/tree/fork/settings-sync-plan)
 - [`perf/virtualize-note-list`](https://github.com/ChadFarrow/jumble/tree/perf/virtualize-note-list)
 <!-- AUTO:END -->
