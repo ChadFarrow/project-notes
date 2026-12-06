@@ -1,2 +1,2 @@
 - [ ] In development: Phone: settings sync between the Mac and the laptop (#13). Answer 3 questions: how you sign in to Jumble Chad (nsec or Clave); option A, A2 or B; all write relays or only Haven
-- [ ] Before merge: Computer: GitHub Actions started no run for #12 (Linux laptop build). Look at the fork's Actions tab, or tell an agent to merge it on the local checks
+- [ ] Before merge: Computer: GitHub Actions starts no run for #12 (Linux laptop build), also after an empty commit and a close and reopen. Look at the fork's Actions tab, or tell an agent to merge it on the local checks
