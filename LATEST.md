@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-06 04:36 UTC
+# Dashboard — 2026-12-06 15:35 UTC
 
-30 open PRs · 11 open issues · 152 branches with no PR · 46 tracked repos (12 not tracked)
+32 open PRs · 11 open issues · 152 branches with no PR · 46 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -8,7 +8,7 @@
 
 ### Ready to merge — idle 7+ days (14)
 
-- **small-group-scoop** [6 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 15 to 17 days · private repo, counts only
+- **small-group-scoop** [6 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 15 to 18 days · private repo, counts only
 - **libre-listener-wallet-monorepo** [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — idle 8 days · checks passing
 - **libre-listener-wallet-monorepo** [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — idle 8 days · checks passing
 - **libre-listener-wallet-monorepo** [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — idle 7 days · checks passing
@@ -100,10 +100,10 @@
 4 PRs · 2 issues · 13 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 1 day ago · draft
-- PR [#821 Plan: save each download piece to storage as it arrives (no build yet)](https://github.com/ChadFarrow/boostmebitch/pull/821) — opened 4 hours ago · draft
+- PR [#821 Plan: save each download piece to storage as it arrives (no build yet)](https://github.com/ChadFarrow/boostmebitch/pull/821) — opened 15 hours ago · draft
 - PR [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 6 days ago · draft · merge conflict
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 15 days ago · draft · merge conflict
-- Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 5 hours ago
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 16 days ago · draft · merge conflict
+- Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 16 hours ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
@@ -131,8 +131,8 @@
 3 PRs · 4 issues · 1 branch with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
 - PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 2 days ago · draft
-- PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft
-- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 33 days ago · draft
+- PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft · merge conflict
+- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 33 days ago · draft · merge conflict
 - Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
 
 #### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
@@ -168,7 +168,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 1 PR · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 5 hours ago · draft · for [boostmebitch](projects/boostmebitch.md)
+- PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 16 hours ago · draft · for [boostmebitch](projects/boostmebitch.md)
 
 ### Podcasting 2.0 reference
 
@@ -198,6 +198,24 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 ### Uncategorized
 
+#### [jumble](projects/jumble.md)
+
+2 PRs · 17 branches with no PR
+
+- PR [#12 feat(fork): Jumble Chad for the Linux laptop (AppImage, install over ssh)](https://github.com/ChadFarrow/jumble/pull/12) — opened 23 minutes ago
+- PR [#13 Plan: sync Jumble Chad settings between the Mac and the laptop (Chad decides)](https://github.com/ChadFarrow/jumble/pull/13) — opened 14 minutes ago · draft
+- Branch [`beta`](https://github.com/ChadFarrow/jumble/tree/beta) — no PR
+- Branch [`feat/cod-93-mute-note-notifications`](https://github.com/ChadFarrow/jumble/tree/feat/cod-93-mute-note-notifications) — no PR
+- Branch [`feat/cod-6-follow-lists`](https://github.com/ChadFarrow/jumble/tree/feat/cod-6-follow-lists) — no PR
+- Branch [`feat/cod-92-distinguish-notification-types`](https://github.com/ChadFarrow/jumble/tree/feat/cod-92-distinguish-notification-types) — no PR
+- Branch [`feat/nip-cd-post-editor`](https://github.com/ChadFarrow/jumble/tree/feat/nip-cd-post-editor) — no PR
+- Branch [`fix/prevent-double-zaps`](https://github.com/ChadFarrow/jumble/tree/fix/prevent-double-zaps) — no PR
+- Branch [`feat/android`](https://github.com/ChadFarrow/jumble/tree/feat/android) — no PR
+- Branch [`chore/dependency-upgrades`](https://github.com/ChadFarrow/jumble/tree/chore/dependency-upgrades) — no PR
+- Branch [`bot/issue-68-profile-card-clicks`](https://github.com/ChadFarrow/jumble/tree/bot/issue-68-profile-card-clicks) — no PR
+- Branch [`bot/issue-59-navigation-restore`](https://github.com/ChadFarrow/jumble/tree/bot/issue-59-navigation-restore) — no PR
+- [7 more branches with no PR](projects/jumble.md)
+
 #### [onlyboosts](projects/onlyboosts.md)
 
 2 branches with no PR
@@ -212,22 +230,6 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 #### [small-group-scoop](projects/small-group-scoop.md)
 
 [10 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) (4 merge conflicts) · private repo, counts only · watches [SpencerPearson/small-group-scoop](https://github.com/SpencerPearson/small-group-scoop) (private · 1 PR, 5 issues · 3 opened by you)
-
-#### [jumble](projects/jumble.md)
-
-17 branches with no PR
-
-- Branch [`beta`](https://github.com/ChadFarrow/jumble/tree/beta) — no PR
-- Branch [`feat/cod-93-mute-note-notifications`](https://github.com/ChadFarrow/jumble/tree/feat/cod-93-mute-note-notifications) — no PR
-- Branch [`feat/cod-6-follow-lists`](https://github.com/ChadFarrow/jumble/tree/feat/cod-6-follow-lists) — no PR
-- Branch [`feat/cod-92-distinguish-notification-types`](https://github.com/ChadFarrow/jumble/tree/feat/cod-92-distinguish-notification-types) — no PR
-- Branch [`feat/nip-cd-post-editor`](https://github.com/ChadFarrow/jumble/tree/feat/nip-cd-post-editor) — no PR
-- Branch [`fix/prevent-double-zaps`](https://github.com/ChadFarrow/jumble/tree/fix/prevent-double-zaps) — no PR
-- Branch [`feat/android`](https://github.com/ChadFarrow/jumble/tree/feat/android) — no PR
-- Branch [`chore/dependency-upgrades`](https://github.com/ChadFarrow/jumble/tree/chore/dependency-upgrades) — no PR
-- Branch [`bot/issue-68-profile-card-clicks`](https://github.com/ChadFarrow/jumble/tree/bot/issue-68-profile-card-clicks) — no PR
-- Branch [`bot/issue-59-navigation-restore`](https://github.com/ChadFarrow/jumble/tree/bot/issue-59-navigation-restore) — no PR
-- [7 more branches with no PR](projects/jumble.md)
 
 #### [alby-go](projects/alby-go.md)
 
