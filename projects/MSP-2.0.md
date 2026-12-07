@@ -61,7 +61,8 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - [#21 Make feed layout match the DeMu template.](https://github.com/ChadFarrow/MSP-2.0/issues/21) — opened 2026-01-27
 - [#13 Support \<podcast:category\> - RFC](https://github.com/ChadFarrow/MSP-2.0/issues/13) — opened 2026-01-19 · by Kolomona
 
-### Branches with no open PR (1)
+### Branches with no open PR (2)
 
 - [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk)
+- [`feat/move-tour`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/move-tour)
 <!-- AUTO:END -->
