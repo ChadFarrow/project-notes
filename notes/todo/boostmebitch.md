@@ -28,6 +28,12 @@
   - [ ] Computer: decide the signer prompt. On Amber or Clave, Disconnect and a switch away from Spark now ask for a signature; with no answer in 120 s, the wallet window says "Spark is turned off on this device only". Tell Claude: keep it, or change it
   - [ ] Computer: accept or refuse the limits in `docs/wallets.md`, "Known limits, accepted" (a relay the read never reached, clock skew, NWC's restore counts as the press). Then merge #743 into `ui-batch`, or tell Claude to
 
+- [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Four features wait for a step that only you can do; until then each one says it is off, or shows its own error
+  - [ ] Computer: turn on saving playlists on alpha. In a Terminal window, run `bash ~/Vibe/agent-dispatcher/handoffs/alpha-community-db-url.sh`. It asks for the Neon connection string with hidden input (Neon console, Connect), tests it, and sets `COMMUNITY_DB_URL` on Vercel Preview for the branch `alpha`. Then tell bob "db: done", and an agent rebuilds alpha. It is the one real database of www and beta, so a playlist made on alpha is real
+  - [ ] Computer: turn on bug reports on alpha. In Vercel, project `boostmebitch`, Settings, Environment Variables: add `GITHUB_BUG_TOKEN` for Preview, branch `alpha`, type Sensitive, with the token that beta uses (or a new one with Issues write on ChadFarrow/boostmebitch). Then tell bob, and an agent rebuilds alpha
+  - [ ] Computer: turn on Google sign-in on alpha. In the Google Cloud console, add `https://alpha.boostmebitch.com` to the Authorized JavaScript origins of the OAuth client (`docs/ops.md`, first section). No rebuild is needed
+  - [ ] Computer: turn on the IRC chat on alpha. Add `https://alpha.boostmebitch.com` to `[allowed_origins]` in `gateway/config.conf` of thelounge-candr, then deploy the gateway on your box. An agent can make the config change for you; the deploy is yours
+
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
