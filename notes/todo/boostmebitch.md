@@ -34,6 +34,9 @@
   - [ ] Computer: turn on Google sign-in on alpha. In the Google Cloud console, add `https://alpha.boostmebitch.com` to the Authorized JavaScript origins of the OAuth client (`docs/ops.md`, first section). No rebuild is needed
   - [ ] Computer: turn on the IRC chat on alpha. Add `https://alpha.boostmebitch.com` to `[allowed_origins]` in `gateway/config.conf` of thelounge-candr, then deploy the gateway on your box. An agent can make the config change for you; the deploy is yours
 
+- [ ] Before merge: #846 lets alpha ask Buddy's site for the stamp and the signature of a boost note in Buddy's words (a song from a playlist BMB hosts), as www and beta do. Now such a note on alpha is signed with a one-time key. The review gate found no defect and escalated, because Buddy's real key would then sign notes that alpha's unfinished code builds. Draft with `hold`, so only you release it. The approver's question is in the PR comment
+  - [ ] Computer: decide. Yes: remove `hold` and merge #846 into main (head `91336c24`), or tell Claude to. No: close #846, and alpha keeps the one-time key for those notes
+
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
