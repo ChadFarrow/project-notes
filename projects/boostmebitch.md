@@ -33,11 +33,11 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
 ### Pull requests (5)
 
-- [#840 DeMu: the classic Music Side Project gets Steven Bell's original logo](https://github.com/ChadFarrow/boostmebitch/pull/840) — opened 2026-12-07
+- [#845 Playlists: a deploy with no database says saving is off (alpha)](https://github.com/ChadFarrow/boostmebitch/pull/845) — opened 2026-12-08 · draft
 - [#821 Plan: save each download piece to storage as it arrives (no build yet)](https://github.com/ChadFarrow/boostmebitch/pull/821) — opened 2026-12-06 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#743 feat(spark): a press writes the backup's "retired" tag (#736, part 2)](https://github.com/ChadFarrow/boostmebitch/pull/743) — opened 2026-11-30 · draft
