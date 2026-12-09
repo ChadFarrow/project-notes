@@ -1,2 +1,6 @@
 - [ ] In development: decide how StableKraft moves past Next 15.5.28 (#318). Next 15.5.29 strips `Content-Encoding` from route responses, so route-level gzip stops working. Options: a new way to compress the catalog JSON (agent work), or raw JSON (about 10 times the egress on the catalog routes). Either path also needs a Safari audio check, because 15.5.29 sends audio range responses without `Content-Length`
-- [ ] In development: decide the follow-up for two older payment-safety gaps that the #338 review found (details in the StableKraft topic chat, not here).
+- [ ] In development: decide the follow-up for the payment-safety items that the #338 review found: two older gaps and a check on the keys a feed can put into a keysend (details in the StableKraft topic chat, not here).
+
+- [ ] After merge: one real test of #338 and #339 with bob (live since 2026-12-09; Chad asked to keep this line). The agent memory holds the expected numbers.
+  - [ ] Phone: a 100 sat chapter AutoBoost on Homegrown Hits 160 across the song "Stoned" (10:56). Expect each Alby payment to carry its own account, two entries that name one account to get two payments, a Fountain payment, and no 2 sat StableKraft fee.
+  - [ ] Computer: a Boost button boost of 103 sats on "Silk road" (Protologic music, Daniel Aragay). Expect two payments, 100 and 3, plus the 2 sat StableKraft fee.
