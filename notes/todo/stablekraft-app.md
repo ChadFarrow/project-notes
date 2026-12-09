@@ -1,6 +1,9 @@
 - [ ] In development: decide how StableKraft moves past Next 15.5.28 (#318). Next 15.5.29 strips `Content-Encoding` from route responses, so route-level gzip stops working. Options: a new way to compress the catalog JSON (agent work), or raw JSON (about 10 times the egress on the catalog routes). Either path also needs a Safari audio check, because 15.5.29 sends audio range responses without `Content-Length`
-- [ ] In development: decide the follow-up for the payment-safety items that the #338 review found: two older gaps and a check on the keys a feed can put into a keysend (details in the private handoff `agent-dispatcher/handoffs/stablekraft-payment-safety-2026-12-09.md` on the Mac mini, not here).
+- [ ] In development: decide #340 (on hold). It pays an LNURL invoice only when it is for exactly the amount asked. A Lightning Address server that rounds the amount then gets no payment, and the boost report shows `invoice-mismatch`. Remove `hold` and merge after the show (not between 18:30 and 01:00): a merge to `main` deploys.
+- [ ] In development: decide #341 (on hold). A keysend is sent once, and a keysend the wallet did not confirm is not paid again over LNURL. Check the list of errors that mean "nothing was sent" in `lib/lightning/keysend-outcome.ts`. It is a UI job: after your OK it goes to `ui-batch`.
 
 - [ ] After merge: one real test of #338 and #339 with bob (live since 2026-12-09; Chad asked to keep this line). The agent memory holds the expected numbers.
   - [ ] Phone: a 100 sat chapter AutoBoost on Homegrown Hits 160 across the song "Stoned" (10:56). Expect each Alby payment to carry its own account, two entries that name one account to get two payments, a Fountain payment, and no 2 sat StableKraft fee.
   - [ ] Computer: a Boost button boost of 103 sats on "Silk road" (Protologic music, Daniel Aragay). Expect two payments, 100 and 3, plus the 2 sat StableKraft fee.
+
+- [ ] After merge: one real test of #340 and #341 with bob: a small Boost button boost to an album whose split has a Lightning Address row and a node row. Expect each row paid once, and no `invoice-mismatch` or `outcome-unknown` in the /admin diagnostics.
