@@ -24,8 +24,9 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (4)
+### Pull requests (5)
 
+- [#343 Track-end AutoBoost: report the rows it left unpaid, and warn on a partial boost](https://github.com/ChadFarrow/stablekraft-app/pull/343) — opened 2026-12-09 · draft
 - [#342 Harden the server side of the LNURL paths: remove an unused route, guard server fetches, check the description hash, add a rate limit](https://github.com/ChadFarrow/stablekraft-app/pull/342) — opened 2026-12-09 · draft
 - [#341 Send each keysend once; check a feed's routing record before a keysend](https://github.com/ChadFarrow/stablekraft-app/pull/341) — opened 2026-12-09 · draft
 - [#340 Check the invoice amount before paying an LNURL invoice](https://github.com/ChadFarrow/stablekraft-app/pull/340) — opened 2026-12-09 · draft
