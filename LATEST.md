@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-09 10:28 UTC
+# Dashboard — 2026-12-09 11:07 UTC
 
-32 open PRs · 11 open issues · 162 branches with no PR · 47 tracked repos (12 not tracked)
+29 open PRs · 11 open issues · 162 branches with no PR · 47 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -97,19 +97,16 @@
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
-3 PRs · 1 issue · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+1 PR · 1 issue · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#338 Chapter AutoBoost: keep each entry's routing key, never combine split entries, no 2 sat fee](https://github.com/ChadFarrow/stablekraft-app/pull/338) — opened 52 minutes ago · draft
-- PR [#339 Pay a feed's fee row on top of 100; boost readers apply the fee rule at read time](https://github.com/ChadFarrow/stablekraft-app/pull/339) — opened 38 minutes ago · draft
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
 - Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
 - Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-3 PRs · 2 issues · 18 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (3 PRs, 1 issue)
+2 PRs · 2 issues · 18 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#867 Old show links open under their tab (follow-up to #866)](https://github.com/ChadFarrow/boostmebitch/pull/867) — opened 22 minutes ago · draft
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 4 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 18 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 3 days ago
@@ -170,7 +167,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [PC20-Nostr](projects/PC20-Nostr.md)
 
-1 PR · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (3 PRs, 1 issue)
+1 PR · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
 - PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 3 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
 

@@ -24,10 +24,8 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (3)
+### Pull requests (1)
 
-- [#339 Pay a feed's fee row on top of 100; boost readers apply the fee rule at read time](https://github.com/ChadFarrow/stablekraft-app/pull/339) — opened 2026-12-09 · draft
-- [#338 Chapter AutoBoost: keep each entry's routing key, never combine split entries, no 2 sat fee](https://github.com/ChadFarrow/stablekraft-app/pull/338) — opened 2026-12-09 · draft
 - [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2026-09-19 · draft
 
 ### Issues (1)
