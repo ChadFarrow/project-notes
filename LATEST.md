@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-09 22:49 UTC
+# Dashboard — 2026-12-09 22:52 UTC
 
 35 open PRs · 11 open issues · 162 branches with no PR · 47 tracked repos (12 not tracked)
 
@@ -99,7 +99,7 @@
 
 5 PRs · 1 issue · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#343 Track-end AutoBoost: report the rows it left unpaid, and warn on a partial boost](https://github.com/ChadFarrow/stablekraft-app/pull/343) — opened 5 minutes ago · draft
+- PR [#343 Track-end AutoBoost: report the rows it left unpaid, and warn on a partial boost](https://github.com/ChadFarrow/stablekraft-app/pull/343) — opened 8 minutes ago · draft
 - PR [#342 Harden the server side of the LNURL paths: remove an unused route, guard server fetches, check the description hash, add a rate limit](https://github.com/ChadFarrow/stablekraft-app/pull/342) — opened 2 hours ago · draft
 - PR [#341 Send each keysend once; check a feed's routing record before a keysend](https://github.com/ChadFarrow/stablekraft-app/pull/341) — opened 3 hours ago · draft
 - PR [#340 Check the invoice amount before paying an LNURL invoice](https://github.com/ChadFarrow/stablekraft-app/pull/340) — opened 3 hours ago · draft
