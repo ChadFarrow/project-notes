@@ -24,8 +24,10 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (1)
+### Pull requests (3)
 
+- [#341 Send each keysend once; check a feed's routing record before a keysend](https://github.com/ChadFarrow/stablekraft-app/pull/341) — opened 2026-12-09 · draft
+- [#340 Check the invoice amount before paying an LNURL invoice](https://github.com/ChadFarrow/stablekraft-app/pull/340) — opened 2026-12-09 · draft
 - [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2026-09-19 · draft
 
 ### Issues (1)
