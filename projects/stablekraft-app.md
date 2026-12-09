@@ -27,7 +27,7 @@ Stablekraft application
 ### Pull requests (3)
 
 - [#339 Pay a feed's fee row on top of 100; boost readers apply the fee rule at read time](https://github.com/ChadFarrow/stablekraft-app/pull/339) — opened 2026-12-09 · draft
-- [#338 Chapter AutoBoost: keep the routing key, merge by destination, send the 2 sat fee](https://github.com/ChadFarrow/stablekraft-app/pull/338) — opened 2026-12-09 · draft
+- [#338 Chapter AutoBoost: keep each entry's routing key, never combine split entries, no 2 sat fee](https://github.com/ChadFarrow/stablekraft-app/pull/338) — opened 2026-12-09 · draft
 - [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2026-09-19 · draft
 
 ### Issues (1)
