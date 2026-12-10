@@ -24,10 +24,8 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (3)
+### Pull requests (1)
 
-- [#349 Patch npm audit holes with non-major updates (deps report 2026-12-10)](https://github.com/ChadFarrow/stablekraft-app/pull/349) — opened 2026-12-10 · draft
-- [#348 No new payment for a split row after its timer fires; honest AutoBoost toast for an unconfirmed row](https://github.com/ChadFarrow/stablekraft-app/pull/348) — opened 2026-12-10 · draft
 - [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2026-09-19 · draft
 
 ### Issues (1)
