@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (5)
 
-- [#880 A script-src CSP with a per-request nonce (#877)](https://github.com/ChadFarrow/boostmebitch/pull/880) — opened 2026-12-10 · draft · checks pending
+- [#880 A script-src CSP with a per-request nonce (#877)](https://github.com/ChadFarrow/boostmebitch/pull/880) — opened 2026-12-10 · draft
 - [#878 Site note: sign only http, https, nostr and lightning links; correct the key-at-rest text (#877, items 1 and 4)](https://github.com/ChadFarrow/boostmebitch/pull/878) — opened 2026-12-10 · draft
 - [#869 Desktop: a left rail for the dock, and a solid panel under lists (UI review 8, 9)](https://github.com/ChadFarrow/boostmebitch/pull/869) — opened 2026-12-09 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft

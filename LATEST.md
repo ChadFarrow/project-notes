@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-10 16:42 UTC
+# Dashboard — 2026-12-10 16:47 UTC
 
-35 open PRs · 12 open issues · 162 branches with no PR · 47 tracked repos (12 not tracked)
+34 open PRs · 12 open issues · 162 branches with no PR · 47 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -22,7 +22,7 @@
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#877 Security hardening recommendations after the Primal worm](https://github.com/ChadFarrow/boostmebitch/issues/877) — opened 2 hours ago · by ReedBTC
+- [#877 Security hardening recommendations after the Primal worm](https://github.com/ChadFarrow/boostmebitch/issues/877) — opened 2 hours ago · by ReedBTC · 1 comment
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 32 days ago · 4 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2 months ago · 1 comment
 
@@ -100,7 +100,7 @@
 
 5 PRs · 3 issues · 18 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#880 A script-src CSP with a per-request nonce (#877)](https://github.com/ChadFarrow/boostmebitch/pull/880) — opened 31 minutes ago · draft · checks pending
+- PR [#880 A script-src CSP with a per-request nonce (#877)](https://github.com/ChadFarrow/boostmebitch/pull/880) — opened 36 minutes ago · draft
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 5 days ago · draft
 - PR [#878 Site note: sign only http, https, nostr and lightning links; correct the key-at-rest text (#877, items 1 and 4)](https://github.com/ChadFarrow/boostmebitch/pull/878) — opened 1 hour ago · draft
 - PR [#869 Desktop: a left rail for the dock, and a solid panel under lists (UI review 8, 9)](https://github.com/ChadFarrow/boostmebitch/pull/869) — opened 21 hours ago · draft
@@ -130,20 +130,19 @@
 
 #### [MSP-2.0](projects/MSP-2.0.md)
 
-6 PRs · 4 issues · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
+5 PRs · 4 issues · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#213 Tell a returning artist what is new since their feed was made](https://github.com/ChadFarrow/MSP-2.0/pull/213) — opened 8 minutes ago · draft · checks pending
+- PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 6 days ago · draft · checks pending
 - PR [#207 Plan host connect: base URL and zip, bucket upload, Desktop SFTP](https://github.com/ChadFarrow/MSP-2.0/pull/207) — opened 2 days ago · draft
 - PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 4 days ago · draft
-- PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 6 days ago · draft
-- PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft
-- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 37 days ago · draft
+- PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft · merge conflict
+- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 37 days ago · draft · merge conflict
 - Branch [`feat/move-tour`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/move-tour) — no PR
 - Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
 
 #### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
 
-1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (6 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
+1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (5 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
 
 - Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
 
