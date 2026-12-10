@@ -26,7 +26,7 @@ Stablekraft application
 
 ### Pull requests (3)
 
-- [#349 Patch npm audit holes with non-major updates (deps report 2026-12-10)](https://github.com/ChadFarrow/stablekraft-app/pull/349) — opened 2026-12-10 · draft · checks pending
+- [#349 Patch npm audit holes with non-major updates (deps report 2026-12-10)](https://github.com/ChadFarrow/stablekraft-app/pull/349) — opened 2026-12-10 · draft
 - [#348 No new payment for a split row after its timer fires; honest AutoBoost toast for an unconfirmed row](https://github.com/ChadFarrow/stablekraft-app/pull/348) — opened 2026-12-10 · draft
 - [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2026-09-19 · draft
 

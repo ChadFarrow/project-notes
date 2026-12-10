@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-10 14:59 UTC
+# Dashboard — 2026-12-10 15:02 UTC
 
 34 open PRs · 12 open issues · 163 branches with no PR · 47 tracked repos (12 not tracked)
 
@@ -22,7 +22,7 @@
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#877 Security hardening recommendations after the Primal worm](https://github.com/ChadFarrow/boostmebitch/issues/877) — opened 19 minutes ago · by ReedBTC
+- [#877 Security hardening recommendations after the Primal worm](https://github.com/ChadFarrow/boostmebitch/issues/877) — opened 22 minutes ago · by ReedBTC
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 32 days ago · 4 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2 months ago · 1 comment
 
@@ -100,8 +100,8 @@
 
 3 PRs · 1 issue · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#349 Patch npm audit holes with non-major updates (deps report 2026-12-10)](https://github.com/ChadFarrow/stablekraft-app/pull/349) — opened 1 minute ago · draft · checks pending
-- PR [#348 No new payment for a split row after its timer fires; honest AutoBoost toast for an unconfirmed row](https://github.com/ChadFarrow/stablekraft-app/pull/348) — opened 10 minutes ago · draft
+- PR [#349 Patch npm audit holes with non-major updates (deps report 2026-12-10)](https://github.com/ChadFarrow/stablekraft-app/pull/349) — opened 4 minutes ago · draft
+- PR [#348 No new payment for a split row after its timer fires; honest AutoBoost toast for an unconfirmed row](https://github.com/ChadFarrow/stablekraft-app/pull/348) — opened 14 minutes ago · draft
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
 - Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
 - Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
