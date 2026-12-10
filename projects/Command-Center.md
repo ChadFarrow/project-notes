@@ -21,7 +21,7 @@
 ## Live status
 
 - **Repo:** [ChadFarrow/Command-Center](https://github.com/ChadFarrow/Command-Center) · private
-- **Open work:** [2 branches with no PR](https://github.com/ChadFarrow/Command-Center/branches)
+- **Open work:** [2 PRs](https://github.com/ChadFarrow/Command-Center/pulls) (2 drafts) · [2 branches with no PR](https://github.com/ChadFarrow/Command-Center/branches)
 
 _A private repo: this public note shows counts only, never a title or a branch name._
 <!-- AUTO:END -->
