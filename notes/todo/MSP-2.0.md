@@ -10,6 +10,6 @@
   - [ ] Test it on the preview, https://msp-2-0-git-ui-batch-chadfs-projects.vercel.app (the steps are in #202).
   - [ ] Remove the label `hold`, mark #202 ready, and merge it.
 - [ ] In development: Hide your MSP test feeds from apps (podcast:block). Tell Claude when each step is done.
-  - [ ] Computer: Open 'Test music feed' (PI 7661364) in MSP. Set Listing to 'Hidden everywhere' and save. The save also sends a podping.
+  - [ ] Computer: Open 'Test music feed' (PI 7661364) in MSP. Set Listing to 'Hidden everywhere' and save. The save also sends a podping. Then Claude waits 100 s and sends a PI hub/pubnotify for 7661364, because PI still has the old msp.podtards.com URL.
   - [ ] Computer: Do the same for the MSP copy of 'Demo Album', https://musicsideproject.com/api/hosted/95761582-a064-4430-8192-4571d8d3715b.xml.
   - [ ] Decide 'Demo Album' PI 7641898: its feed URL is a content-addressed file on podtards.com (Haven's Blossom store), which cannot change. A: ask Podcast Index to remove 7641898 (and the dead duplicate 7660995). B: delete that file from Blossom with your key, so the entry goes dead. C: leave it. Tell Claude A, B or C.
