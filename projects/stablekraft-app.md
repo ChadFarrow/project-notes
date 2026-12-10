@@ -24,13 +24,10 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (6)
+### Pull requests (3)
 
-- [#346 Harden outbound fetch in the music track parser; clamp music-tracks paging; filter track updates; fix remote item guid lookup](https://github.com/ChadFarrow/stablekraft-app/pull/346) — opened 2026-12-10 · draft
-- [#343 Track-end AutoBoost: report the rows it left unpaid, and warn on a partial boost](https://github.com/ChadFarrow/stablekraft-app/pull/343) — opened 2026-12-09 · draft
-- [#342 Harden the server side of the LNURL paths: remove an unused route, guard server fetches, check the description hash, add a rate limit](https://github.com/ChadFarrow/stablekraft-app/pull/342) — opened 2026-12-09 · draft
-- [#341 Send each keysend once; check a feed's routing record before a keysend](https://github.com/ChadFarrow/stablekraft-app/pull/341) — opened 2026-12-09 · draft
-- [#340 Check the invoice amount before paying an LNURL invoice](https://github.com/ChadFarrow/stablekraft-app/pull/340) — opened 2026-12-09 · draft
+- [#349 Patch npm audit holes with non-major updates (deps report 2026-12-10)](https://github.com/ChadFarrow/stablekraft-app/pull/349) — opened 2026-12-10 · draft · checks pending
+- [#348 No new payment for a split row after its timer fires; honest AutoBoost toast for an unconfirmed row](https://github.com/ChadFarrow/stablekraft-app/pull/348) — opened 2026-12-10 · draft
 - [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2026-09-19 · draft
 
 ### Issues (1)

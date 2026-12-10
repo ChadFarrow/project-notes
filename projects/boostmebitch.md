@@ -33,18 +33,17 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (6 PRs, 1 issue)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (3 PRs, 1 issue)
 
-### Pull requests (5)
+### Pull requests (3)
 
-- [#876 Fix the red e2e scripts on ui-batch: moment link vs live pick-up, stall line, stale tests](https://github.com/ChadFarrow/boostmebitch/pull/876) — opened 2026-12-10 · draft
-- [#870 Sign-in: link Sidecar, Clave and Amber to where a new user gets them](https://github.com/ChadFarrow/boostmebitch/pull/870) — opened 2026-12-10 · draft
 - [#869 Desktop: a left rail for the dock, and a solid panel under lists (UI review 8, 9)](https://github.com/ChadFarrow/boostmebitch/pull/869) — opened 2026-12-09 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
-### Issues (2)
+### Issues (3)
 
+- [#877 Security hardening recommendations after the Primal worm](https://github.com/ChadFarrow/boostmebitch/issues/877) — opened 2026-12-10 · by ReedBTC
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
 
