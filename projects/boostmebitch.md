@@ -35,8 +35,9 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (5)
+### Pull requests (6)
 
+- [#884 fix(playlist): a playlist track is known by its own feed — no guessed heart guid, no playlist feed id](https://github.com/ChadFarrow/boostmebitch/pull/884) — opened 2026-12-10 · draft
 - [#880 A script-src CSP with a per-request nonce (#877)](https://github.com/ChadFarrow/boostmebitch/pull/880) — opened 2026-12-10 · draft
 - [#878 Site note: sign only http, https, nostr and lightning links; correct the key-at-rest text (#877, items 1 and 4)](https://github.com/ChadFarrow/boostmebitch/pull/878) — opened 2026-12-10 · draft
 - [#869 Desktop: a left rail for the dock, and a solid panel under lists (UI review 8, 9)](https://github.com/ChadFarrow/boostmebitch/pull/869) — opened 2026-12-09 · draft
