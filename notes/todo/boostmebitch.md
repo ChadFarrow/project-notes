@@ -62,9 +62,6 @@
 - #567 GIPHY grid on the boostmebuddy preview plays (2026-11-14).
 - #564 and #567 are merged and live (2026-11-14).
 
-- [ ] In development: #878 site note URI schemes + key-at-rest wording (#877, items 1 and 4), on hold. The review gate escalated it; the code and the tests are good
-  - [ ] Computer: decide the three points in the gate's comment on #878: the new rule (the site key signs only notes whose links are http, https, nostr or lightning), the LF gap that stays (`javascript:` + line break), and the false positives (a link with a port, `Re:boost`, `:fire:`). Then remove `hold` and merge on GitHub, or tell Claude what to change
-
 - [ ] In development: #880 the `script-src` CSP (#877, item 2), on hold. The review gate found no defect and escalated by rule (a CSP and `next.config.mjs`)
   - [ ] Computer: decide if the Vercel cost is fine: 13 routes that were static now render per request, on both brands
   - [ ] Computer: on the preview of #880, sign in with Sidecar in Firefox and with the Safari extension. If no signer appears and the console shows a `script-src` violation, tell Claude
