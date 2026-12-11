@@ -35,15 +35,13 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (3)
+### Pull requests (2)
 
-- [#869 Desktop: a left rail for the dock, and a solid panel under lists (UI review 8, 9)](https://github.com/ChadFarrow/boostmebitch/pull/869) — opened 2026-12-09 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft · checks pending
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
-### Issues (3)
+### Issues (2)
 
-- [#877 Security hardening recommendations after the Primal worm](https://github.com/ChadFarrow/boostmebitch/issues/877) — opened 2026-12-10 · by ReedBTC
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
 
