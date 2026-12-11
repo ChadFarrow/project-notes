@@ -26,7 +26,7 @@ Stablekraft application
 
 ### Pull requests (2)
 
-- [#352 Downloads: a song played from /downloads keeps its artist and value block](https://github.com/ChadFarrow/stablekraft-app/pull/352) — opened 2026-12-11 · draft
+- [#353 UI batch: changes for Chad to test](https://github.com/ChadFarrow/stablekraft-app/pull/353) — opened 2026-12-11 · draft · checks pending
 - [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2026-09-19 · draft
 
 ### Issues (1)

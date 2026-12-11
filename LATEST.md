@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-11 09:19 UTC
+# Dashboard — 2026-12-11 09:22 UTC
 
 39 open PRs · 12 open issues · 162 branches with no PR · 47 tracked repos (12 not tracked)
 
@@ -100,7 +100,7 @@
 
 2 PRs · 1 issue · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (1 PR), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#352 Downloads: a song played from /downloads keeps its artist and value block](https://github.com/ChadFarrow/stablekraft-app/pull/352) — opened 8 minutes ago · draft
+- PR [#353 UI batch: changes for Chad to test](https://github.com/ChadFarrow/stablekraft-app/pull/353) — opened just now · draft · checks pending
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
 - Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
 - Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
