@@ -25,10 +25,8 @@
 
 - [ ] After merge: #892 + #893 listener clips, on alpha only (in `ui-batch` since 2026-12-12). ✂ CLIP is in the player's ⋯ menu on alpha, and `/admin` › Clips can delete a clip and ban its maker. The clips table is on Neon, and saving clips and playlists works on alpha (agent test save and delete, 2026-12-12)
 
-- [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Three features wait for a step that only you can do; until then each one says it is off, or shows its own error
-  - [ ] Computer: turn on bug reports on alpha. In Vercel, project `boostmebitch`, Settings, Environment Variables: add `GITHUB_BUG_TOKEN` for Preview, branch `alpha`, type Sensitive, with the token that beta uses (or a new one with Issues write on ChadFarrow/boostmebitch). Then tell bob, and an agent rebuilds alpha
-  - [ ] Computer: turn on Google sign-in on alpha. In the Google Cloud console, add `https://alpha.boostmebitch.com` to the Authorized JavaScript origins of the OAuth client (`docs/ops.md`, first section). No rebuild is needed
-  - [ ] Computer: turn on the IRC chat on alpha. Add `https://alpha.boostmebitch.com` to `[allowed_origins]` in `gateway/config.conf` of thelounge-candr, then deploy the gateway on your box. An agent can make the config change for you; the deploy is yours
+- [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. One feature waits for a step that only you can do; until then it says it is off. Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
+  - [ ] Computer: turn on bug reports on alpha. In a Terminal window, run `bash ~/Vibe/agent-dispatcher/handoffs/alpha-bug-token.sh`. It asks for the token that beta uses (or a new one with Issues write on ChadFarrow/boostmebitch) with hidden input, tests it, and sets `GITHUB_BUG_TOKEN` on Vercel Preview for the branch `alpha`. Then tell bob "bug token: done", and an agent rebuilds alpha
 
 ## Already works
 
