@@ -13,3 +13,8 @@
   - [ ] Computer: Open 'Test music feed' (PI 7661364) in MSP. Set Listing to 'Hidden everywhere' and save. The save also sends a podping. Then Claude waits 100 s and sends a PI hub/pubnotify for 7661364, because PI still has the old msp.podtards.com URL.
   - [ ] Computer: Do the same for the MSP copy of 'Demo Album', https://musicsideproject.com/api/hosted/95761582-a064-4430-8192-4571d8d3715b.xml.
   - [ ] Decide 'Demo Album' PI 7641898: its feed URL is a content-addressed file on podtards.com (Haven's Blossom store), which cannot change. A: ask Podcast Index to remove 7641898 (and the dead duplicate 7660995). B: delete that file from Blossom with your key, so the entry goes dead. C: leave it. Tell Claude A, B or C.
+- [ ] Before merge: #214 and #215: your own storage (Cloudflare R2 or S3) for uploads, and the artist feed. Parked by you on 2026-12-12. Tell Claude when you pick it up.
+  - [ ] Computer: Test the host cards, Upload and Publish with your R2 bucket on the #214 preview, https://msp-2-0-git-feat-r2-bucket-upload-chadfs-projects.vercel.app. Check the console for CSP errors (Sidecar, bunker://, Blossom upload, /admin, /charts).
+  - [ ] Decide #214: yes or no to the new CSP in vercel.json, the review-routes edit in CLAUDE.md, and the bucket secret kept in the browser.
+  - [ ] Decide #215: the artist feed skips a hidden album, or shows a warning.
+  - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
