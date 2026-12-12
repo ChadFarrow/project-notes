@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-12 19:03 UTC
+# Dashboard — 2026-12-12 19:18 UTC
 
 33 open PRs · 11 open issues · 164 branches with no PR · 47 tracked repos (12 not tracked)
 
@@ -102,8 +102,8 @@
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 7 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 22 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 6 days ago
-- Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
+- Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`favorites-owner`](https://github.com/ChadFarrow/boostmebitch/tree/favorites-owner) — no PR
 - Branch [`feat/vts-splits-box`](https://github.com/ChadFarrow/boostmebitch/tree/feat/vts-splits-box) — no PR
