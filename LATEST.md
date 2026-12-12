@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-12 16:35 UTC
+# Dashboard — 2026-12-12 17:01 UTC
 
 32 open PRs · 11 open issues · 164 branches with no PR · 47 tracked repos (12 not tracked)
 
@@ -15,8 +15,8 @@
 - **libre-listener-wallet-monorepo** [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — idle 14 days · checks passing
 - **libre-listener-wallet-monorepo** [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — idle 14 days · checks passing
 - **libre-listener-wallet-monorepo** [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — idle 14 days · checks passing
-- **libre-listener-wallet-monorepo** [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — idle 13 days · checks passing
-- **libre-listener-wallet-monorepo** [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — idle 13 days · checks passing
+- **libre-listener-wallet-monorepo** [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — idle 14 days · checks passing
+- **libre-listener-wallet-monorepo** [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — idle 14 days · checks passing
 
 ### Open issues (11)
 
@@ -83,7 +83,7 @@
 9 PRs · 2 issues · 1 branch with no PR
 
 - PR [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — opened 14 days ago
-- PR [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — opened 13 days ago
+- PR [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — opened 14 days ago
 - PR [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — opened 14 days ago
 - PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 14 days ago
 - PR [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 14 days ago
@@ -133,7 +133,7 @@
 - PR [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 1 day ago · draft
 - PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 1 day ago · draft
 - PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 8 days ago · draft
-- PR [#207 Plan host connect: base URL and zip, bucket upload, Desktop SFTP](https://github.com/ChadFarrow/MSP-2.0/pull/207) — opened 4 days ago · draft
+- PR [#207 Plan host connect: base URL and zip, bucket upload, Desktop SFTP](https://github.com/ChadFarrow/MSP-2.0/pull/207) — opened 5 days ago · draft
 - PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 6 days ago · draft
 - PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft · merge conflict
 - PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 39 days ago · draft · merge conflict
