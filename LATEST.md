@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-12 19:18 UTC
+# Dashboard — 2026-12-12 19:25 UTC
 
-33 open PRs · 11 open issues · 164 branches with no PR · 47 tracked repos (12 not tracked)
+34 open PRs · 11 open issues · 164 branches with no PR · 47 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -102,8 +102,8 @@
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 7 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 22 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 6 days ago
-- Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
+- Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`favorites-owner`](https://github.com/ChadFarrow/boostmebitch/tree/favorites-owner) — no PR
 - Branch [`feat/vts-splits-box`](https://github.com/ChadFarrow/boostmebitch/tree/feat/vts-splits-box) — no PR
@@ -118,7 +118,7 @@
 
 2 PRs · 1 issue · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#354 HIG safe fixes S1-S12: tap targets, names, dialogs, Boost result, Reduce Motion](https://github.com/ChadFarrow/stablekraft-app/pull/354) — opened 18 hours ago · draft
+- PR [#354 HIG safe fixes S1-S12: tap targets, names, dialogs, Boost result, Reduce Motion](https://github.com/ChadFarrow/stablekraft-app/pull/354) — opened 19 hours ago · draft
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
 - Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
 - Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
@@ -207,7 +207,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [Command-Center](projects/Command-Center.md)
 
-[2 branches with no PR](https://github.com/ChadFarrow/Command-Center/branches) · private repo, counts only
+[1 PR](https://github.com/ChadFarrow/Command-Center/pulls) (1 draft) · [2 branches with no PR](https://github.com/ChadFarrow/Command-Center/branches) · private repo, counts only
 
 #### [small-group-scoop](projects/small-group-scoop.md)
 
