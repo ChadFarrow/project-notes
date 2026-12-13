@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (3)
 
-- [#908 docs(ops): Buddy's Ignored Build Step skips only alpha and beta (fails open)](https://github.com/ChadFarrow/boostmebitch/pull/908) — opened 2026-12-13 · draft · checks pending
+- [#909 Dock taps answer at once; the worker takes the navigation preload](https://github.com/ChadFarrow/boostmebitch/pull/909) — opened 2026-12-13 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
