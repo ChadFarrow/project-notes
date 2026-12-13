@@ -18,6 +18,3 @@
   - [ ] Decide #214: yes or no to the new CSP in vercel.json, the review-routes edit in CLAUDE.md, and the bucket secret kept in the browser.
   - [ ] Decide #215: the artist feed skips a hidden album, or shows a warning.
   - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
-- [ ] Before merge: #218: Vercel builds only `master` and `ui-batch`; agent branches get no preview build (about 137 builds a month less). The review gate held it because it changes `vercel.json`.
-  - Note: after #218, the #214 branch keeps its preview only until it takes `master` in. Then it needs a line `"feat/r2-bucket-upload": true` in `vercel.json` on that branch, or the #214 preview link above goes stale.
-  - [ ] Remove the label `hold`, mark #218 ready, and merge it. Then tell Claude, so it checks that production deploys.
