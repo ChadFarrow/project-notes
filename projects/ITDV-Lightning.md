@@ -27,7 +27,5 @@ Lightning implementation for ITDV
 - **Repo:** [ChadFarrow/ITDV-Lightning](https://github.com/ChadFarrow/ITDV-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-### Pull requests (1)
-
-- [#34 Build only main and ui-batch on Vercel; next build on PRs in Actions](https://github.com/ChadFarrow/ITDV-Lightning/pull/34) — opened 2026-12-13 · draft
+_No open work._
 <!-- AUTO:END -->
