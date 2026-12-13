@@ -5,3 +5,6 @@
   - [ ] Computer: Make the BoostBot token in a Terminal window (step 1). It goes into the Keychain as `shared/itdv-boostbot-webhook-token`, and into Vercel as `BOOSTBOT_WEBHOOK_TOKEN` (Production, Sensitive). Then redeploy production.
   - [ ] Computer: Deploy BoostBot on the Ubuntu server (step 2; the commands are in ChadFarrow/Helipad-to-Nostr-BoostBot#26). If `git pull` lists `package-lock.json`, run `npm ci` before the restart: #26 says it is not needed, but that is true only when the server copy already has BoostBot #25. Check that the dashboard's Access field "Helipad webhook token" has a token: forwarding stays off without it. If it is blank, put a new token in the Helipad trigger's "Auth token" first, then in that field. Then fill in Forward streams on its dashboard.
   - [ ] Computer: In your Helipad, tick Stream and Auto on the trigger that sends to BoostBot, and turn on payment metadata fetching (step 3).
+
+- [ ] Before merge: #34: Vercel builds only `main` and `ui-batch`; agent branches get no preview build (about 35 builds a month less). GitHub Actions now runs `next build` on each PR. The review gate held it because it changes `vercel.json` and the workflows.
+  - [ ] Remove the label `hold`, mark #34 ready, and merge it. Then tell Claude, so it checks that production deploys.
