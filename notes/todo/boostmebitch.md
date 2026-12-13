@@ -27,6 +27,9 @@
 
 - [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Saving playlists and clips and bug reports work there too (2026-12-12; the bug token expires about 2027-03-12). Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
 
+- [ ] Before merge: #907 cut the Vercel build bill (your option "3", 2026-12-13): GitHub Actions builds every PR, Vercel builds only main, alpha and beta (Buddy: main only). About 72% off the build bill. The review gate escalated only because it changes deploys
+  - [ ] Computer: remove the `hold` label of #907 on GitHub and merge it. Then tell Claude, and Claude checks that main, alpha and beta still deploy
+
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
