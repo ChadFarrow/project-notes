@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-13 22:51 UTC
+# Dashboard — 2026-12-13 23:57 UTC
 
-36 open PRs · 11 open issues · 210 branches with no PR · 48 tracked repos (12 not tracked)
+34 open PRs · 11 open issues · 210 branches with no PR · 48 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -97,9 +97,8 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-3 PRs · 2 issues · 18 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+2 PRs · 2 issues · 18 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#909 Dock taps answer at once; the worker takes the navigation preload](https://github.com/ChadFarrow/boostmebitch/pull/909) — opened 16 minutes ago · draft · checks pending
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 8 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 23 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 8 days ago
@@ -128,24 +127,23 @@
 
 #### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
 
-1 PR · 1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (9 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
+1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (9 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
 
-- PR [#128 Sync updates from web repo](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/128) — opened just now · checks pending
 - Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
 
 #### [MSP-2.0](projects/MSP-2.0.md)
 
 9 PRs · 4 issues · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#217 Location: say where the music was made (podcast:location, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/217) — opened 4 hours ago · draft
+- PR [#217 Location: say where the music was made (podcast:location, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/217) — opened 5 hours ago · draft
 - PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 1 day ago · draft
 - PR [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 3 days ago · draft
 - PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 3 days ago · draft
 - PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 10 days ago · draft
 - PR [#207 Plan host connect: base URL and zip, bucket upload, Desktop SFTP](https://github.com/ChadFarrow/MSP-2.0/pull/207) — opened 6 days ago · draft
 - PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 7 days ago · draft
-- PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft
-- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 40 days ago · draft
+- PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft · merge conflict
+- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 40 days ago · draft · merge conflict
 - Branch [`wip/storage-modal`](https://github.com/ChadFarrow/MSP-2.0/tree/wip/storage-modal) — no PR
 - Branch [`feat/move-tour`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/move-tour) — no PR
 - Branch [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk) — no PR
@@ -175,8 +173,9 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [PC20-Nostr](projects/PC20-Nostr.md)
 
-1 PR · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
+- PR [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 1 minute ago · draft
 - PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 8 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
 
 ### Podcasting 2.0 reference
@@ -209,7 +208,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [Command-Center](projects/Command-Center.md)
 
-[1 PR](https://github.com/ChadFarrow/Command-Center/pulls) (1 draft) · [2 branches with no PR](https://github.com/ChadFarrow/Command-Center/branches) · private repo, counts only
+[2 branches with no PR](https://github.com/ChadFarrow/Command-Center/branches) · private repo, counts only
 
 #### [shrincs.review](projects/shrincs.review.md)
 

@@ -23,8 +23,9 @@ Repo for code example for my apps
 - **Repo:** [ChadFarrow/PC20-Nostr](https://github.com/ChadFarrow/PC20-Nostr) · TypeScript
 - **Uses:** [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (1)
+### Pull requests (2)
 
+- [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 2026-12-13 · draft
 - [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 2026-12-05 · draft · for [boostmebitch](boostmebitch.md)
 
 ### Issues (1)
