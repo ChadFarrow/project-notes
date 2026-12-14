@@ -21,7 +21,7 @@ Repo for code example for my apps
 ## Live status
 
 - **Repo:** [ChadFarrow/PC20-Nostr](https://github.com/ChadFarrow/PC20-Nostr) · TypeScript
-- **Uses:** [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
+- **Uses:** [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
 
 ### Pull requests (2)
 
@@ -31,4 +31,8 @@ Repo for code example for my apps
 ### Issues (1)
 
 - [#44 Vector 27's claim assertions encode one of the two local-state models rule 2 declares conformant](https://github.com/ChadFarrow/PC20-Nostr/issues/44) — opened 2026-09-08
+
+### Opened elsewhere for this project (1)
+
+- [stablekraft-app #356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — PR · opened 2026-12-14
 <!-- AUTO:END -->
