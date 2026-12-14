@@ -35,8 +35,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
 
-### Pull requests (2)
+### Pull requests (4)
 
+- [#912 Nostr-only playlists, slices 1-3: open by link, maker + Nostr copy, /playlists rows, moderation](https://github.com/ChadFarrow/boostmebitch/pull/912) — opened 2026-12-14 · draft
+- [#911 Spec: Nostr-only playlists (no DB, no feed, relays only)](https://github.com/ChadFarrow/boostmebitch/pull/911) — opened 2026-12-14 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
