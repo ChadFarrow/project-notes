@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-15 18:08 UTC
+# Dashboard — 2026-12-15 18:20 UTC
 
-40 open PRs · 12 open issues · 213 branches with no PR · 49 tracked repos (12 not tracked)
+39 open PRs · 12 open issues · 214 branches with no PR · 49 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -101,20 +101,19 @@
 
 #### [ITDV-Lightning](projects/ITDV-Lightning.md)
 
-2 PRs · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
+1 PR · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
 
-- PR [#36 Enforce a nonce-based Content-Security-Policy on every page (security review IT-1)](https://github.com/ChadFarrow/ITDV-Lightning/pull/36) — opened 9 minutes ago · draft
-- PR [#35 Encrypt NWC secrets at rest; http(s)-only feed links; budget hint (IT-1, IT-2, item 7)](https://github.com/ChadFarrow/ITDV-Lightning/pull/35) — opened 1 hour ago · draft
+- PR [#36 Enforce a nonce-based Content-Security-Policy on every page (security review IT-1)](https://github.com/ChadFarrow/ITDV-Lightning/pull/36) — opened 21 minutes ago · checks pending
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-4 PRs · 2 issues · 20 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (3 PRs, 1 issue)
+3 PRs · 2 issues · 21 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (4 PRs, 1 issue)
 
-- PR [#920 BOOST sheet to main: the song it pays (#838, #916) and the modal × (#917, #918)](https://github.com/ChadFarrow/boostmebitch/pull/920) — opened 42 minutes ago · draft
-- PR [#919 Security: seal the NWC string and NIP-46 client keys at rest; Disconnect always clears; no echoed secrets](https://github.com/ChadFarrow/boostmebitch/pull/919) — opened 49 minutes ago · draft
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 10 days ago · draft
+- PR [#919 Security: seal the NWC string and NIP-46 client keys at rest; Disconnect always clears; no echoed secrets](https://github.com/ChadFarrow/boostmebitch/pull/919) — opened 1 hour ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 25 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 9 days ago
+- Branch [`ui-batch-sealed-merge`](https://github.com/ChadFarrow/boostmebitch/tree/ui-batch-sealed-merge) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
 - Branch [`encrypt-wallet-storage-uibatch`](https://github.com/ChadFarrow/boostmebitch/tree/encrypt-wallet-storage-uibatch) — no PR
@@ -124,14 +123,14 @@
 - Branch [`feat/vts-splits-box`](https://github.com/ChadFarrow/boostmebitch/tree/feat/vts-splits-box) — no PR
 - Branch [`e2e-mutes-keys-screen`](https://github.com/ChadFarrow/boostmebitch/tree/e2e-mutes-keys-screen) — no PR
 - Branch [`plan/download-chunks-to-storage`](https://github.com/ChadFarrow/boostmebitch/tree/plan/download-chunks-to-storage) — no PR
-- Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
-- [10 more branches with no PR](projects/boostmebitch.md)
+- [11 more branches with no PR](projects/boostmebitch.md)
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
-3 PRs · 1 issue · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+4 PRs · 1 issue · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#358 Encrypt the wallet connection and the NIP-46 app keys at rest](https://github.com/ChadFarrow/stablekraft-app/pull/358) — opened 16 minutes ago · draft
+- PR [#358 Encrypt the wallet connection and the NIP-46 app keys at rest](https://github.com/ChadFarrow/stablekraft-app/pull/358) — opened 28 minutes ago · draft
+- PR [#359 Skills: the saved wallet is encrypted, not bc:config](https://github.com/ChadFarrow/stablekraft-app/pull/359) — opened 10 minutes ago
 - PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 1 day ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
 - Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
@@ -188,7 +187,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [PC20-Nostr](projects/PC20-Nostr.md)
 
-2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (3 PRs, 1 issue)
+2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (4 PRs, 1 issue)
 
 - PR [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 1 day ago · draft
 - PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 9 days ago · draft · for [boostmebitch](projects/boostmebitch.md)

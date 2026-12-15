@@ -33,11 +33,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (3 PRs, 1 issue)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (4 PRs, 1 issue)
 
-### Pull requests (4)
+### Pull requests (3)
 
-- [#920 BOOST sheet to main: the song it pays (#838, #916) and the modal × (#917, #918)](https://github.com/ChadFarrow/boostmebitch/pull/920) — opened 2026-12-15 · draft
 - [#919 Security: seal the NWC string and NIP-46 client keys at rest; Disconnect always clears; no echoed secrets](https://github.com/ChadFarrow/boostmebitch/pull/919) — opened 2026-12-15 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
@@ -51,7 +50,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 - [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (20)
+### Branches with no open PR (21)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
@@ -73,4 +72,5 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
+- [`ui-batch-sealed-merge`](https://github.com/ChadFarrow/boostmebitch/tree/ui-batch-sealed-merge)
 <!-- AUTO:END -->
