@@ -27,7 +27,5 @@ Lightning implementation for ITDV
 - **Repo:** [ChadFarrow/ITDV-Lightning](https://github.com/ChadFarrow/ITDV-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-### Pull requests (1)
-
-- [#36 Enforce a nonce-based Content-Security-Policy on every page (security review IT-1)](https://github.com/ChadFarrow/ITDV-Lightning/pull/36) — opened 2026-12-15
+_No open work._
 <!-- AUTO:END -->
