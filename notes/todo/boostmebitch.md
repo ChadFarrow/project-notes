@@ -1,6 +1,3 @@
-- [ ] Before merge: #919 seals the NWC string and the NIP-46 client keys (security review 2026-12-15, your "merge all that today"). Every review passed; the gate escalated because the merge to main is yours, so it is a draft with `hold`
-  - [ ] Computer: on GitHub, remove `hold`, mark #919 ready, and merge it (head `36a40c7f`). Then tell Claude: an agent merges main into ui-batch with the resolution that waits on the branch `ui-batch-sealed-merge`, so alpha and beta get it too
-
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
