@@ -23,6 +23,7 @@ Sends Helipad information to Nostr using webhooks
 ## Live status
 
 - **Repo:** [ChadFarrow/Helipad-to-Nostr-BoostBot](https://github.com/ChadFarrow/Helipad-to-Nostr-BoostBot) · private
+- **Open work:** [1 branch with no PR](https://github.com/ChadFarrow/Helipad-to-Nostr-BoostBot/branches)
 
-_No open work._
+_A private repo: this public note shows counts only, never a title or a branch name._
 <!-- AUTO:END -->
