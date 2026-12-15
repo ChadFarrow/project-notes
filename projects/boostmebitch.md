@@ -37,8 +37,8 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (4)
 
-- [#912 Nostr-only playlists, slices 1-3: open by link, maker + Nostr copy, /playlists rows, moderation](https://github.com/ChadFarrow/boostmebitch/pull/912) — opened 2026-12-14 · draft
-- [#911 Spec: Nostr-only playlists (no DB, no feed, relays only)](https://github.com/ChadFarrow/boostmebitch/pull/911) — opened 2026-12-14 · draft
+- [#919 Security: seal the NWC string and NIP-46 client keys at rest; Disconnect always clears; no echoed secrets](https://github.com/ChadFarrow/boostmebitch/pull/919) — opened 2026-12-15 · draft
+- [#918 Modal ×: on the content's edge, centred on the badge, no ring after a tap from the player](https://github.com/ChadFarrow/boostmebitch/pull/918) — opened 2026-12-15 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
@@ -51,7 +51,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 - [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (18)
+### Branches with no open PR (19)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
@@ -67,6 +67,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`libre-l3-streaming`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l3-streaming)
 - [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet)
 - [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove)
+- [`nostr-only-playlists`](https://github.com/ChadFarrow/boostmebitch/tree/nostr-only-playlists)
 - [`plan/download-chunks-to-storage`](https://github.com/ChadFarrow/boostmebitch/tree/plan/download-chunks-to-storage)
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)

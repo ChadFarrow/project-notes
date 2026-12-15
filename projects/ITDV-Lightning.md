@@ -27,5 +27,7 @@ Lightning implementation for ITDV
 - **Repo:** [ChadFarrow/ITDV-Lightning](https://github.com/ChadFarrow/ITDV-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-_No open work._
+### Pull requests (1)
+
+- [#35 Encrypt NWC secrets at rest; http(s)-only feed links; budget hint (IT-1, IT-2, item 7)](https://github.com/ChadFarrow/ITDV-Lightning/pull/35) — opened 2026-12-15 · draft
 <!-- AUTO:END -->
