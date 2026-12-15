@@ -1,3 +1,7 @@
+- [ ] After merge: Computer: publish the Android app v1.6.0 (#362, merged 2026-12-15): app data no longer goes into a backup or a device transfer. Use the APK that the agent built, do not rebuild it (the PR names its SHA-256).
+  - [ ] Computer: `gh release create v1.6.0 ~/Vibe/agent-dispatcher/handoffs/stablekraft-v1.6.0-vc7-app-release.apk --target 123dd11d3b276ad7d0dcb60713dd2ecb02946775 --repo ChadFarrow/stablekraft-app --title "StableKraft v1.6.0"`
+  - [ ] Computer: in Terminal, in `~/Vibe/stablekraft-app`, run `zsp publish --skip-certificate-linking`
+
 - [ ] In development: decide how StableKraft moves past Next 15.5.28 (#318). Next 15.5.29 strips `Content-Encoding` from route responses, so route-level gzip stops working. Options: a new way to compress the catalog JSON (agent work), or raw JSON (about 10 times the egress on the catalog routes). Either path also needs a Safari audio check, because 15.5.29 sends audio range responses without `Content-Length`
 - [ ] In development: decide if you want the older gap closed inside `BitcoinConnectProvider`. #348 (live since 2026-12-10) stops the LNURL fallback and any invoice payment for a split row after its timer fires, but a wallet call that started before the timer is not stopped: the provider can still wait for the wallet to connect or unlock. A fix changes that file, so it is a UI job.
 
