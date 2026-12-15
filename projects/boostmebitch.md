@@ -33,12 +33,12 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (3 PRs, 1 issue)
 
 ### Pull requests (4)
 
+- [#920 BOOST sheet to main: the song it pays (#838, #916) and the modal × (#917, #918)](https://github.com/ChadFarrow/boostmebitch/pull/920) — opened 2026-12-15 · draft
 - [#919 Security: seal the NWC string and NIP-46 client keys at rest; Disconnect always clears; no echoed secrets](https://github.com/ChadFarrow/boostmebitch/pull/919) — opened 2026-12-15 · draft
-- [#918 Modal ×: on the content's edge, centred on the badge, no ring after a tap from the player](https://github.com/ChadFarrow/boostmebitch/pull/918) — opened 2026-12-15 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
@@ -51,12 +51,13 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 - [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (19)
+### Branches with no open PR (20)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
 - [`docs/week-review-2026-09-25`](https://github.com/ChadFarrow/boostmebitch/tree/docs/week-review-2026-09-25)
 - [`e2e-mutes-keys-screen`](https://github.com/ChadFarrow/boostmebitch/tree/e2e-mutes-keys-screen)
+- [`encrypt-wallet-storage-uibatch`](https://github.com/ChadFarrow/boostmebitch/tree/encrypt-wallet-storage-uibatch)
 - [`favorites-owner`](https://github.com/ChadFarrow/boostmebitch/tree/favorites-owner)
 - [`feat/beta-next-prefetch`](https://github.com/ChadFarrow/boostmebitch/tree/feat/beta-next-prefetch)
 - [`feat/libre-wallet-embed`](https://github.com/ChadFarrow/boostmebitch/tree/feat/libre-wallet-embed)
