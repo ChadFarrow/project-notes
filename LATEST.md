@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-15 18:20 UTC
+# Dashboard — 2026-12-15 18:22 UTC
 
 39 open PRs · 12 open issues · 214 branches with no PR · 49 tracked repos (12 not tracked)
 
@@ -103,7 +103,7 @@
 
 1 PR · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
 
-- PR [#36 Enforce a nonce-based Content-Security-Policy on every page (security review IT-1)](https://github.com/ChadFarrow/ITDV-Lightning/pull/36) — opened 21 minutes ago · checks pending
+- PR [#36 Enforce a nonce-based Content-Security-Policy on every page (security review IT-1)](https://github.com/ChadFarrow/ITDV-Lightning/pull/36) — opened 22 minutes ago
 
 #### [boostmebitch](projects/boostmebitch.md)
 
@@ -129,8 +129,8 @@
 
 4 PRs · 1 issue · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#358 Encrypt the wallet connection and the NIP-46 app keys at rest](https://github.com/ChadFarrow/stablekraft-app/pull/358) — opened 28 minutes ago · draft
-- PR [#359 Skills: the saved wallet is encrypted, not bc:config](https://github.com/ChadFarrow/stablekraft-app/pull/359) — opened 10 minutes ago
+- PR [#358 Encrypt the wallet connection and the NIP-46 app keys at rest](https://github.com/ChadFarrow/stablekraft-app/pull/358) — opened 30 minutes ago · draft
+- PR [#359 Skills: the saved wallet is encrypted, not bc:config](https://github.com/ChadFarrow/stablekraft-app/pull/359) — opened 12 minutes ago
 - PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 1 day ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
 - Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR

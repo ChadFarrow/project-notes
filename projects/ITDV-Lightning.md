@@ -29,5 +29,5 @@ Lightning implementation for ITDV
 
 ### Pull requests (1)
 
-- [#36 Enforce a nonce-based Content-Security-Policy on every page (security review IT-1)](https://github.com/ChadFarrow/ITDV-Lightning/pull/36) — opened 2026-12-15 · checks pending
+- [#36 Enforce a nonce-based Content-Security-Policy on every page (security review IT-1)](https://github.com/ChadFarrow/ITDV-Lightning/pull/36) — opened 2026-12-15
 <!-- AUTO:END -->
