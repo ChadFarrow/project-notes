@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-15 18:34 UTC
+# Dashboard — 2026-12-15 18:41 UTC
 
-38 open PRs · 12 open issues · 214 branches with no PR · 49 tracked repos (12 not tracked)
+37 open PRs · 12 open issues · 214 branches with no PR · 49 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -101,15 +101,14 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-3 PRs · 2 issues · 21 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (4 PRs, 1 issue)
+2 PRs · 2 issues · 21 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (4 PRs, 1 issue)
 
-- PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 10 days ago · draft
-- PR [#919 Security: seal the NWC string and NIP-46 client keys at rest; Disconnect always clears; no echoed secrets](https://github.com/ChadFarrow/boostmebitch/pull/919) — opened 1 hour ago · draft
+- PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 10 days ago · draft · checks pending
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 25 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 9 days ago
-- Branch [`ui-batch-sealed-merge`](https://github.com/ChadFarrow/boostmebitch/tree/ui-batch-sealed-merge) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
+- Branch [`ui-batch-sealed-merge`](https://github.com/ChadFarrow/boostmebitch/tree/ui-batch-sealed-merge) — no PR
 - Branch [`encrypt-wallet-storage-uibatch`](https://github.com/ChadFarrow/boostmebitch/tree/encrypt-wallet-storage-uibatch) — no PR
 - Branch [`nostr-only-playlists`](https://github.com/ChadFarrow/boostmebitch/tree/nostr-only-playlists) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
@@ -123,8 +122,8 @@
 
 4 PRs · 1 issue · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#358 Encrypt the wallet connection and the NIP-46 app keys at rest](https://github.com/ChadFarrow/stablekraft-app/pull/358) — opened 42 minutes ago · draft
-- PR [#359 Skills: the saved wallet is encrypted, not bc:config](https://github.com/ChadFarrow/stablekraft-app/pull/359) — opened 24 minutes ago
+- PR [#358 Encrypt the wallet connection and the NIP-46 app keys at rest](https://github.com/ChadFarrow/stablekraft-app/pull/358) — opened 50 minutes ago · draft
+- PR [#359 Skills: the saved wallet is encrypted, not bc:config](https://github.com/ChadFarrow/stablekraft-app/pull/359) — opened 32 minutes ago
 - PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 1 day ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
 - Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
