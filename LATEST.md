@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-16 09:00 UTC
+# Dashboard — 2026-12-16 13:25 UTC
 
-37 open PRs · 14 open issues · 213 branches with no PR · 49 tracked repos (12 not tracked)
+36 open PRs · 14 open issues · 213 branches with no PR · 49 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -22,8 +22,8 @@
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#923 \[BMB\] Clave error](https://github.com/ChadFarrow/boostmebitch/issues/923) — opened 8 hours ago · 1 comment
-- [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 9 hours ago · 1 comment
+- [#923 \[BMB\] Clave error](https://github.com/ChadFarrow/boostmebitch/issues/923) — opened 13 hours ago · 1 comment
+- [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 13 hours ago · 1 comment
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 38 days ago · 4 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2 months ago · 1 comment
 
@@ -103,11 +103,10 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-4 PRs · 4 issues · 20 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
+3 PRs · 4 issues · 20 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
 
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 11 days ago · draft
-- PR [#929 fix(boost): the footer wraps, so SENDING stays on the sheet](https://github.com/ChadFarrow/boostmebitch/pull/929) — opened 7 hours ago
-- PR [#931 fix(player): a seek on a reopened, paused episode lands at ▶, not at 0:00](https://github.com/ChadFarrow/boostmebitch/pull/931) — opened 6 hours ago · draft
+- PR [#938 fix(boost): one tap opens the boost sheet, never also pays it; idle footer on one line](https://github.com/ChadFarrow/boostmebitch/pull/938) — opened 40 minutes ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 25 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 10 days ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR

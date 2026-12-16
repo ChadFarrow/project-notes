@@ -35,10 +35,9 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
 
-### Pull requests (4)
+### Pull requests (3)
 
-- [#931 fix(player): a seek on a reopened, paused episode lands at ▶, not at 0:00](https://github.com/ChadFarrow/boostmebitch/pull/931) — opened 2026-12-16 · draft
-- [#929 fix(boost): the footer wraps, so SENDING stays on the sheet](https://github.com/ChadFarrow/boostmebitch/pull/929) — opened 2026-12-16
+- [#938 fix(boost): one tap opens the boost sheet, never also pays it; idle footer on one line](https://github.com/ChadFarrow/boostmebitch/pull/938) — opened 2026-12-16 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
