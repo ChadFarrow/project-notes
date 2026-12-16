@@ -35,14 +35,16 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
 
-### Pull requests (3)
+### Pull requests (4)
 
-- [#921 Favorites: a new song heart saves its album's medium when it is at hand](https://github.com/ChadFarrow/boostmebitch/pull/921) — opened 2026-12-15 · draft
+- [#931 fix(player): a seek on a reopened, paused episode lands at ▶, not at 0:00](https://github.com/ChadFarrow/boostmebitch/pull/931) — opened 2026-12-16 · draft
+- [#929 fix(boost): the footer wraps, so SENDING stays on the sheet](https://github.com/ChadFarrow/boostmebitch/pull/929) — opened 2026-12-16
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
-### Issues (3)
+### Issues (4)
 
+- [#923 \[BMB\] Clave error](https://github.com/ChadFarrow/boostmebitch/issues/923) — opened 2026-12-16
 - [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 2026-12-15
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
@@ -51,7 +53,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 - [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (19)
+### Branches with no open PR (20)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
@@ -61,6 +63,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`feat/beta-next-prefetch`](https://github.com/ChadFarrow/boostmebitch/tree/feat/beta-next-prefetch)
 - [`feat/libre-wallet-embed`](https://github.com/ChadFarrow/boostmebitch/tree/feat/libre-wallet-embed)
 - [`feat/vts-splits-box`](https://github.com/ChadFarrow/boostmebitch/tree/feat/vts-splits-box)
+- [`fix-bunker-one-answer-batch`](https://github.com/ChadFarrow/boostmebitch/tree/fix-bunker-one-answer-batch)
 - [`fix/note-no-show-fallback-link`](https://github.com/ChadFarrow/boostmebitch/tree/fix/note-no-show-fallback-link)
 - [`libre-l1-pending`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l1-pending)
 - [`libre-l2-core`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l2-core)
