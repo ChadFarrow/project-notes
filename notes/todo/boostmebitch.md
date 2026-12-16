@@ -1,3 +1,6 @@
+- [ ] Before merge: #938 one tap on BOOST opens the boost sheet and can never also pay it (SEND waits 700 ms after the sheet appears), and the idle footer is one row again (CANCEL, balance, SEND). The review gate approved it on 2026-12-16. It is a draft with `hold` for your www merge (money path). The same change is on alpha and beta since 2026-12-16 (#939)
+  - [ ] Computer: on GitHub, remove the `hold` label from #938, mark it ready and merge it. Then tell Claude: main and `ui-batch` conflict in two files, so an agent merges main into `ui-batch` and rebuilds alpha and beta
+
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
