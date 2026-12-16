@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (3)
 
-- [#938 fix(boost): one tap opens the boost sheet, never also pays it; idle footer on one line](https://github.com/ChadFarrow/boostmebitch/pull/938) — opened 2026-12-16 · draft
+- [#938 fix(boost): one tap opens a pay sheet, never also pays it; the balance sits on the amount line](https://github.com/ChadFarrow/boostmebitch/pull/938) — opened 2026-12-16 · draft
 - [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 2026-12-05 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
