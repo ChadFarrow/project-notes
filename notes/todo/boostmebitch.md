@@ -1,6 +1,3 @@
-- [ ] Before merge: #938 one tap opens a pay sheet and never also pays it: a 0.7 s tap guard on BOOST, BOOST ALL and the zap dialog. The cause was the saved default amount; it stays. The wallet balance now sits on the "Amount to send" line, and the footer holds only CANCEL and SEND. The review gate on 2026-12-16 found no problems. It escalated only for the review-routes edit you asked for (`lib/use-pay-arm.ts` in the security list) and because it is the money path. It is a draft with `hold` for your www merge. The same change is on alpha and beta since 2026-12-16 (#939, #940)
-  - [ ] Computer: on GitHub, read the two-line `CLAUDE.md` change of #938, remove the `hold` label, mark it ready and merge it. Then tell Claude: main and `ui-batch` conflict, so an agent merges main into `ui-batch` and rebuilds alpha and beta
-
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
