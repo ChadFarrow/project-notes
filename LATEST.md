@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-15 23:57 UTC
+# Dashboard — 2026-12-16 00:03 UTC
 
 36 open PRs · 13 open issues · 213 branches with no PR · 49 tracked repos (12 not tracked)
 
@@ -22,7 +22,7 @@
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 3 minutes ago · 1 comment
+- [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 9 minutes ago · 1 comment
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 37 days ago · 4 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2 months ago · 1 comment
 
@@ -118,7 +118,7 @@
 
 3 PRs · 3 issues · 19 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
 
-- PR [#921 Favorites: a new song heart saves its album's medium when it is at hand](https://github.com/ChadFarrow/boostmebitch/pull/921) — opened 7 minutes ago · draft
+- PR [#921 Favorites: a new song heart saves its album's medium when it is at hand](https://github.com/ChadFarrow/boostmebitch/pull/921) — opened 13 minutes ago · draft
 - PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 10 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 25 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 10 days ago
