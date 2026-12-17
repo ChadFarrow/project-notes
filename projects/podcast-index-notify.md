@@ -26,7 +26,7 @@ The code comes from MSP-2.0 (`api/_utils/feedUtils.ts`, `api/pubnotify.ts`). Sta
 ## Live status
 
 - **Repo:** [ChadFarrow/podcast-index-notify](https://github.com/ChadFarrow/podcast-index-notify) · TypeScript
-- **Uses:** [msp-podping-service](msp-podping-service.md) (no open work)
+- **Uses:** [msp-podping-service](msp-podping-service.md) (1 PR)
 
 _No open work._
 <!-- AUTO:END -->
