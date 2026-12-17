@@ -27,6 +27,8 @@
 
 - [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Saving playlists and clips and bug reports work there too (2026-12-12; the bug token expires about 2027-03-12). Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
 
+- [ ] Before merge: #959 the person picks the wallet; a WebLN pick stays after a reload (your words, 2026-12-17). The review gate found no code problem and escalated because you merge it yourself. Remove the `hold` label and merge it into main on GitHub: https://github.com/ChadFarrow/boostmebitch/pull/959. After that, everyone who pays with Alby must press WebLN once, also people who pressed it before. Then tell Claude: it merges main into ui-batch, alpha and beta
+
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
