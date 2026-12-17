@@ -29,7 +29,7 @@
 
 - [ ] Before merge: #958 a WebLN extension (Alby) no longer asks for the wallet balance again and again (reported in #candr IRC on boostmebuddy.com, signed out, 2026-12-17). The review gate said APPROVE, and CI builds both brands. It waits for your merge
   - [ ] Computer: merge #958 into `main` (the task asked that an agent does not merge main), or tell Claude to send it to `ui-batch`, where the gate sends a UI file change
-  - [ ] Computer: decide if a visitor with ONLY the extension may still pay through it without picking WebLN. Then SEND still shows the extension's connect and pay boxes to that visitor. Tell Claude: keep it, or make the first boost need the WebLN pick in the wallet modal
+  - [ ] Computer: decide if a visitor with ONLY the extension may still pay through it without picking WebLN. Then a BOOST, a note zap, or a streaming settle (every 10 minutes of playback, with streaming on) still shows the extension's connect and pay boxes to that visitor. Tell Claude: keep it, or make the first payment need the WebLN pick in the wallet modal
 
 ## Already works
 
