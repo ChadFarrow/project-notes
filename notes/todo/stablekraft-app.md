@@ -7,4 +7,5 @@
 
 - [ ] After merge: one real test of #340, #341, #342, #343 and #348 with bob (all live since 2026-12-10): one small Boost button boost (about 10 sats) to an album whose split has a Lightning Address row and a node row, all on live nodes (not the retired getalby.com node `030a58b8…`, which has no channels). Expect each row paid once, and no `invoice-mismatch` or `outcome-unknown` in the /admin diagnostics.
 
-- [ ] In development: decide the 547 Wavlake publisher rows in status `error` (#363 left them out; reviving them imports their albums).
+- [ ] In development: decide #366. It adds `lib/wavlake-gate.ts` and `instrumentation.ts` to the security list of the review routes. Until it merges, a PR that changes only those two files gets no security review. Remove `hold` and merge it, or close it.
+- [ ] In development: decide which new Wavlake albums StableKraft imports from Wavlake's Nostr relay: every new release, or only albums of artists already in StableKraft. Agent's pick: only known artists.
