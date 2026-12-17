@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (9)
 
-- [#958 fix(webln): no getBalance box unless the person picked WebLN; never re-ask on focus](https://github.com/ChadFarrow/boostmebitch/pull/958) — opened 2026-12-17
+- [#958 fix(webln): no getBalance box unless the person picked WebLN; never re-ask on focus](https://github.com/ChadFarrow/boostmebitch/pull/958) — opened 2026-12-17 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft · merge conflict
 - [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2026-12-16 · draft · merge conflict
 - [#945 feat(playlists): the playlist directory page, and an OPML line on /playlists](https://github.com/ChadFarrow/boostmebitch/pull/945) — opened 2026-12-16 · draft
