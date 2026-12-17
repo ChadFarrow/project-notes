@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-17 23:11 UTC
+# Dashboard — 2026-12-17 23:13 UTC
 
 44 open PRs · 14 open issues · 214 branches with no PR · 49 tracked repos (12 not tracked)
 
@@ -105,7 +105,7 @@
 
 8 PRs · 4 issues · 20 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (3 PRs, 1 issue)
 
-- PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 12 days ago · draft
+- PR [#798 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/798) — opened 12 days ago · draft · merge conflict
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 1 day ago · draft · merge conflict
 - PR [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 1 day ago · draft · merge conflict
 - PR [#943 List B: every playlist /playlists shows at /feeds/directory.opml](https://github.com/ChadFarrow/boostmebitch/pull/943) — opened 1 day ago · draft
@@ -131,7 +131,7 @@
 
 3 PRs · 1 issue · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#366 Review routes: send the Wavlake gate to reviewer-security](https://github.com/ChadFarrow/stablekraft-app/pull/366) — opened 31 minutes ago · draft
+- PR [#366 Review routes: send the Wavlake gate to reviewer-security](https://github.com/ChadFarrow/stablekraft-app/pull/366) — opened 33 minutes ago · draft
 - PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 3 days ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 2 months ago · draft
 - Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
