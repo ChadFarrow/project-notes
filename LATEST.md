@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-17 23:49 UTC
+# Dashboard — 2026-12-17 23:54 UTC
 
 42 open PRs · 14 open issues · 214 branches with no PR · 49 tracked repos (12 not tracked)
 
@@ -23,7 +23,7 @@
 **[boostmebitch](projects/boostmebitch.md)**
 
 - [#923 \[BMB\] Clave error](https://github.com/ChadFarrow/boostmebitch/issues/923) — opened 1 day ago · 1 comment
-- [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 1 day ago · 1 comment
+- [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 2 days ago · 1 comment
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 39 days ago · 4 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2 months ago · 1 comment
 
