@@ -44,6 +44,7 @@
 - [podcast-platform-links](https://github.com/nathangathright/podcast-platform-links) - No description
 
 ## Other
+- [ppwatch](https://github.com/ericpp/ppwatch) - No description
 - [shrincs.review](https://github.com/shrincsnet/shrincs.review) - No description
 - [cc-intelligent-ui](https://github.com/razorback16/cc-intelligent-ui) - Claude's answers, rendered: Markdown, math, charts and diagrams drawn in the Claude Code terminal. Independent project, not affiliated with Anthropic.
 - [gruuv](https://github.com/hardran3/gruuv) - No description
@@ -120,4 +121,4 @@
 - [podverse-rn](https://github.com/podverse/podverse-rn) - Podverse mobile app written in React Native for iOS, Android, and F-Droid
 
 ---
-*Last synced: 2026-12-17 21:55 UTC*
+*Last synced: 2026-12-17 22:43 UTC*
