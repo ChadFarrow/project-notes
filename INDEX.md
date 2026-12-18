@@ -92,6 +92,7 @@ One note per repository in [`projects/`](projects/). The [dashboard](LATEST.md) 
 - [small-group-scoop](projects/small-group-scoop.md) · fork · private
 - [sovereign-feeds](projects/sovereign-feeds.md) · private
 - [vibe-kit](projects/vibe-kit.md) · private
+- [zap-tag](projects/zap-tag.md) · private
 
 ---
 
