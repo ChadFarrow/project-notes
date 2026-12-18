@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-18 17:00 UTC
+# Dashboard — 2026-12-18 17:19 UTC
 
-44 open PRs · 14 open issues · 222 branches with no PR · 49 tracked repos (12 not tracked)
+45 open PRs · 14 open issues · 221 branches with no PR · 49 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -101,26 +101,26 @@
 
 ### Music apps & sites
 
-#### [ITDV-Lightning](projects/ITDV-Lightning.md)
-
-1 PR · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
-
-- PR [#37 Send an LNURL comment only to a payee that takes one](https://github.com/ChadFarrow/ITDV-Lightning/pull/37) — opened 10 minutes ago · draft
-
 #### [stablekraft-app](projects/stablekraft-app.md)
 
-2 PRs · 1 issue · 4 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+3 PRs · 1 issue · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
+- PR [#368 Show a paid boost's result at once; the fee and the Nostr note cannot hold it up](https://github.com/ChadFarrow/stablekraft-app/pull/368) — opened 16 minutes ago · draft
 - PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 4 days ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 3 months ago · draft
-- Branch [`fee-no-hang`](https://github.com/ChadFarrow/stablekraft-app/tree/fee-no-hang) — no PR
 - Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
 - Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
 - Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
 
+#### [ITDV-Lightning](projects/ITDV-Lightning.md)
+
+1 PR · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
+
+- PR [#38 Check the amount of an LNURL invoice; time limit on LNURL requests](https://github.com/ChadFarrow/ITDV-Lightning/pull/38) — opened 1 minute ago · draft · checks pending
+
 #### [boostmebitch](projects/boostmebitch.md)
 
-8 PRs · 4 issues · 21 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
+8 PRs · 4 issues · 21 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (3 PRs, 1 issue)
 
 - PR [#965 feat(admin): /admin is a dashboard of its own](https://github.com/ChadFarrow/boostmebitch/pull/965) — opened 1 hour ago · draft
 - PR [#943 List B: every playlist /playlists shows at /feeds/directory.opml](https://github.com/ChadFarrow/boostmebitch/pull/943) — opened 1 day ago · draft
@@ -153,7 +153,7 @@
 - PR [#217 Location: say where the music was made (podcast:location, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/217) — opened 4 days ago · draft
 - PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 5 days ago · draft
 - PR [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 7 days ago · draft
-- PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 7 days ago · draft · merge conflict
+- PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 8 days ago · draft · merge conflict
 - PR [#202 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/202) — opened 14 days ago · draft
 - PR [#207 Plan host connect: base URL and zip, bucket upload, Desktop SFTP](https://github.com/ChadFarrow/MSP-2.0/pull/207) — opened 11 days ago · draft
 - PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 12 days ago · draft · merge conflict
@@ -195,7 +195,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [PC20-Nostr](projects/PC20-Nostr.md)
 
-3 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
+3 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (3 PRs, 1 issue)
 
 - PR [#60 Spec: kind 30333 music playlists, songs form and pointer form, with a trust rule](https://github.com/ChadFarrow/PC20-Nostr/pull/60) — opened 1 day ago · draft · for [boostmebitch](projects/boostmebitch.md)
 - PR [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 4 days ago · draft

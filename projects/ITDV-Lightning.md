@@ -29,5 +29,5 @@ Lightning implementation for ITDV
 
 ### Pull requests (1)
 
-- [#37 Send an LNURL comment only to a payee that takes one](https://github.com/ChadFarrow/ITDV-Lightning/pull/37) — opened 2026-12-18 · draft
+- [#38 Check the amount of an LNURL invoice; time limit on LNURL requests](https://github.com/ChadFarrow/ITDV-Lightning/pull/38) — opened 2026-12-18 · draft · checks pending
 <!-- AUTO:END -->
