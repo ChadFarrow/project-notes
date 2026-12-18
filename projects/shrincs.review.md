@@ -22,7 +22,7 @@
 
 - **Repo:** [ChadFarrow/shrincs.review](https://github.com/ChadFarrow/shrincs.review) · TypeScript · fork of shrincsnet/shrincs.review
 
-### Branches with no open PR (46)
+### Branches with no open PR (37)
 
 - [`build/2026-12-10`](https://github.com/ChadFarrow/shrincs.review/tree/build/2026-12-10)
 - [`build/preview-stack`](https://github.com/ChadFarrow/shrincs.review/tree/build/preview-stack)
@@ -61,13 +61,4 @@
 - [`m/remove-leasefree-graph-curation`](https://github.com/ChadFarrow/shrincs.review/tree/m/remove-leasefree-graph-curation)
 - [`m/remove-leasefree-graph-curation-2`](https://github.com/ChadFarrow/shrincs.review/tree/m/remove-leasefree-graph-curation-2)
 - [`preview/warroom`](https://github.com/ChadFarrow/shrincs.review/tree/preview/warroom)
-- [`t/TASK-000739/001737`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-000739/001737)
-- [`t/TASK-003127/001824`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-003127/001824)
-- [`t/TASK-003171/002179`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-003171/002179)
-- [`t/TASK-003191/002150`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-003191/002150)
-- [`t/TASK-003218/002122`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-003218/002122)
-- [`t/TASK-003249/002195`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-003249/002195)
-- [`t/TASK-003284/002222`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-003284/002222)
-- [`t/TASK-003361/002029`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-003361/002029)
-- [`t/TASK-003543/001949`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-003543/001949)
 <!-- AUTO:END -->

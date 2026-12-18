@@ -35,16 +35,14 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
 
-### Pull requests (8)
+### Pull requests (6)
 
-- [#965 feat(admin): /admin is a dashboard of its own](https://github.com/ChadFarrow/boostmebitch/pull/965) — opened 2026-12-18 · draft
-- [#964 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/964) — opened 2026-12-18 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
-- [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2026-12-16 · draft · merge conflict
-- [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 2026-12-16 · draft · merge conflict
+- [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2026-12-16 · draft
+- [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 2026-12-16 · draft
 - [#943 List B: every playlist /playlists shows at /feeds/directory.opml](https://github.com/ChadFarrow/boostmebitch/pull/943) — opened 2026-12-16 · draft
 - [#942 List A: every hosted playlist at /feeds/playlists.opml](https://github.com/ChadFarrow/boostmebitch/pull/942) — opened 2026-12-16 · draft
-- [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft · merge conflict
+- [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
 ### Issues (4)
 
@@ -58,17 +56,13 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [PC20-Nostr #60 Spec: kind 30333 music playlists, songs form and pointer form, with a trust rule](https://github.com/ChadFarrow/PC20-Nostr/pull/60) — PR · opened 2026-12-16
 - [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (21)
+### Branches with no open PR (17)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
 - [`docs/week-review-2026-09-25`](https://github.com/ChadFarrow/boostmebitch/tree/docs/week-review-2026-09-25)
-- [`e2e-mutes-keys-screen`](https://github.com/ChadFarrow/boostmebitch/tree/e2e-mutes-keys-screen)
-- [`favorites-owner`](https://github.com/ChadFarrow/boostmebitch/tree/favorites-owner)
 - [`feat/beta-next-prefetch`](https://github.com/ChadFarrow/boostmebitch/tree/feat/beta-next-prefetch)
 - [`feat/libre-wallet-embed`](https://github.com/ChadFarrow/boostmebitch/tree/feat/libre-wallet-embed)
-- [`feat/vts-splits-box`](https://github.com/ChadFarrow/boostmebitch/tree/feat/vts-splits-box)
-- [`fix-bunker-one-answer-batch`](https://github.com/ChadFarrow/boostmebitch/tree/fix-bunker-one-answer-batch)
 - [`fix/note-no-show-fallback-link`](https://github.com/ChadFarrow/boostmebitch/tree/fix/note-no-show-fallback-link)
 - [`libre-l1-pending`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l1-pending)
 - [`libre-l2-core`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l2-core)
@@ -76,9 +70,9 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet)
 - [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove)
 - [`nostr-only-playlists`](https://github.com/ChadFarrow/boostmebitch/tree/nostr-only-playlists)
-- [`plan/download-chunks-to-storage`](https://github.com/ChadFarrow/boostmebitch/tree/plan/download-chunks-to-storage)
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
+- [`ui-batch`](https://github.com/ChadFarrow/boostmebitch/tree/ui-batch)
 <!-- AUTO:END -->

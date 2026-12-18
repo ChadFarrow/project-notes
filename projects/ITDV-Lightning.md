@@ -27,7 +27,5 @@ Lightning implementation for ITDV
 - **Repo:** [ChadFarrow/ITDV-Lightning](https://github.com/ChadFarrow/ITDV-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-### Pull requests (1)
-
-- [#38 Check the amount of an LNURL invoice; time limit on LNURL requests](https://github.com/ChadFarrow/ITDV-Lightning/pull/38) — opened 2026-12-18 · draft · checks pending
+_No open work._
 <!-- AUTO:END -->
