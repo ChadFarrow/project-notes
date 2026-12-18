@@ -23,7 +23,7 @@ LNURL test feed
 ## Live status
 
 - **Repo:** [ChadFarrow/lnurl-test-feed](https://github.com/ChadFarrow/lnurl-test-feed) · HTML
-- **Used by:** [ITDV-Lightning](ITDV-Lightning.md), [lnaddress-music](lnaddress-music.md), [NMNU](NMNU.md), [stablekraft-app](stablekraft-app.md), [TRM-Lightning](TRM-Lightning.md)
+- **Used by:** [ITDV-Lightning](ITDV-Lightning.md), [NMNU](NMNU.md), [stablekraft-app](stablekraft-app.md), [TRM-Lightning](TRM-Lightning.md)
 
 _No open work._
 <!-- AUTO:END -->

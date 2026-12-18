@@ -37,14 +37,14 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (8)
 
-- [#962 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/962) — opened 2026-12-18 · draft
+- [#965 feat(admin): /admin is a dashboard of its own](https://github.com/ChadFarrow/boostmebitch/pull/965) — opened 2026-12-18 · draft
+- [#964 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/964) — opened 2026-12-18 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
-- [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2026-12-16 · draft
-- [#945 feat(playlists): the playlist directory page, and an OPML line on /playlists](https://github.com/ChadFarrow/boostmebitch/pull/945) — opened 2026-12-16 · draft
-- [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 2026-12-16 · draft
+- [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2026-12-16 · draft · merge conflict
+- [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 2026-12-16 · draft · merge conflict
 - [#943 List B: every playlist /playlists shows at /feeds/directory.opml](https://github.com/ChadFarrow/boostmebitch/pull/943) — opened 2026-12-16 · draft
 - [#942 List A: every hosted playlist at /feeds/playlists.opml](https://github.com/ChadFarrow/boostmebitch/pull/942) — opened 2026-12-16 · draft
-- [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
+- [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft · merge conflict
 
 ### Issues (4)
 
@@ -58,7 +58,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [PC20-Nostr #60 Spec: kind 30333 music playlists, songs form and pointer form, with a trust rule](https://github.com/ChadFarrow/PC20-Nostr/pull/60) — PR · opened 2026-12-16
 - [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (20)
+### Branches with no open PR (21)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
@@ -78,6 +78,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`nostr-only-playlists`](https://github.com/ChadFarrow/boostmebitch/tree/nostr-only-playlists)
 - [`plan/download-chunks-to-storage`](https://github.com/ChadFarrow/boostmebitch/tree/plan/download-chunks-to-storage)
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
+- [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
 <!-- AUTO:END -->

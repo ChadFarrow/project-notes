@@ -21,7 +21,6 @@ One note per repository in [`projects/`](projects/). The [dashboard](LATEST.md) 
 
 - [boostmebitch](projects/boostmebitch.md) - No description (`TypeScript`)
 - [ITDV-Lightning](projects/ITDV-Lightning.md) - No description (`TypeScript`)
-- [lnaddress-music](projects/lnaddress-music.md) - No description (`TypeScript`)
 - [lnbeats](projects/lnbeats.md) - No description (`Svelte`) · fork · not tracked
 - [NMNU](projects/NMNU.md) - No description (`TypeScript`) · not tracked
 - [so-big-lightning-payment](projects/so-big-lightning-payment.md) - Lightning payment page for So Big album - $1.25 invoice QR with LNURL-pay (`CSS`) · not tracked
