@@ -29,6 +29,8 @@ notes/todo/thelounge-candr.md
 notes/todo/thelounge-candr *.md
 notes/todo/vibe-kit.md
 notes/todo/vibe-kit *.md
+notes/todo/zap-tag.md
+notes/todo/zap-tag *.md
 
 # The roadmap notes of private repos, for the same reason (CLAUDE.md, "Roadmaps"). Keep this
 # list equal to the one above: a repo that turns private goes in both, two lines each.
@@ -54,6 +56,8 @@ roadmaps/thelounge-candr.md
 roadmaps/thelounge-candr *.md
 roadmaps/vibe-kit.md
 roadmaps/vibe-kit *.md
+roadmaps/zap-tag.md
+roadmaps/zap-tag *.md
 
 # Private working notes (reviews and plans that name private repos): notes/private-*.md.
 # Same rule as above: this checkout and the vault only. Never `git add -f` them.
