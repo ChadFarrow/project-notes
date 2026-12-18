@@ -7,3 +7,5 @@
 
 - [ ] After merge: one real test of #340, #341, #342, #343 and #348 with bob (all live since 2026-12-10): one small Boost button boost (about 10 sats) to an album whose split has a Lightning Address row and a node row, all on live nodes (not the retired getalby.com node `030a58b8…`, which has no channels). Expect each row paid once, and no `invoice-mismatch` or `outcome-unknown` in the /admin diagnostics.
 
+- [ ] Before merge: #368, a paid boost shows its result at once. The review gate passed, and it needs your decision because it changes payment code.
+  - [ ] Decide if you accept it, and where it goes: `main` (live at once) or `ui-batch` (you test it first). Then remove the label `hold`, mark it ready, and merge it.
