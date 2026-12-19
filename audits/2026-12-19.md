@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-19 08:52 UTC
+# Dashboard — 2026-12-19 09:43 UTC
 
 39 open PRs · 14 open issues · 207 branches with no PR · 49 tracked repos (12 not tracked)
 
@@ -105,7 +105,7 @@
 
 - PR [#968 fix(boost): the boost window stays open and says who was not paid](https://github.com/ChadFarrow/boostmebitch/pull/968) — opened 4 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2 days ago · draft
-- PR [#966 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/966) — opened 4 hours ago · draft
+- PR [#966 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/966) — opened 5 hours ago · draft
 - PR [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2 days ago · draft · merge conflict
 - PR [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 2 days ago · draft · merge conflict
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 28 days ago · draft · merge conflict
