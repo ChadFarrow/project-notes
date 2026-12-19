@@ -29,5 +29,5 @@ Lightning implementation for ITDV
 
 ### Pull requests (1)
 
-- [#43 Send each payee's own keysend record, and pay one list of payees everywhere](https://github.com/ChadFarrow/ITDV-Lightning/pull/43) — opened 2026-12-19 · draft · checks pending
+- [#43 Send each payee's own keysend record, and pay one list of payees everywhere](https://github.com/ChadFarrow/ITDV-Lightning/pull/43) — opened 2026-12-19 · draft
 <!-- AUTO:END -->

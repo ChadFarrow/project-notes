@@ -28,5 +28,5 @@ Podping notification service for MSP-2.0 — notifies subscribers when podcast/m
 
 ### Pull requests (1)
 
-- [#20 Build the viewer image on GitHub, and let the health check read a second address](https://github.com/ChadFarrow/msp-podping-service/pull/20) — opened 2026-12-19 · draft · checks pending
+- [#20 Build the viewer image on GitHub, and let the health check read a second address](https://github.com/ChadFarrow/msp-podping-service/pull/20) — opened 2026-12-19 · draft
 <!-- AUTO:END -->
