@@ -29,5 +29,5 @@ Lightning implementation for ITDV
 
 ### Pull requests (1)
 
-- [#45 Post boost notes and BoostBox records only from the live site](https://github.com/ChadFarrow/ITDV-Lightning/pull/45) — opened 2026-12-19 · draft
+- [#45 Post boost notes and BoostBox records only from the live site](https://github.com/ChadFarrow/ITDV-Lightning/pull/45) — opened 2026-12-19 · draft · checks pending
 <!-- AUTO:END -->
