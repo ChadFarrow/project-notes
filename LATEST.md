@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-19 11:43 UTC
+# Dashboard — 2026-12-19 11:44 UTC
 
 39 open PRs · 14 open issues · 207 branches with no PR · 49 tracked repos (12 not tracked)
 
@@ -104,7 +104,7 @@
 5 PRs · 4 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
 
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2 days ago · draft
-- PR [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 26 minutes ago · draft
+- PR [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 27 minutes ago · draft
 - PR [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2 days ago · draft · merge conflict
 - PR [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 2 days ago · draft · merge conflict
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 28 days ago · draft · merge conflict
