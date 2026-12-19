@@ -27,9 +27,6 @@
   - [ ] Computer: decide if a playlist with your yes stays on /playlists after its maker deletes its Nostr pointer. Now it stays until you press HIDE, the feed answers 410, or its GUID changes. Tell Claude: keep it, or take it off
   - [ ] Computer: at https://beta.boostmebitch.com/admin/found, remove the allowed site `raw.githubusercontent.com/ChadFarrow/` and add `raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/`. The old entry lets in nothing now, because GitHub also serves other people's copies under your name
 
-- [ ] Before merge: #968 the boost window stays open and says who was not paid. The review found no fault; it is on hold because it touches the wallet connection and keysend, so the decision is yours: https://github.com/ChadFarrow/boostmebitch/pull/968#issuecomment-7861664854
-  - [ ] Computer: if yes, remove the label `hold`, press "Ready for review", and squash-merge it on GitHub (the base is `ui-batch`, not `main`). Then tell Claude, who puts it on alpha and beta. If no, tell Claude what to change
-
 - [ ] After merge: #892 + #893 listener clips, on alpha only (in `ui-batch` since 2026-12-12). ✂ CLIP is in the player's ⋯ menu on alpha, and `/admin` › Clips can delete a clip and ban its maker. The clips table is on Neon, and saving clips and playlists works on alpha (agent test save and delete, 2026-12-12)
 
 - [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Saving playlists and clips and bug reports work there too (2026-12-12; the bug token expires about 2027-03-12). Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
