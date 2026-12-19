@@ -1,6 +1,4 @@
-- [ ] Before merge: Post boost notes and BoostBox records only from the live site (#45, on hold). Local test boosts can then no longer reach public relays.
-  - [ ] Computer: In Vercel, open `itdv-lightning-fixed`, Settings, Environment Variables. Check that "Automatically expose System Environment Variables" is on. Without it the live site posts no boost notes after the merge.
-  - [ ] Computer: On GitHub, remove the `hold` label of #45, mark the PR ready and merge it. Then tell the repo agent: it checks the live site at once, and posts nothing.
+- [ ] Before merge: Computer: On GitHub, remove the `hold` label of #45, mark the PR ready and merge it. It posts boost notes and BoostBox records only from the live site, so that a local test cannot reach public relays. Then tell the repo agent: it reads the log of the live build.
 
 - [ ] After merge: Computer: In the Helipad-to-Nostr-BoostBot settings on the node, check that the send rule for the action `auto` is off (#16). ITDV auto boosts now send `auto`, so this rule alone decides whether the BoostBot posts them.
 - [ ] After merge: Ask TJ to enter the /boosts webhook in his Helipad triggers again (#20). The database works again since 2026-11-29 (a new, empty Neon database), so check first whether his boosts already arrive. URL: `https://itdv.podtards.com/api/helipad-webhook`. Token: the value of `HELIPAD_AUTH_TOKEN` in Vercel. On that trigger he also ticks Stream and Auto and turns on payment metadata fetching. Helipad sends only new boosts. For the old boosts, ask TJ for a Helipad CSV export.
