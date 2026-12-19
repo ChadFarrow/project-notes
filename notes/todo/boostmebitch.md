@@ -1,6 +1,6 @@
 - [ ] Before merge: #978 each boost note also goes to your own relay. The privacy page now names that relay, so the text is yours to approve
-  - [ ] Computer: read the new text in the PR. If it is right, remove the label `hold` and merge
-  - [ ] Computer: put the two site npubs (`siteNpub` in `lib/brand.ts`, Boost Me Bitch and Boost Me Buddy) on the whitelist of chadf.nostr1.com
+  - [ ] Computer: read the new text in the PR. If it is right, remove the label `hold`, mark the PR ready and merge
+  - [ ] Computer: put the two site npubs (`siteNpub` in `lib/brand.ts`, Boost Me Bitch and Boost Me Buddy) on the whitelist of chadf.nostr1.com. These keys sign zap receipts for anybody who asks, so a stranger could then put such receipts on your relay. If the relay can limit kinds, allow only kind 1 for them
 
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
