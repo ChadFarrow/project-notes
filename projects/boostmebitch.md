@@ -37,12 +37,12 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (6)
 
-- [#967 /playlists names the OPML files for other apps and agents](https://github.com/ChadFarrow/boostmebitch/pull/967) — opened 2026-12-19 · draft
+- [#968 fix(boost): the boost window stays open and says who was not paid](https://github.com/ChadFarrow/boostmebitch/pull/968) — opened 2026-12-19 · draft
 - [#966 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/966) — opened 2026-12-19 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
-- [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2026-12-16 · draft
-- [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 2026-12-16 · draft
-- [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
+- [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2026-12-16 · draft · merge conflict
+- [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 2026-12-16 · draft · merge conflict
+- [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft · merge conflict
 
 ### Issues (4)
 
@@ -55,11 +55,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 - [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (17)
+### Branches with no open PR (16)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
-- [`boost-window-unpaid`](https://github.com/ChadFarrow/boostmebitch/tree/boost-window-unpaid)
 - [`docs/week-review-2026-09-25`](https://github.com/ChadFarrow/boostmebitch/tree/docs/week-review-2026-09-25)
 - [`feat/beta-next-prefetch`](https://github.com/ChadFarrow/boostmebitch/tree/feat/beta-next-prefetch)
 - [`feat/libre-wallet-embed`](https://github.com/ChadFarrow/boostmebitch/tree/feat/libre-wallet-embed)

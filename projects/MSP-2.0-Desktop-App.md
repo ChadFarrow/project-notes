@@ -31,7 +31,7 @@ Desktop application for MSP-2.0
 
 ### Pull requests (1)
 
-- [#134 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/134) — opened 2026-12-19 · draft · checks pending
+- [#134 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/134) — opened 2026-12-19 · draft
 
 ### Branches with no open PR (1)
 
