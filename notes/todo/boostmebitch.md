@@ -23,12 +23,6 @@
 - [ ] After merge: #691 the read index (`services/nostr-index`) retries a failed event write, and caps the `p`-tags that one note adds to its tracked set. It merged to main on 2026-11-27 (ca2a90b2). Railway does not follow main, so the index runs the code of its last upload until you deploy it.
   - [ ] Computer: deploy it. Export the merged commit with `git archive` to a folder outside every repo, run `railway up` from its `services/nostr-index`, and check that the DEPLOY log names `boostmebitch-nostr-index` (`docs/ops.md`).
 
-- [ ] Before merge: #947 collects other apps' playlists. It is on beta with every switch off, and it stays on hold until you decide. A playlist now leaves by itself when its maker deletes its Nostr pointer, as you chose on 2026-12-19. The review found no open fault in it: https://github.com/ChadFarrow/boostmebitch/pull/947#issuecomment-7866366751
-  - [ ] Computer: decide if #947 goes to `ui-batch` first, so you can test it on alpha, or straight to `main`. Claude's pick: `ui-batch` first
-  - [ ] Computer: decide when the file for other apps (`/feeds/directory.opml`) lists the found playlists too. It does not do so yet. Claude's pick: in #947, before it merges
-  - [ ] Computer: decide about a playlist that shows only because you allowed its site. When its maker deletes it and announces it again, it shows again without a new yes. Claude's pick: keep it, because the allowed site is the yes
-  - [ ] Computer: at https://beta.boostmebitch.com/admin/found, remove the allowed site `raw.githubusercontent.com/ChadFarrow/` and add `raw.githubusercontent.com/ChadFarrow/chadf-musicl-playlists/refs/heads/main/`. The old entry lets in nothing now, because GitHub also serves other people's copies under your name
-
 - [ ] After merge: #892 + #893 listener clips, on alpha only (in `ui-batch` since 2026-12-12). ✂ CLIP is in the player's ⋯ menu on alpha, and `/admin` › Clips can delete a clip and ban its maker. The clips table is on Neon, and saving clips and playlists works on alpha (agent test save and delete, 2026-12-12)
 
 - [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Saving playlists and clips and bug reports work there too (2026-12-12; the bug token expires about 2027-03-12). Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
