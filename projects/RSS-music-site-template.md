@@ -24,6 +24,10 @@ Template project for RSS music sites
 
 - **Repo:** [ChadFarrow/RSS-music-site-template](https://github.com/ChadFarrow/RSS-music-site-template) · TypeScript
 
+### Pull requests (1)
+
+- [#9 Send each payee's own keysend record, and post boost notes only from the live site](https://github.com/ChadFarrow/RSS-music-site-template/pull/9) — opened 2026-12-19 · draft
+
 ### Issues (1)
 
 - [#1 Feed deletion](https://github.com/ChadFarrow/RSS-music-site-template/issues/1) — opened 2025-12-01
