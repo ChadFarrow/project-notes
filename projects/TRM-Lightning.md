@@ -27,7 +27,5 @@ Lightning implementation for TRM
 - **Repo:** [ChadFarrow/TRM-Lightning](https://github.com/ChadFarrow/TRM-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-### Pull requests (1)
-
-- [#8 Read the site's Nostr key on the server only](https://github.com/ChadFarrow/TRM-Lightning/pull/8) — opened 2026-12-19 · draft · checks pending
+_No open work._
 <!-- AUTO:END -->
