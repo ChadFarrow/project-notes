@@ -1,3 +1,7 @@
+- [ ] Before merge: #978 each boost note also goes to your own relay. The privacy page now names that relay, so the text is yours to approve
+  - [ ] Computer: read the new text in the PR. If it is right, remove the label `hold` and merge
+  - [ ] Computer: put the two site npubs (`siteNpub` in `lib/brand.ts`, Boost Me Bitch and Boost Me Buddy) on the whitelist of chadf.nostr1.com
+
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
