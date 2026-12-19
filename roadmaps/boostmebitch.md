@@ -35,7 +35,7 @@ The work, in Chad's order:
 - **The playlist directory and Nostr pointers.** The spec is [PC20-Nostr #60](https://github.com/ChadFarrow/PC20-Nostr/pull/60): kind 30333 music playlists, a songs form and a pointer form, with a trust rule (draft). The code is parked with the label `hold`, and Chad releases it:
   - [#942](https://github.com/ChadFarrow/boostmebitch/pull/942) List A: every hosted playlist at `/feeds/playlists.opml`
   - [#943](https://github.com/ChadFarrow/boostmebitch/pull/943) List B: every playlist that /playlists shows, at `/feeds/directory.opml`
-  - [#944](https://github.com/ChadFarrow/boostmebitch/pull/944) the podping on its own switch, `COMMUNITY_PODPING` (the Podcast Index notice stays off)
+  - [#944](https://github.com/ChadFarrow/boostmebitch/pull/944) the podping on its own switch, `COMMUNITY_PODPING` (the Podcast Index notice stays off). On beta since 2026-12-19; the merge turns it on for www and Buddy
   - [#945](https://github.com/ChadFarrow/boostmebitch/pull/945) the playlist directory page, and an OPML line on /playlists
   - [#946](https://github.com/ChadFarrow/boostmebitch/pull/946) the pointer form of kind 30333, behind a new switch that is off everywhere
   - [#947](https://github.com/ChadFarrow/boostmebitch/pull/947) collect other apps' playlists from lists, pointers and podpings

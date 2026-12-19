@@ -7,6 +7,9 @@
   - [ ] Computer: decide who signs an Anonymous note for a song on a Buddy playlist. Now Buddy's site takes the stamp and signs the note, and a one-time key posts it when Buddy's site does not answer. Tell Claude: keep it, or let the site you boosted on sign it
   - [ ] Computer: decide if a note may quote a receipt from this site's own server with no check of its key. Now it may; only a receipt from the other brand's site must have that brand's key. Tell Claude: keep it, or check this site's key too (Claude then changes the stamp test, which uses a test key)
 
+- [ ] In development: [#944](https://github.com/ChadFarrow/boostmebitch/pull/944) podpings for every playlist creation or update. It is on beta since 2026-12-19
+  - [ ] Computer: remove the `hold` label and merge #944. The merge starts the podpings on www and Buddy, and a podping is permanent
+
 - [ ] After merge: #590 the note stamp in production
   - [ ] Computer: when you have the Lightning address for the stamps only, put it in `SITE_STAMP_LNADDRESS` on both Vercel projects (Production and Preview), then redeploy both. It is your main Alby address for now (2026-11-17). The new address must have the LUD-21 `verify` link on its own domain
 
