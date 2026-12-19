@@ -1,8 +1,3 @@
 - [ ] In development: Finish the gossip setup from PR #8. It is live and tested: MSP podpings reach Hive and the podping gossip network, and a deploy keeps the same key.
   - [ ] Ask the musicindex.org gossip-watcher operator whether their watcher saw the test podping: 2026-11-05 23:59 UTC, `TFT-music-playlist.xml`, sender `0f9516b8`. If their watcher filters on trusted publishers, ask them to add the pubkey `0f9516b8034bf448ec1f15e705fcd072e05ca5c405357d5e4a92b171c1af5d24`. Then tell Claude the answer.
   - [ ] When the podping.cloud team answers your question, tell Claude. Their answer decides between trusting MSP's gossip key, a podping.cloud token for MSP, or no change.
-- [ ] Before merge: Computer: #20, the image of the podping viewer for the new server. It is on hold for you, because it adds a new way to publish code.
-  - [ ] Before merge: Read "For Chad" in the review comment on #20. Decide if it is fine that every branch of this repo could publish the image. Only you and your agents can push there.
-  - [ ] Before merge: Tell bob that you want to merge now. The merge restarts the viewer and the podping sender on Railway, with the same code. The agent reads the log first and says when it is safe. Never from Wednesday 16:00 to Thursday 03:00.
-  - [ ] Before merge: Remove the label `hold`, press "Ready for review", then "Squash and merge".
-  - [ ] After merge: Wait 5 minutes. Then open https://github.com/users/ChadFarrow/packages/container/msp-podping-viewer/settings, press "Change visibility" and choose Public. GitHub makes a new package private, and only this page changes it.
