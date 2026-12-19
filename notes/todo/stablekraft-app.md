@@ -1,7 +1,7 @@
 - [ ] In development: decide how StableKraft moves past Next 15.5.28 (#318). Next 15.5.29 strips `Content-Encoding` from route responses, so route-level gzip stops working. Options: a new way to compress the catalog JSON (agent work), or raw JSON (about 10 times the egress on the catalog routes). Either path also needs a Safari audio check, because 15.5.29 sends audio range responses without `Content-Length`
 - [ ] In development: decide if you want the older gap closed inside `BitcoinConnectProvider`. #348 (live since 2026-12-10) stops the LNURL fallback and any invoice payment for a split row after its timer fires, but a wallet call that started before the timer is not stopped: the provider can still wait for the wallet to connect or unlock. A fix changes that file, so it is a UI job.
 
-- [ ] Wait with the new Amber sign-in in StableKraft until the next signer PR is merged (it follows #369). This line gets its link when the PR is ready.
+- [ ] In development: merge [#370](https://github.com/ChadFarrow/stablekraft-app/pull/370) (remove the `hold` label first), then sign in again in StableKraft with Amber, then tap one heart. Wait with the new Amber sign-in until it is merged.
 
 - [ ] After merge: one real test of #338 and #339 with bob (live since 2026-12-09; Chad asked to keep this line). The agent memory holds the expected numbers.
   - [ ] Phone: a 100 sat chapter AutoBoost on Homegrown Hits 160 across the song "Stoned" (10:56). Expect each Alby payment to carry its own account, two entries that name one account to get two payments, a Fountain payment, and no 2 sat StableKraft fee.
