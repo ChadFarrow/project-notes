@@ -27,5 +27,7 @@ Lightning implementation for ITDV
 - **Repo:** [ChadFarrow/ITDV-Lightning](https://github.com/ChadFarrow/ITDV-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-_No open work._
+### Pull requests (1)
+
+- [#53 Use the four default Nostr relays, without the dead relay.nostr.band](https://github.com/ChadFarrow/ITDV-Lightning/pull/53) — opened 2026-12-19 · draft
 <!-- AUTO:END -->
