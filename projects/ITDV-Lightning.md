@@ -27,5 +27,7 @@ Lightning implementation for ITDV
 - **Repo:** [ChadFarrow/ITDV-Lightning](https://github.com/ChadFarrow/ITDV-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-_No open work._
+### Pull requests (1)
+
+- [#45 Post boost notes and BoostBox records only from the live site](https://github.com/ChadFarrow/ITDV-Lightning/pull/45) — opened 2026-12-19 · draft
 <!-- AUTO:END -->
