@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-19 19:54 UTC
+# Dashboard — 2026-12-19 21:14 UTC
 
-39 open PRs · 14 open issues · 207 branches with no PR · 50 tracked repos (12 not tracked)
+37 open PRs · 14 open issues · 207 branches with no PR · 50 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -101,14 +101,12 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-6 PRs · 4 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
+4 PRs · 4 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
 
-- PR [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 3 days ago · draft
-- PR [#971 Clips: the public page /clips, an RSS feed of every clip, and a cache drop on each write](https://github.com/ChadFarrow/boostmebitch/pull/971) — opened 2 minutes ago · draft
-- PR [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 8 hours ago · draft
+- PR [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 9 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 3 days ago · draft
-- PR [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 3 days ago · draft · merge conflict
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 29 days ago · draft · merge conflict
+- PR [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 3 days ago · draft
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 29 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 13 days ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
@@ -126,7 +124,7 @@
 
 2 PRs · 1 issue · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 5 days ago · draft · merge conflict · for [PC20-Nostr](projects/PC20-Nostr.md)
+- PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 5 days ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
 - PR [#266 Hold back an adopted private item, not only an adopted private feed](https://github.com/ChadFarrow/stablekraft-app/pull/266) — opened 3 months ago · draft
 - Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
 - Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
@@ -184,7 +182,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
 
-- PR [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 5 days ago · draft · merge conflict
+- PR [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 5 days ago · draft
 - PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 13 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
 - Opened elsewhere: [stablekraft-app #356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — PR · opened 5 days ago
 
@@ -219,6 +217,15 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 #### [zap-tag](projects/zap-tag.md)
 
 [1 PR](https://github.com/ChadFarrow/zap-tag/pulls) (1 draft) · [8 branches with no PR](https://github.com/ChadFarrow/zap-tag/branches) · private repo, counts only
+
+#### [onlyboosts](projects/onlyboosts.md)
+
+3 branches with no PR
+
+- Opened elsewhere: [onlyboosts-security-2026-12](projects/onlyboosts-security-2026-12.md) — 1 issue · private repo, counts only
+- Branch [`favorites-item-first-reader`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-item-first-reader) — no PR
+- Branch [`favorites-legacy-two-elements`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-legacy-two-elements) — no PR
+- Branch [`favorites-created-after-read`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-created-after-read) — no PR
 
 #### [jumble](projects/jumble.md)
 
@@ -263,15 +270,6 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 #### [small-group-scoop](projects/small-group-scoop.md)
 
 [10 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) (9 merge conflicts) · private repo, counts only · watches [SpencerPearson/small-group-scoop](https://github.com/SpencerPearson/small-group-scoop) (private · 2 PRs, 6 issues · 4 opened by you)
-
-#### [onlyboosts](projects/onlyboosts.md)
-
-3 branches with no PR
-
-- Opened elsewhere: [onlyboosts-security-2026-12](projects/onlyboosts-security-2026-12.md) — 1 issue · private repo, counts only
-- Branch [`favorites-item-first-reader`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-item-first-reader) — no PR
-- Branch [`favorites-legacy-two-elements`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-legacy-two-elements) — no PR
-- Branch [`favorites-created-after-read`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-created-after-read) — no PR
 
 #### [docs-api](projects/docs-api.md)
 
