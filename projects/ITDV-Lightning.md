@@ -27,5 +27,8 @@ Lightning implementation for ITDV
 - **Repo:** [ChadFarrow/ITDV-Lightning](https://github.com/ChadFarrow/ITDV-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-_No open work._
+### Pull requests (2)
+
+- [#48 Take over new payees from the feeds every night](https://github.com/ChadFarrow/ITDV-Lightning/pull/48) — opened 2026-12-19 · draft
+- [#47 Pay the payees that the feeds name now, for three albums](https://github.com/ChadFarrow/ITDV-Lightning/pull/47) — opened 2026-12-19 · draft
 <!-- AUTO:END -->
