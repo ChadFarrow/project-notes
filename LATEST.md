@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-19 05:04 UTC
+# Dashboard — 2026-12-19 05:37 UTC
 
 41 open PRs · 14 open issues · 207 branches with no PR · 49 tracked repos (12 not tracked)
 
@@ -99,19 +99,13 @@
 
 ### Music apps & sites
 
-#### [ITDV-Lightning](projects/ITDV-Lightning.md)
-
-1 PR · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
-
-- PR [#42 Remember a boost that has no result yet, and offer no second send](https://github.com/ChadFarrow/ITDV-Lightning/pull/42) — opened 40 minutes ago · draft
-
 #### [boostmebitch](projects/boostmebitch.md)
 
 6 PRs · 4 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
 
+- PR [#968 fix(boost): the boost window stays open and says who was not paid](https://github.com/ChadFarrow/boostmebitch/pull/968) — opened 52 minutes ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2 days ago · draft
-- PR [#966 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/966) — opened 40 minutes ago · draft
-- PR [#968 fix(boost): the boost window stays open and says who was not paid](https://github.com/ChadFarrow/boostmebitch/pull/968) — opened 18 minutes ago · draft
+- PR [#966 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/966) — opened 1 hour ago · draft
 - PR [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2 days ago · draft · merge conflict
 - PR [#944 feat(community): podping on its own switch, COMMUNITY\_PODPING (PI notice stays off)](https://github.com/ChadFarrow/boostmebitch/pull/944) — opened 2 days ago · draft · merge conflict
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 28 days ago · draft · merge conflict
@@ -127,6 +121,12 @@
 - Branch [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet) — no PR
 - Branch [`libre-l3-streaming`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l3-streaming) — no PR
 - [6 more branches with no PR](projects/boostmebitch.md)
+
+#### [ITDV-Lightning](projects/ITDV-Lightning.md)
+
+1 PR · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
+
+- PR [#42 Remember a boost that has no result yet, and offer no second send](https://github.com/ChadFarrow/ITDV-Lightning/pull/42) — opened 1 hour ago · draft
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
@@ -144,7 +144,7 @@
 
 1 PR · 1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (8 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
 
-- PR [#134 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/134) — opened 30 minutes ago · draft
+- PR [#134 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/134) — opened 1 hour ago · draft
 - Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
 
 #### [MSP-2.0](projects/MSP-2.0.md)
