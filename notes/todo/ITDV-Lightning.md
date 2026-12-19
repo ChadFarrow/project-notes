@@ -1,4 +1,3 @@
-- [ ] Before merge: Merge #42 (the app remembers a boost that has no result yet, and offers no second send). It moves sats, so it waits for you: remove the label `hold`, mark it ready and merge. The merge deploys https://itdv.podtards.com.
 - [ ] After merge: Computer: In the Helipad-to-Nostr-BoostBot settings on the node, check that the send rule for the action `auto` is off (#16). ITDV auto boosts now send `auto`, so this rule alone decides whether the BoostBot posts them.
 - [ ] After merge: Ask TJ to enter the /boosts webhook in his Helipad triggers again (#20). The database works again since 2026-11-29 (a new, empty Neon database), so check first whether his boosts already arrive. URL: `https://itdv.podtards.com/api/helipad-webhook`. Token: the value of `HELIPAD_AUTH_TOKEN` in Vercel. On that trigger he also ticks Stream and Auto and turns on payment metadata fetching. Helipad sends only new boosts. For the old boosts, ask TJ for a Helipad CSV export.
 
