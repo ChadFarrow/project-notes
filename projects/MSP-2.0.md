@@ -47,8 +47,9 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - **Used by:** [MSP-2.0-Desktop-App](MSP-2.0-Desktop-App.md)
 - **Watch:** [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-### Pull requests (8)
+### Pull requests (9)
 
+- [#221 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/221) — opened 2026-12-20 · draft
 - [#217 Location: say where the music was made (podcast:location, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/217) — opened 2026-12-13 · draft · merge conflict
 - [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 2026-12-12 · draft · merge conflict
 - [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 2026-12-10 · draft
