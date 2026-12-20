@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (5)
 
-- [#981 A live stream's splits count when the host or a known platform set them](https://github.com/ChadFarrow/boostmebitch/pull/981) — opened 2026-12-20 · draft
+- [#982 Covers: serve 5000 x 5000 pictures, and a song's own original before the playlist's cover](https://github.com/ChadFarrow/boostmebitch/pull/982) — opened 2026-12-20
 - [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 2026-12-19 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 2026-12-16 · draft
