@@ -15,3 +15,6 @@
   - [ ] Decide #214: yes or no to the new CSP in vercel.json, the review-routes edit in CLAUDE.md, and the bucket secret kept in the browser.
   - [ ] Decide #215: the artist feed skips a hidden album, or shows a warning.
   - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
+- [ ] Before merge: #230 UI batch (holds #229: a new music track gets today's date, track numbers set the album order).
+  - [ ] Computer: Test the ui-batch preview, then remove the label `hold` and merge #230 into master.
+  - [ ] Then tell Claude to run the review gate on ChadFarrow/MSP-2.0-Desktop-App#142 (the Desktop port) and merge it, then re-run the fork's sync.
