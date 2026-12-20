@@ -31,8 +31,8 @@ Desktop application for MSP-2.0
 
 ### Pull requests (2)
 
+- [#144 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/144) — opened 2026-12-20 · draft · checks pending
 - [#143 Sync updates from web repo](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/143) — opened 2026-12-20 · checks failing
-- [#142 Port: date a new music track today; track numbers set the album order](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/142) — opened 2026-12-20 · draft · for [MSP-2.0](MSP-2.0.md)
 
 ### Branches with no open PR (1)
 
