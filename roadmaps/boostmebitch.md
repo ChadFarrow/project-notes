@@ -94,6 +94,7 @@ Milestones, newest first. Older work is in the merged PRs.
 
 - 2026-12-19, on alpha only: clips in the open. [#971](https://github.com/ChadFarrow/boostmebitch/pull/971) the public page /clips (every clip, newest first), the RSS feed `/feeds/clips.xml` for other apps, and a CDN purge on each clip write, delete, hide and ban (the purge that clips needed before www)
 - 2026-12-19, on alpha and beta only: the search finds a playlist by its name or its maker, also one made on another site: https://github.com/ChadFarrow/boostmebitch/pull/973
+- 2026-12-19, in the UI batch (alpha and beta): in Add songs a press on ✓ ADDED takes the song out, UNDO takes out what + ADD ALL put in, and saved songs of a closed host are left out: https://github.com/ChadFarrow/boostmebitch/pull/979
 - 2026-12-19: `+ MAKE MUSIC PLAYLIST` at the top of /playlists, on every version; a press always starts a new playlist; /playlist goes to /playlists: https://github.com/ChadFarrow/boostmebitch/pull/977
 - 2026-12-19: a late podping, so every SAVE of a playlist is announced (the first real podping went out at 23:15 UTC): https://github.com/ChadFarrow/boostmebitch/pull/975
 - 2026-12-19: podpings for every playlist creation, SAVE and delete, on www, Buddy, beta and alpha: https://github.com/ChadFarrow/boostmebitch/pull/944
