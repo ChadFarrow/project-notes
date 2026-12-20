@@ -80,8 +80,8 @@ One note per repository in [`projects/`](projects/). The [dashboard](LATEST.md) 
 ## Uncategorized
 
 - [alby-go](projects/alby-go.md) - Alby Go - The easiest mobile app to use bitcoin on the Go and that works great with Alby Hub. (`TypeScript`) · fork
+- [C3](projects/C3.md) · private
 - [chadf-server](projects/chadf-server.md) · private
-- [Command-Center](projects/Command-Center.md) · private
 - [docs-api](projects/docs-api.md) - Developer documentation for the podcastindex.org api. · fork
 - [is-this-thing-on](projects/is-this-thing-on.md) - No description (`JavaScript`) · not tracked
 - [jumble](projects/jumble.md) - A user-friendly Nostr client for exploring relay feeds (`TypeScript`) · fork
