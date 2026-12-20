@@ -1,2 +1,0 @@
-- [ ] Before merge: #138 the UI batch, with #137: a feed keeps its file name
-  - [ ] Computer: remove the label `hold`, mark #138 ready and merge it on GitHub. The merge builds one release of the desktop app
