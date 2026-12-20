@@ -21,7 +21,7 @@
 ## Live status
 
 - **Repo:** [ChadFarrow/vibe-kit](https://github.com/ChadFarrow/vibe-kit) · private
-- **Open work:** [2 PRs](https://github.com/ChadFarrow/vibe-kit/pulls) (1 draft, 1 with checks pending)
+- **Open work:** [1 PR](https://github.com/ChadFarrow/vibe-kit/pulls) (1 draft)
 
 _A private repo: this public note shows counts only, never a title or a branch name._
 <!-- AUTO:END -->
