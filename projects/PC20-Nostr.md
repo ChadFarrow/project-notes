@@ -26,13 +26,14 @@ Repo for code example for my apps
 ### Pull requests (2)
 
 - [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 2026-12-13 · draft
-- [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 2026-12-05 · draft · for [boostmebitch](boostmebitch.md)
+- [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 2026-12-05 · draft · merge conflict · for [boostmebitch](boostmebitch.md)
 
 ### Issues (1)
 
 - [#44 Vector 27's claim assertions encode one of the two local-state models rule 2 declares conformant](https://github.com/ChadFarrow/PC20-Nostr/issues/44) — opened 2026-09-08
 
-### Opened elsewhere for this project (1)
+### Opened elsewhere for this project (2)
 
+- [boostmebitch #986 Your own playlist shows ZAP, and a press shows where zaps go, never a payment](https://github.com/ChadFarrow/boostmebitch/pull/986) — PR · opened 2026-12-20
 - [stablekraft-app #356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — PR · opened 2026-12-14
 <!-- AUTO:END -->
