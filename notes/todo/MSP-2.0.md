@@ -6,9 +6,6 @@
 - [ ] In development: Several publisher feeds for one album (role feeds for engineers, studios and songwriters): you asked the person who sent this feedback whether the Beta controls miss anything. Tell Claude their answer, then decide issue #182: A (the album side only) or B (MSP also makes role feeds).
 - [ ] In development: Tell Bacalao (Carlos): his album 'Technopolymère' (PI 7932079, https://bacalao.ch/podcast2/technopolymere/Technopolyme_re.xml) lists https://paypal.me/carlosbacalao as the Lightning recipient with split 80 (type node). No app can pay a PayPal link, so boosts skip his share. His album 'Bakalator' (PI 7719044) is fine (a walletofsatoshi Lightning address with split 100). The 'MSP 2.0' split of 1 shows the feed was made with MSP 2.0.
 - [ ] After merge: #189: Decide the Desktop fork: keep the review gate in MSP-2.0-Desktop-App, or delete checks.sh there after the sync copies it. Tell Claude which.
-- [ ] Before merge: #221: UI batch with #220 (lower-case file names for downloads).
-  - [ ] Test it on the preview, https://msp-2-0-git-ui-batch-chadfs-projects.vercel.app: Save > Download XML with capitals in the title. The file name must be lower case.
-  - [ ] Remove the label `hold`, mark #221 ready, and merge it.
 - [ ] In development: Hide your MSP test feeds from apps (podcast:block). Tell Claude when each step is done.
   - [ ] Computer: Open 'Test music feed' (PI 7661364) in MSP. Set Listing to 'Hidden everywhere' and save. The save also sends a podping. Then Claude waits 100 s and sends a PI hub/pubnotify for 7661364, because PI still has the old msp.podtards.com URL.
   - [ ] Computer: Do the same for the MSP copy of 'Demo Album', https://musicsideproject.com/api/hosted/95761582-a064-4430-8192-4571d8d3715b.xml.
