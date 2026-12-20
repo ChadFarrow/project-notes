@@ -1,6 +1,3 @@
-- [ ] After merge: #978 each boost note also goes to your own relay, live on both sites since 2026-12-19
-  - [ ] Computer: put the two site npubs (`siteNpub` in `lib/brand.ts`, Boost Me Bitch and Boost Me Buddy) on the whitelist of chadf.nostr1.com. These keys sign zap receipts for anybody who asks, so a stranger could then put such receipts on your relay. If the relay can limit kinds, allow only kind 1 for them
-
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
