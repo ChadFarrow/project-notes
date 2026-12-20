@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-20 02:06 UTC
+# Dashboard — 2026-12-20 02:09 UTC
 
 41 open PRs · 14 open issues · 208 branches with no PR · 50 tracked repos (12 not tracked)
 
@@ -103,7 +103,7 @@
 
 5 PRs · 4 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#980 Live: read Wavlake's relay for live streams, never write to it](https://github.com/ChadFarrow/boostmebitch/pull/980) — opened 9 minutes ago · draft
+- PR [#980 Live: read Wavlake's relay for live streams, never write to it](https://github.com/ChadFarrow/boostmebitch/pull/980) — opened 12 minutes ago
 - PR [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 14 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 3 days ago · draft
 - PR [#946 feat(playlists): the pointer form of kind 30333, behind a new switch that is off everywhere](https://github.com/ChadFarrow/boostmebitch/pull/946) — opened 3 days ago · draft · merge conflict
@@ -221,7 +221,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [zap-tag](projects/zap-tag.md)
 
-[2 PRs](https://github.com/ChadFarrow/zap-tag/pulls) (2 drafts, 1 with checks pending) · [8 branches with no PR](https://github.com/ChadFarrow/zap-tag/branches) · private repo, counts only
+[2 PRs](https://github.com/ChadFarrow/zap-tag/pulls) (2 drafts, 1 merge conflict) · [8 branches with no PR](https://github.com/ChadFarrow/zap-tag/branches) · private repo, counts only
 
 #### [Command-Center](projects/Command-Center.md)
 
