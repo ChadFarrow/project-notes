@@ -27,11 +27,12 @@ Desktop application for MSP-2.0
 ## Live status
 
 - **Repo:** [ChadFarrow/MSP-2.0-Desktop-App](https://github.com/ChadFarrow/MSP-2.0-Desktop-App) · TypeScript
-- **Uses:** [MSP-2.0](MSP-2.0.md) (8 PRs, 4 issues), [msp-podping-service](msp-podping-service.md) (no open work)
+- **Uses:** [MSP-2.0](MSP-2.0.md) (7 PRs, 4 issues), [msp-podping-service](msp-podping-service.md) (no open work)
 
-### Pull requests (1)
+### Pull requests (2)
 
-- [#142 Port: date a new music track today; track numbers set the album order](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/142) — opened 2026-12-20 · draft · checks pending · for [MSP-2.0](MSP-2.0.md)
+- [#143 Sync updates from web repo](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/143) — opened 2026-12-20 · checks failing
+- [#142 Port: date a new music track today; track numbers set the album order](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/142) — opened 2026-12-20 · draft · for [MSP-2.0](MSP-2.0.md)
 
 ### Branches with no open PR (1)
 
