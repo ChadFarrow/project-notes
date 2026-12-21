@@ -47,13 +47,9 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - **Used by:** [MSP-2.0-Desktop-App](MSP-2.0-Desktop-App.md)
 - **Watch:** [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-### Pull requests (12)
+### Pull requests (8)
 
 - [#241 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/241) — opened 2026-12-21 · draft
-- [#239 Read zap tags back as Lightning addresses on a Nostr Music import](https://github.com/ChadFarrow/MSP-2.0/pull/239) — opened 2026-12-21 · draft
-- [#238 Publish a publisher feed as its signed-in owner, email included](https://github.com/ChadFarrow/MSP-2.0/pull/238) — opened 2026-12-21 · draft
-- [#236 Store a hosted feed's owner first and overwrite in place](https://github.com/ChadFarrow/MSP-2.0/pull/236) — opened 2026-12-21 · draft
-- [#233 Keep a track's own payee details and one set of support splits](https://github.com/ChadFarrow/MSP-2.0/pull/233) — opened 2026-12-21 · draft
 - [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 2026-12-12 · draft
 - [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 2026-12-10 · draft
 - [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 2026-12-10 · draft

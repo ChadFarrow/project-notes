@@ -41,7 +41,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [#993 Zap and boost: a signer that denies or does not answer stops only its own event](https://github.com/ChadFarrow/boostmebitch/pull/993) — opened 2026-12-21 · draft
 - [#991 Private lists: an emptied private half asks first, a late signer answer opens it, the size line is shown](https://github.com/ChadFarrow/boostmebitch/pull/991) — opened 2026-12-20 · draft
 - [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 2026-12-19 · draft
-- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
+- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft · merge conflict
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
 ### Issues (4)

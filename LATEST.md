@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-21 01:53 UTC
+# Dashboard — 2026-12-21 02:00 UTC
 
-42 open PRs · 14 open issues · 202 branches with no PR · 50 tracked repos (12 not tracked)
+38 open PRs · 14 open issues · 202 branches with no PR · 50 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -106,9 +106,9 @@
 - PR [#991 Private lists: an emptied private half asks first, a late signer answer opens it, the size line is shown](https://github.com/ChadFarrow/boostmebitch/pull/991) — opened 2 hours ago · draft
 - PR [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 1 day ago · draft
 - PR [#996 docs: move the two live-chat test rows so that beta merges again](https://github.com/ChadFarrow/boostmebitch/pull/996) — opened 1 hour ago · draft
-- PR [#993 Zap and boost: a signer that denies or does not answer stops only its own event](https://github.com/ChadFarrow/boostmebitch/pull/993) — opened 1 hour ago · draft
+- PR [#993 Zap and boost: a signer that denies or does not answer stops only its own event](https://github.com/ChadFarrow/boostmebitch/pull/993) — opened 2 hours ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 30 days ago · draft
-- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 4 days ago · draft
+- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 4 days ago · draft · merge conflict
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 15 days ago
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 6 hours ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
@@ -137,13 +137,9 @@
 
 #### [MSP-2.0](projects/MSP-2.0.md)
 
-12 PRs · 4 issues · 5 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
+8 PRs · 4 issues · 5 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#241 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/241) — opened 2 minutes ago · draft
-- PR [#239 Read zap tags back as Lightning addresses on a Nostr Music import](https://github.com/ChadFarrow/MSP-2.0/pull/239) — opened 26 minutes ago · draft
-- PR [#238 Publish a publisher feed as its signed-in owner, email included](https://github.com/ChadFarrow/MSP-2.0/pull/238) — opened 31 minutes ago · draft
-- PR [#236 Store a hosted feed's owner first and overwrite in place](https://github.com/ChadFarrow/MSP-2.0/pull/236) — opened 52 minutes ago · draft
-- PR [#233 Keep a track's own payee details and one set of support splits](https://github.com/ChadFarrow/MSP-2.0/pull/233) — opened 1 hour ago · draft
+- PR [#241 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/241) — opened 10 minutes ago · draft
 - PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 8 days ago · draft
 - PR [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 10 days ago · draft
 - PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 10 days ago · draft
@@ -159,7 +155,7 @@
 
 #### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
 
-1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (12 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
+1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (8 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
 
 - Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
 
