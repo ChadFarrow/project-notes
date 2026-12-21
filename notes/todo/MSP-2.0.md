@@ -15,13 +15,6 @@
   - [ ] Decide #214: yes or no to the new CSP in vercel.json, the review-routes edit in CLAUDE.md, and the bucket secret kept in the browser.
   - [ ] Decide #215: the artist feed skips a hidden album, or shows a warning.
   - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
-- [ ] Before merge: ChadFarrow/MSP-2.0-Desktop-App#142 (Desktop port of #229): tell Claude on the Mac mini to run its review gate and merge it, then re-run the fork's sync. The sandbox has no Rust, so the gate cannot finish there. Until then the fork's sync PR fails Build.
-- [ ] Before merge: #241 (UI batch): Link Credentials, draft state and funding links in the editor, and the owner of a publisher feed (#244).
-  - [ ] Computer: Open https://msp-2-0-git-ui-batch-chadfs-projects.vercel.app, press Save > Host on MSP > "Restore it", and read the two lines under the buttons. Press nothing else: an upload on the preview is a real one.
-  - [ ] Decide #244: a publisher feed made with "Host on MSP" belongs to the signed-in email account, as with "Publish on MSP".
-  - [ ] Remove the label `hold` and merge #241. Then tell Claude to make the Desktop port of the Save dialog.
-- [ ] Before merge: #242: an email claim link is good only for the feed it was asked for, and the GUID of a deleted feed is free again after 190 seconds.
-  - [ ] Decide yes or no. If yes: remove the label `hold` and merge #242.
-- [ ] Before merge: #245: the list of an email account's feeds gets a new place in the store. The merge moves no file.
-  - [ ] Decide yes or no. If yes: remove the label `hold` and merge #245. Then tell Claude to count the files (it writes nothing).
-  - [ ] After the merge: look at the counts, and tell Claude yes or no for the move (copy, then delete the old files). There is a way back.
+- [ ] After merge: #245: the lists of the email accounts' feeds move to their new place in the store.
+  - [ ] Tell Claude yes or no for the count on the real store. It writes nothing.
+  - [ ] Look at the counts, and tell Claude yes or no for the move (copy, then delete the old files). There is a way back.
