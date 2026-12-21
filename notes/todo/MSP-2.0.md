@@ -16,4 +16,4 @@
   - [ ] Decide #215: the artist feed skips a hidden album, or shows a warning.
   - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
 - [ ] Before merge: #251: the API that builds album and artist feeds for other sites and agents. You said yes to all 5 decisions on 2026-12-21. Parked by you on the same day: not live yet, and a merge puts it live.
-  - [ ] When you want it live: tell Claude first, so that it brings the branch up to date and tests it again. Then remove the label `hold` and merge #251.
+  - [ ] When you want it live: tell Claude first, so that it brings the branch up to date, tests it and runs the review again (the optional fields came after the last review). Then remove the label `hold` and merge #251.
