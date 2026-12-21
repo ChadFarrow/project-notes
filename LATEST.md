@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-21 20:12 UTC
+# Dashboard — 2026-12-21 20:13 UTC
 
-37 open PRs · 14 open issues · 202 branches with no PR · 50 tracked repos (12 not tracked)
+36 open PRs · 14 open issues · 202 branches with no PR · 50 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -101,9 +101,8 @@
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
-2 PRs · 1 issue · 4 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+1 PR · 1 issue · 4 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#380 Show one copy of an album that is on Wavlake and on another host](https://github.com/ChadFarrow/stablekraft-app/pull/380) — opened 43 minutes ago · draft
 - PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 7 days ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
 - Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
 - Branch [`worktree-fix-private-item-leak`](https://github.com/ChadFarrow/stablekraft-app/tree/worktree-fix-private-item-leak) — no PR
@@ -112,7 +111,7 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-4 PRs · 4 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
+4 PRs · 4 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
 - PR [#1009 Nostr settings: one screen for what goes to Nostr, with a switch for the mute list and the app settings](https://github.com/ChadFarrow/boostmebitch/pull/1009) — opened 1 hour ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 5 days ago · draft
@@ -138,7 +137,7 @@
 
 8 PRs · 4 issues · 5 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 28 minutes ago · draft
+- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 29 minutes ago · draft
 - PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 9 days ago · draft · merge conflict
 - PR [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 11 days ago · draft
 - PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 11 days ago · draft · merge conflict
@@ -183,7 +182,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [PC20-Nostr](projects/PC20-Nostr.md)
 
-3 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
+3 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
 - PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 15 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
 - PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 1 day ago · draft · for [boostmebitch](projects/boostmebitch.md)
