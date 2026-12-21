@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (4)
 
-- [#1009 Nostr settings: one screen for what goes to Nostr, with a switch for the mute list and the app settings](https://github.com/ChadFarrow/boostmebitch/pull/1009) — opened 2026-12-21 · draft · checks pending
+- [#1009 Nostr settings: one screen for what goes to Nostr, with a switch for the mute list and the app settings](https://github.com/ChadFarrow/boostmebitch/pull/1009) — opened 2026-12-21 · draft
 - [#1008 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1008) — opened 2026-12-21 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
