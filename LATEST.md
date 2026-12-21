@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-21 11:18 UTC
+# Dashboard — 2026-12-21 13:24 UTC
 
-39 open PRs · 14 open issues · 202 branches with no PR · 50 tracked repos (12 not tracked)
+34 open PRs · 14 open issues · 202 branches with no PR · 50 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -59,6 +59,13 @@
 
 ### Boosts
 
+#### [helipad-startos](projects/helipad-startos.md)
+
+2 branches with no PR
+
+- Branch [`custom-tardbox-build`](https://github.com/ChadFarrow/helipad-startos/tree/custom-tardbox-build) — no PR
+- Branch [`master`](https://github.com/ChadFarrow/helipad-startos/tree/master) — no PR
+
 #### [boostbox](projects/boostbox.md)
 
 1 PR · 1 branch with no PR · used by [boostmebitch](projects/boostmebitch.md), [stablekraft-app](projects/stablekraft-app.md)
@@ -72,13 +79,6 @@
 
 - Branch [`update-app-icons`](https://github.com/ChadFarrow/helipad/tree/update-app-icons) — no PR
 - Branch [`add-tardbox-metadata-support`](https://github.com/ChadFarrow/helipad/tree/add-tardbox-metadata-support) — no PR
-
-#### [helipad-startos](projects/helipad-startos.md)
-
-2 branches with no PR
-
-- Branch [`custom-tardbox-build`](https://github.com/ChadFarrow/helipad-startos/tree/custom-tardbox-build) — no PR
-- Branch [`master`](https://github.com/ChadFarrow/helipad-startos/tree/master) — no PR
 
 ### Lightning & wallets
 
@@ -101,20 +101,15 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-8 PRs · 4 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+3 PRs · 4 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#993 Zap and boost: a signer that denies or does not answer stops only its own event](https://github.com/ChadFarrow/boostmebitch/pull/993) — opened 11 hours ago · draft
-- PR [#991 Private lists: an emptied private half asks first, a late signer answer opens it, the size line is shown](https://github.com/ChadFarrow/boostmebitch/pull/991) — opened 12 hours ago · draft
-- PR [#1002 A sum of zaps counts what the payee's own Lightning server signed](https://github.com/ChadFarrow/boostmebitch/pull/1002) — opened 6 hours ago · draft
-- PR [#999 Block a person everywhere, signed in or not](https://github.com/ChadFarrow/boostmebitch/pull/999) — opened 8 hours ago · draft
-- PR [#1000 Nostr: a backup is saved only when its own account encrypted it, and a zap names only the person who signed it](https://github.com/ChadFarrow/boostmebitch/pull/1000) — opened 7 hours ago · draft
 - PR [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 2 days ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 4 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 30 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 15 days ago
-- Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 15 hours ago
-- Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
+- Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 17 hours ago
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
+- Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page) — no PR
 - Branch [`nostr-only-playlists`](https://github.com/ChadFarrow/boostmebitch/tree/nostr-only-playlists) — no PR
@@ -188,7 +183,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 3 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
 - PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 15 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
-- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 15 hours ago · draft · for [boostmebitch](projects/boostmebitch.md)
+- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 17 hours ago · draft · for [boostmebitch](projects/boostmebitch.md)
 - PR [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 7 days ago · draft
 - Opened elsewhere: [stablekraft-app #356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — PR · opened 7 days ago
 
