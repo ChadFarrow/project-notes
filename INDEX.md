@@ -7,7 +7,7 @@ One note per repository in [`projects/`](projects/). The [dashboard](LATEST.md) 
 - [BoostBot-Starter](projects/BoostBot-Starter.md) - No description (`JavaScript`) · not tracked
 - [boostbox](projects/boostbox.md) - Simple self-hosted service for storing and serving Podcasting 2.0 boost metadata. (`Clojure`) · fork
 - [helipad](projects/helipad.md) - This is a simple lnd poller and web front-end to see and read boosts and boostagrams. (`JavaScript`) · fork
-- [helipad-startos](projects/helipad-startos.md) - Helipad packaged for Start9's StartOS. (`Makefile`) · fork
+- [helipad-startos](projects/helipad-startos.md) - Helipad packaged for Start9's StartOS. (`TypeScript`) · fork
 - [Helipad-to-Nostr-BoostBot](projects/Helipad-to-Nostr-BoostBot.md) · private
 
 ## Lightning & wallets
