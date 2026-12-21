@@ -1,4 +1,3 @@
-- [ ] Before merge: #232: remove the label `hold` and merge it (one CSP response header; the review gate leaves each CSP change to you). Then tell Claude, who checks the live site.
 - [ ] In development: The v4vmusic dev: tell Claude each answer.
   - [ ] Your note about Live At Rockpile and The EP (Amnesia): both stay out of date on v4vmusic.com until the dev changes their feed URLs.
   - [ ] Ask how v4vmusic.com picks up podpings, because MSP users say podping.me works better there. Does v4vmusic accept podpings signed by `chadf` with id `pp_music_update`? podping.me sends through podping.cloud, so its podpings are signed by `podping.aaa` to `podping.eee`, always as `pp_podcast_update`, and they are also on gossip.
