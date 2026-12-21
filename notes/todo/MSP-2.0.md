@@ -22,3 +22,6 @@
   - [ ] Remove the label `hold` and merge #241. Then tell Claude to make the Desktop port of the Save dialog.
 - [ ] Before merge: #242: an email claim link is good only for the feed it was asked for, and the GUID of a deleted feed is free again after 190 seconds.
   - [ ] Decide yes or no. If yes: remove the label `hold` and merge #242.
+- [ ] Before merge: #245: the list of an email account's feeds gets a new place in the store. The merge moves no file.
+  - [ ] Decide yes or no. If yes: remove the label `hold` and merge #245. Then tell Claude to count the files (it writes nothing).
+  - [ ] After the merge: look at the counts, and tell Claude yes or no for the move (copy, then delete the old files). There is a way back.
