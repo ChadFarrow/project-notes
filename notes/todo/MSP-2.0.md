@@ -16,3 +16,10 @@
   - [ ] Decide #215: the artist feed skips a hidden album, or shows a warning.
   - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
 - [ ] Before merge: ChadFarrow/MSP-2.0-Desktop-App#142 (Desktop port of #229): tell Claude on the Mac mini to run its review gate and merge it, then re-run the fork's sync. The sandbox has no Rust, so the gate cannot finish there. Until then the fork's sync PR fails Build.
+- [ ] Before merge: #236: sign-in rules of hosted feeds. When an email session has ended, a new upload asks for the sign-in again, and makes no feed without an owner. If yes: remove the label `hold` and merge on GitHub.
+- [ ] Before merge: #238 (only after #236): "Publish on MSP" makes the signed-in email account the owner of a new publisher feed, as the Save dialog does. If yes: remove the label `hold` and merge.
+- [ ] Before merge: #233: a track whose payee differs in any detail keeps its own payee, and support splits are added one time only. If yes: remove the label `hold` and merge.
+- [ ] Before merge: #239: a Nostr Music import keeps Lightning addresses as payees, and Save asks for an address where a payee has only a Nostr key. If yes: remove the label `hold` and merge.
+- [ ] Before merge: #241 (UI batch): Link Credentials, draft state and funding links in the editor.
+  - [ ] Computer: Try the three steps of the PR text on https://msp-2-0-git-ui-batch-chadfs-projects.vercel.app with a test feed.
+  - [ ] Remove the label `hold` and merge #241. Then tell Claude to make the Desktop port of the Save dialog.
