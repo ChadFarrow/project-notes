@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-21 20:09 UTC
+# Dashboard — 2026-12-21 20:12 UTC
 
 37 open PRs · 14 open issues · 202 branches with no PR · 50 tracked repos (12 not tracked)
 
@@ -103,7 +103,7 @@
 
 2 PRs · 1 issue · 4 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#380 Show one copy of an album that is on Wavlake and on another host](https://github.com/ChadFarrow/stablekraft-app/pull/380) — opened 41 minutes ago · draft
+- PR [#380 Show one copy of an album that is on Wavlake and on another host](https://github.com/ChadFarrow/stablekraft-app/pull/380) — opened 43 minutes ago · draft
 - PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 7 days ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
 - Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
 - Branch [`worktree-fix-private-item-leak`](https://github.com/ChadFarrow/stablekraft-app/tree/worktree-fix-private-item-leak) — no PR
@@ -138,7 +138,7 @@
 
 8 PRs · 4 issues · 5 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 26 minutes ago · draft
+- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 28 minutes ago · draft
 - PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 9 days ago · draft · merge conflict
 - PR [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 11 days ago · draft
 - PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 11 days ago · draft · merge conflict
