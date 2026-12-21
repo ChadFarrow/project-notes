@@ -19,7 +19,7 @@ One note per repository in [`projects/`](projects/). The [dashboard](LATEST.md) 
 
 ## Music apps & sites
 
-- [boostmebitch](projects/boostmebitch.md) - No description (`TypeScript`)
+- [boostmebitch](projects/boostmebitch.md) - No description (`JavaScript`)
 - [ITDV-Lightning](projects/ITDV-Lightning.md) - No description (`TypeScript`)
 - [lnbeats](projects/lnbeats.md) - No description (`Svelte`) · fork · not tracked
 - [NMNU](projects/NMNU.md) - No description (`TypeScript`) · not tracked
