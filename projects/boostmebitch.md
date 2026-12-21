@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (8)
 
-- [#1002 A sum of zaps counts what the payee's own Lightning server signed](https://github.com/ChadFarrow/boostmebitch/pull/1002) — opened 2026-12-21 · draft · checks pending
+- [#1002 A sum of zaps counts what the payee's own Lightning server signed](https://github.com/ChadFarrow/boostmebitch/pull/1002) — opened 2026-12-21 · draft
 - [#1000 Nostr: a backup is saved only when its own account encrypted it, and a zap names only the person who signed it](https://github.com/ChadFarrow/boostmebitch/pull/1000) — opened 2026-12-21 · draft
 - [#999 Block a person everywhere, signed in or not](https://github.com/ChadFarrow/boostmebitch/pull/999) — opened 2026-12-21 · draft
 - [#993 Zap and boost: a signer that denies or does not answer stops only its own event](https://github.com/ChadFarrow/boostmebitch/pull/993) — opened 2026-12-21 · draft
