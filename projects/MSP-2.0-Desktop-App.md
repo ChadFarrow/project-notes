@@ -29,10 +29,6 @@ Desktop application for MSP-2.0
 - **Repo:** [ChadFarrow/MSP-2.0-Desktop-App](https://github.com/ChadFarrow/MSP-2.0-Desktop-App) · TypeScript
 - **Uses:** [MSP-2.0](MSP-2.0.md) (8 PRs, 4 issues), [msp-podping-service](msp-podping-service.md) (no open work)
 
-### Pull requests (1)
-
-- [#157 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/157) — opened 2026-12-21 · draft · checks pending
-
 ### Branches with no open PR (1)
 
 - [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs)
