@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (7)
 
-- [#994 Streaming: a pause is not play time, and Spark reads the payee's address](https://github.com/ChadFarrow/boostmebitch/pull/994) — opened 2026-12-21 · draft · checks pending
+- [#994 Streaming: a pause is not play time, and Spark reads the payee's address](https://github.com/ChadFarrow/boostmebitch/pull/994) — opened 2026-12-21 · draft
 - [#993 Zap and boost: a signer that denies or does not answer stops only its own event](https://github.com/ChadFarrow/boostmebitch/pull/993) — opened 2026-12-21 · draft
 - [#992 Live chat: back off the re-sync while it finds nothing, one profile query per burst](https://github.com/ChadFarrow/boostmebitch/pull/992) — opened 2026-12-20 · draft
 - [#991 Private lists: an emptied private half asks first, a late signer answer opens it, the size line is shown](https://github.com/ChadFarrow/boostmebitch/pull/991) — opened 2026-12-20 · draft
