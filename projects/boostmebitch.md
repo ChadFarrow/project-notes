@@ -37,12 +37,12 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (7)
 
+- [#1000 Nostr: a backup is saved only when its own account encrypted it, and a zap names only the person who signed it](https://github.com/ChadFarrow/boostmebitch/pull/1000) — opened 2026-12-21 · draft
 - [#999 Block a person everywhere, signed in or not](https://github.com/ChadFarrow/boostmebitch/pull/999) — opened 2026-12-21 · draft
-- [#998 Streaming: a settle that lost its answer is not sent again on any rail, and a small Spark leg has a small fee cap](https://github.com/ChadFarrow/boostmebitch/pull/998) — opened 2026-12-21 · draft
 - [#993 Zap and boost: a signer that denies or does not answer stops only its own event](https://github.com/ChadFarrow/boostmebitch/pull/993) — opened 2026-12-21 · draft
 - [#991 Private lists: an emptied private half asks first, a late signer answer opens it, the size line is shown](https://github.com/ChadFarrow/boostmebitch/pull/991) — opened 2026-12-20 · draft
 - [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 2026-12-19 · draft
-- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft · merge conflict
+- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
 ### Issues (4)

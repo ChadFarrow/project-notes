@@ -49,7 +49,7 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 
 ### Pull requests (8)
 
-- [#248 Take out the move of the account feed lists: no list is left to move](https://github.com/ChadFarrow/MSP-2.0/pull/248) — opened 2026-12-21 · draft
+- [#250 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/250) — opened 2026-12-21 · draft
 - [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 2026-12-12 · draft
 - [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 2026-12-10 · draft
 - [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 2026-12-10 · draft
