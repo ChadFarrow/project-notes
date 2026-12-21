@@ -17,3 +17,6 @@
   - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
 - [ ] Before merge: #251: the API that builds album and artist feeds for other sites and agents. You said yes to all 5 decisions on 2026-12-21. Parked by you on the same day: not live yet, and a merge puts it live.
   - [ ] When you want it live: tell Claude first, so that it brings the branch up to date, tests it and runs the review again (the optional fields came after the last review). Then remove the label `hold` and merge #251.
+- [ ] Before merge: #253: the first release setup, six short pages hidden at `/start`. Every review passed and found no fault; the last decision is yours.
+  - [ ] Decide: may `/start` write the payment shares (the artist gets the rest, MSP 2.0 and Podcast Index get 1% each), and may `vercel.json` get the `/start` address and its noindex header? Tell Claude yes or no.
+  - [ ] After your yes, Claude points #253 at `ui-batch`. Then remove the label `hold`, press Ready for review and merge #253, so that you get a preview before it goes live.
