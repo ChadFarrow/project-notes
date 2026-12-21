@@ -15,7 +15,5 @@
   - [ ] Decide #214: yes or no to the new CSP in vercel.json, the review-routes edit in CLAUDE.md, and the bucket secret kept in the browser.
   - [ ] Decide #215: the artist feed skips a hidden album, or shows a warning.
   - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
-- [ ] Before merge: #251: the API that builds album and artist feeds for other sites and agents. The code is ready and passed both reviews. The PR is on hold for your decisions.
-  - [ ] Decide: the artist feed also gets a payment split when there is a Lightning address (artist 98%, MSP 2.0 1%, Podcast Index 1%). Yes or no?
-  - [ ] Decide: `/api/v1/published` has no key, so anyone can announce any feed that has the MSP generator tag. Yes or no for the beta?
-  - [ ] All yes: remove the label `hold`, press Ready for review and merge #251 on GitHub. Then tell Claude, which checks the live site. A no: tell Claude which one.
+- [ ] Before merge: #251: the API that builds album and artist feeds for other sites and agents. You said yes to all 5 decisions on 2026-12-21.
+  - [ ] Computer: Remove the label `hold`, press Ready for review and merge #251 on GitHub. Claude then checks the live site.
