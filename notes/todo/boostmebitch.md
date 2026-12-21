@@ -20,9 +20,6 @@
 
 
 
-- [ ] After merge: #691 the read index (`services/nostr-index`) retries a failed event write, and caps the `p`-tags that one note adds to its tracked set. It merged to main on 2026-11-27 (ca2a90b2). Railway does not follow main, so the index runs the code of its last upload until you deploy it.
-  - [ ] Computer: deploy it. Export the merged commit with `git archive` to a folder outside every repo, run `railway up` from its `services/nostr-index`, and check that the DEPLOY log names `boostmebitch-nostr-index` (`docs/ops.md`).
-
 - [ ] After merge: #892 + #893 listener clips, on alpha only (in `ui-batch` since 2026-12-12). ✂ CLIP is in the player's ⋯ menu on alpha, and `/admin` › Clips can delete a clip and ban its maker. The clips table is on Neon, and saving clips and playlists works on alpha (agent test save and delete, 2026-12-12)
 
 - [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Saving playlists and clips and bug reports work there too (2026-12-12; the bug token expires about 2027-03-12). Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
