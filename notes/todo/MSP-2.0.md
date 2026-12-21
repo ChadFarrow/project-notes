@@ -15,6 +15,4 @@
   - [ ] Decide #214: yes or no to the new CSP in vercel.json, the review-routes edit in CLAUDE.md, and the bucket secret kept in the browser.
   - [ ] Decide #215: the artist feed skips a hidden album, or shows a warning.
   - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
-- [ ] After merge: #245: the lists of the email accounts' feeds move to their new place in the store.
-  - [ ] Tell Claude yes or no for the count on the real store. It writes nothing.
-  - [ ] Look at the counts, and tell Claude yes or no for the move (copy, then delete the old files). There is a way back.
+- [ ] Before merge: the UI batch #247: with the Draft box ticked, a feed at an old MSP address is not announced at either address, and an upload after Unlink leaves the old address alone (#246). Nothing to test by hand. Do not upload on the preview: it uses the real store. Remove the label `hold`, mark it ready, then merge. The merge also ships a Desktop release.
