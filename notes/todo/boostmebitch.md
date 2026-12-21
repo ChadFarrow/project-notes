@@ -27,6 +27,10 @@
 
 - [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Saving playlists and clips and bug reports work there too (2026-12-12; the bug token expires about 2027-03-12). Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
 
+- [ ] Before merge: #994 (streaming) and #995 (Nostr), on hold since 2026-12-20. The checks and both reviews passed on each
+  - [ ] Computer: decide #994 https://github.com/ChadFarrow/boostmebitch/pull/994. Merge it on GitHub (take the label `hold` off, then "Ready for review", then merge), or first stream a small amount from your real Spark wallet
+  - [ ] Computer: merge #995 https://github.com/ChadFarrow/boostmebitch/pull/995 the same way. No test needed. After a merge, tell Claude, so it rebuilds beta
+
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
