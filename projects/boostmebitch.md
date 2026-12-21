@@ -35,11 +35,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · TypeScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (8)
+### Pull requests (7)
 
 - [#999 Block a person everywhere, signed in or not](https://github.com/ChadFarrow/boostmebitch/pull/999) — opened 2026-12-21 · draft
 - [#998 Streaming: a settle that lost its answer is not sent again on any rail, and a small Spark leg has a small fee cap](https://github.com/ChadFarrow/boostmebitch/pull/998) — opened 2026-12-21 · draft
-- [#996 docs: move the two live-chat test rows so that beta merges again](https://github.com/ChadFarrow/boostmebitch/pull/996) — opened 2026-12-21 · draft
 - [#993 Zap and boost: a signer that denies or does not answer stops only its own event](https://github.com/ChadFarrow/boostmebitch/pull/993) — opened 2026-12-21 · draft
 - [#991 Private lists: an emptied private half asks first, a late signer answer opens it, the size line is shown](https://github.com/ChadFarrow/boostmebitch/pull/991) — opened 2026-12-20 · draft
 - [#969 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/969) — opened 2026-12-19 · draft
