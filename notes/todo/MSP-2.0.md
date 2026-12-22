@@ -17,8 +17,10 @@
   - [ ] Remove the label `hold` and merge #214. Then tell Claude to update #215 and run its review gate again.
 - [ ] Before merge: #251: the API that builds album and artist feeds for other sites and agents. You said yes to all 5 decisions on 2026-12-21. Parked by you on the same day: not live yet, and a merge puts it live.
   - [ ] When you want it live: tell Claude first, so that it brings the branch up to date, tests it and runs the review again (the optional fields came after the last review). Then remove the label `hold` and merge #251.
-- [ ] Before merge: #253: the first release setup, hidden at `/start`. Claude builds the album part and the welcome screen (you said yes on 2026-12-21), then starts a new review. Do not merge it before that review.
-  - [ ] Decide: may `/start` write the payment shares (the artist gets the rest, MSP 2.0 and Podcast Index get 1% each), and may `vercel.json` get the `/start` addresses and their noindex headers? Tell Claude yes or no.
+- [ ] Before merge: #253: the first release setup, hidden at `/start`. It is built and reviewed: no fault left. These answers are yours. Tell Claude yes or no. After a yes, Claude prepares the branch `ui-batch`, so that your merge gives a preview first.
+  - [ ] May `/start` write the payment shares? The artist gets the rest, MSP 2.0 and Podcast Index get 1% each.
+  - [ ] May `vercel.json` get the `/start` addresses and their noindex headers?
+  - [ ] May the review rules in `CLAUDE.md` send each later change of these pages to the security review too?
 - [ ] In development: Computer: Take six Cloudflare screenshots for the R2 guide (`/start/r2`, in #253) when you have time, and send them to Claude. Hide your email address, your account name and your account ID. The guide shows a placeholder until then.
   - [ ] 1. The Cloudflare menu, with R2 and Overview open.
   - [ ] 2. The page "Register domains", with a search result.
