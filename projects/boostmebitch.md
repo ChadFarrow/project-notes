@@ -33,10 +33,12 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
 
-### Pull requests (3)
+### Pull requests (5)
 
+- [#1019 New music: the first visitor after a deploy gets the saved list at once](https://github.com/ChadFarrow/boostmebitch/pull/1019) — opened 2026-12-22 · draft
+- [#1018 A lost signal waits up to 45 s, then the same song or episode goes on by itself](https://github.com/ChadFarrow/boostmebitch/pull/1018) — opened 2026-12-22 · draft
 - [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 2026-12-22 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
@@ -53,7 +55,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (18)
+### Branches with no open PR (17)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
@@ -72,5 +74,4 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
 - [`two-copies-search`](https://github.com/ChadFarrow/boostmebitch/tree/two-copies-search)
-- [`wait-for-signal`](https://github.com/ChadFarrow/boostmebitch/tree/wait-for-signal)
 <!-- AUTO:END -->
