@@ -24,6 +24,9 @@
 
 - [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Saving playlists and clips and bug reports work there too (2026-12-12; the bug token expires about 2027-03-12). Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
 
+- [ ] After merge: #1014 the read index asks relay.onlyboosts.social for boosts (merged 2026-12-22, 7a46fd05). The site already reads that relay; the index server does it only after a deploy
+  - [ ] Computer: tell an agent on the Mac mini to deploy `services/nostr-index` with `railway up`, from an export of `main` (boostmebitch `docs/ops.md`, "Shipping a merged commit"). Set no variable. After it, `/health` must show `boostOnlyConnected: 1`
+
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
