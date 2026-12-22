@@ -24,9 +24,8 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (2)
+### Pull requests (1)
 
-- [#383 Wait for the signal, then go on with the same song](https://github.com/ChadFarrow/stablekraft-app/pull/383) — opened 2026-12-22 · draft
 - [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 2026-12-14 · draft · for [PC20-Nostr](PC20-Nostr.md)
 
 ### Issues (1)

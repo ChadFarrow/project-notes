@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-22 16:34 UTC
+# Dashboard — 2026-12-22 21:08 UTC
 
-40 open PRs · 14 open issues · 206 branches with no PR · 51 tracked repos (12 not tracked)
+39 open PRs · 14 open issues · 207 branches with no PR · 51 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -15,8 +15,8 @@
 - **libre-listener-wallet-monorepo** [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — idle 24 days · checks passing
 - **libre-listener-wallet-monorepo** [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — idle 24 days · checks passing
 - **libre-listener-wallet-monorepo** [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — idle 24 days · checks passing
-- **libre-listener-wallet-monorepo** [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — idle 23 days · checks passing
-- **libre-listener-wallet-monorepo** [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — idle 23 days · checks passing
+- **libre-listener-wallet-monorepo** [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — idle 24 days · checks passing
+- **libre-listener-wallet-monorepo** [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — idle 24 days · checks passing
 
 ### Open issues (14)
 
@@ -36,7 +36,7 @@
 
 **[stablekraft-app](projects/stablekraft-app.md)**
 
-- [#309 Playlist maker: invalid XML from the description, wrong namespace, copied or changing guid; musicL children imported as albums](https://github.com/ChadFarrow/stablekraft-app/issues/309) — opened 35 days ago · for [chadf-musicl-playlists](projects/chadf-musicl-playlists.md)
+- [#309 Playlist maker: invalid XML from the description, wrong namespace, copied or changing guid; musicL children imported as albums](https://github.com/ChadFarrow/stablekraft-app/issues/309) — opened 36 days ago · for [chadf-musicl-playlists](projects/chadf-musicl-playlists.md)
 
 **[PC20-Nostr](projects/PC20-Nostr.md)**
 
@@ -87,7 +87,7 @@
 9 PRs · 2 issues · 1 branch with no PR
 
 - PR [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — opened 24 days ago
-- PR [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — opened 23 days ago
+- PR [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — opened 24 days ago
 - PR [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — opened 24 days ago
 - PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 24 days ago
 - PR [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 24 days ago
@@ -99,32 +99,21 @@
 
 ### Music apps & sites
 
-#### [stablekraft-app](projects/stablekraft-app.md)
-
-2 PRs · 1 issue · 4 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
-
-- PR [#383 Wait for the signal, then go on with the same song](https://github.com/ChadFarrow/stablekraft-app/pull/383) — opened 38 minutes ago · draft
-- PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 8 days ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
-- Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
-- Branch [`worktree-fix-private-item-leak`](https://github.com/ChadFarrow/stablekraft-app/tree/worktree-fix-private-item-leak) — no PR
-- Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
-- Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
-
 #### [boostmebitch](projects/boostmebitch.md)
 
-5 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
+5 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#1019 New music: the first visitor after a deploy gets the saved list at once](https://github.com/ChadFarrow/boostmebitch/pull/1019) — opened 35 minutes ago · draft
-- PR [#1018 A lost signal waits up to 45 s, then the same song or episode goes on by itself](https://github.com/ChadFarrow/boostmebitch/pull/1018) — opened 1 hour ago · draft
-- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 5 days ago · draft
-- PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 3 hours ago · draft
+- PR [#1023 /sw.js no longer packs the build cache, so Vercel takes the deploy again](https://github.com/ChadFarrow/boostmebitch/pull/1023) — opened 3 minutes ago · draft · checks pending
+- PR [#1022 Cold start: the first press on play brings the sound back](https://github.com/ChadFarrow/boostmebitch/pull/1022) — opened 10 minutes ago · draft
+- PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 8 hours ago · draft
+- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 6 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 32 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 16 days ago
-- Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 1 day ago
+- Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2 days ago
+- Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
 - Branch [`two-copies-search`](https://github.com/ChadFarrow/boostmebitch/tree/two-copies-search) — no PR
-- Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page) — no PR
 - Branch [`nostr-only-playlists`](https://github.com/ChadFarrow/boostmebitch/tree/nostr-only-playlists) — no PR
 - Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
@@ -133,19 +122,29 @@
 - Branch [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet) — no PR
 - [7 more branches with no PR](projects/boostmebitch.md)
 
+#### [stablekraft-app](projects/stablekraft-app.md)
+
+1 PR · 1 issue · 4 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+
+- PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 8 days ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
+- Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
+- Branch [`worktree-fix-private-item-leak`](https://github.com/ChadFarrow/stablekraft-app/tree/worktree-fix-private-item-leak) — no PR
+- Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
+- Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
+
 ### Music publishing
 
 #### [MSP-2.0](projects/MSP-2.0.md)
 
 10 PRs · 4 issues · 8 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 19 hours ago · draft
-- PR [#254 Drop your songs: a first release from the files on the artist's computer, hidden at /drop](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 2 hours ago · draft
-- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 20 hours ago · draft
-- PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 9 days ago · draft · merge conflict
-- PR [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 11 days ago · draft
-- PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 11 days ago · draft · merge conflict
-- PR [#207 Plan host connect: base URL and zip, bucket upload, Desktop SFTP](https://github.com/ChadFarrow/MSP-2.0/pull/207) — opened 14 days ago · draft
+- PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 6 hours ago · draft
+- PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 23 hours ago · draft
+- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 1 day ago · draft
+- PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 10 days ago · draft · merge conflict
+- PR [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 12 days ago · draft
+- PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 12 days ago · draft · merge conflict
+- PR [#207 Plan host connect: base URL and zip, bucket upload, Desktop SFTP](https://github.com/ChadFarrow/MSP-2.0/pull/207) — opened 15 days ago · draft
 - PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 16 days ago · draft · merge conflict
 - PR [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 6 months ago · draft · merge conflict
 - PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 49 days ago · draft · merge conflict
@@ -176,7 +175,7 @@
 
 used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](projects/musicL-playlist-updater.md), [stablekraft-app](projects/stablekraft-app.md)
 
-- Opened elsewhere: [stablekraft-app #309 Playlist maker: invalid XML from the description, wrong namespace, copied or changing guid; musicL children imported as albums](https://github.com/ChadFarrow/stablekraft-app/issues/309) — issue · opened 35 days ago
+- Opened elsewhere: [stablekraft-app #309 Playlist maker: invalid XML from the description, wrong namespace, copied or changing guid; musicL children imported as albums](https://github.com/ChadFarrow/stablekraft-app/issues/309) — issue · opened 36 days ago
 
 #### [Auto-musicL-Maker](projects/Auto-musicL-Maker.md)
 
@@ -189,10 +188,10 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [PC20-Nostr](projects/PC20-Nostr.md)
 
-3 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (2 PRs, 1 issue)
+3 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
 - PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 16 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
-- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 1 day ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
+- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 2 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
 - PR [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 8 days ago · draft · merge conflict
 - Opened elsewhere: [stablekraft-app #356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — PR · opened 8 days ago
 
@@ -226,7 +225,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [zap-tag](projects/zap-tag.md)
 
-[1 branch with no PR](https://github.com/ChadFarrow/zap-tag/branches) · private repo, counts only
+[2 branches with no PR](https://github.com/ChadFarrow/zap-tag/branches) · private repo, counts only
 
 #### [C3](projects/C3.md)
 
