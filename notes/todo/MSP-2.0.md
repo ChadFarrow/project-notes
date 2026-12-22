@@ -28,3 +28,9 @@
   - [ ] 4. The bucket settings, "Custom Domains", with an active name.
   - [ ] 5. The bucket settings, "CORS Policy", with the text from step 5 of the guide.
   - [ ] 6. The bucket, with some songs and a cover in it.
+- [ ] In development: Computer: Make an empty Cloudflare account for the "Connect Cloudflare" proof, when you have time. Do not use your main account.
+  - [ ] 1. In a private window, sign up at https://dash.cloudflare.com/sign-up with a different email address, and confirm the email.
+  - [ ] 2. Open Storage & databases, R2, Overview, and complete the checkout. Write down where you had to stop and think.
+  - [ ] 3. Open Manage Account, OAuth clients, Create client. Client name `MSP proof`, response type `code`, grant type Authorization Code, token authentication method `none`, redirect URL `http://localhost:5180/callback`.
+  - [ ] 4. Choose three permissions: Account Read, Workers R2 Storage Write, Workers Scripts Write ("Write" can be "Edit"). Leave the client private.
+  - [ ] 5. Send Claude the Client ID and your notes. Do not send a client secret.
