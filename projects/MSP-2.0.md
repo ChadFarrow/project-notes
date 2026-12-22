@@ -47,8 +47,9 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - **Used by:** [MSP-2.0-Desktop-App](MSP-2.0-Desktop-App.md)
 - **Watch:** [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-### Pull requests (9)
+### Pull requests (10)
 
+- [#254 Drop your songs: a first release from the files on the artist's computer, hidden at /drop](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 2026-12-22 · draft
 - [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 2026-12-21 · draft
 - [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 2026-12-21 · draft
 - [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 2026-12-12 · draft · merge conflict
@@ -66,10 +67,11 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - [#21 Make feed layout match the DeMu template.](https://github.com/ChadFarrow/MSP-2.0/issues/21) — opened 2026-01-27
 - [#13 Support \<podcast:category\> - RFC](https://github.com/ChadFarrow/MSP-2.0/issues/13) — opened 2026-01-19 · by Kolomona
 
-### Branches with no open PR (7)
+### Branches with no open PR (8)
 
 - [`claude/feeds-demu-template-hf5tyk`](https://github.com/ChadFarrow/MSP-2.0/tree/claude/feeds-demu-template-hf5tyk)
 - [`compare/studios-way`](https://github.com/ChadFarrow/MSP-2.0/tree/compare/studios-way)
+- [`drop-songs-preview`](https://github.com/ChadFarrow/MSP-2.0/tree/drop-songs-preview)
 - [`feat/move-tour`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/move-tour)
 - [`feature/podcast-location-batch`](https://github.com/ChadFarrow/MSP-2.0/tree/feature/podcast-location-batch)
 - [`start-preview`](https://github.com/ChadFarrow/MSP-2.0/tree/start-preview)
