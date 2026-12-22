@@ -26,7 +26,7 @@ Repo for code example for my apps
 ### Pull requests (3)
 
 - [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 2026-12-20 · draft · for [boostmebitch](boostmebitch.md)
-- [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 2026-12-13 · draft · merge conflict
+- [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 2026-12-13 · draft
 - [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 2026-12-05 · draft · for [boostmebitch](boostmebitch.md)
 
 ### Issues (1)
