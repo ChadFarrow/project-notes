@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-23 15:34 UTC
+# Dashboard — 2026-12-23 15:46 UTC
 
-44 open PRs · 16 open issues · 269 branches with no PR · 51 tracked repos (12 not tracked)
+45 open PRs · 16 open issues · 269 branches with no PR · 51 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -11,7 +11,7 @@
 - **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 32 days · private repo, counts only
 - **libre-listener-wallet-monorepo** [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — idle 25 days · checks passing
 - **libre-listener-wallet-monorepo** [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — idle 25 days · checks passing
-- **libre-listener-wallet-monorepo** [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — idle 24 days · checks passing
+- **libre-listener-wallet-monorepo** [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — idle 25 days · checks passing
 - **libre-listener-wallet-monorepo** [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — idle 24 days · checks passing
 - **libre-listener-wallet-monorepo** [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — idle 24 days · checks passing
 - **libre-listener-wallet-monorepo** [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — idle 24 days · checks passing
@@ -95,7 +95,7 @@
 - PR [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — opened 24 days ago
 - PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 24 days ago
 - PR [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 24 days ago
-- PR [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — opened 24 days ago
+- PR [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — opened 25 days ago
 - PR [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — opened 25 days ago
 - PR [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — opened 25 days ago
 - PR [#9 \[Info\] Mobile browser extension feasibility note (not for merge)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/9) — opened 5 months ago · draft
@@ -107,12 +107,13 @@
 
 4 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#1028 Community database: move from Neon to its own database on Railway](https://github.com/ChadFarrow/boostmebitch/pull/1028) — opened 2 hours ago · draft
+- PR [#1028 Community database: move from Neon to its own database on Railway](https://github.com/ChadFarrow/boostmebitch/pull/1028) — opened 2 hours ago · draft · checks pending
 - PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 1 day ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 6 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 33 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 17 days ago
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2 days ago
+- Opened elsewhere: [vibe-kit](projects/vibe-kit.md) — 1 PR · private repo, counts only
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
@@ -232,6 +233,8 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 99 branches with no PR
 
+- Branch [`r/REV-036042`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-036042) — no PR
+- Branch [`r/REV-035967`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035967) — no PR
 - Branch [`r/REV-035980`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035980) — no PR
 - Branch [`r/REV-035972`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035972) — no PR
 - Branch [`r/REV-035918`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035918) — no PR
@@ -240,9 +243,11 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 - Branch [`r/REV-035843`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035843) — no PR
 - Branch [`r/REV-035833`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035833) — no PR
 - Branch [`r/REV-035810`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035810) — no PR
-- Branch [`r/REV-035795`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035795) — no PR
-- Branch [`r/REV-035789`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035789) — no PR
 - [89 more branches with no PR](projects/shrincs.review.md)
+
+#### [vibe-kit](projects/vibe-kit.md)
+
+[1 PR](https://github.com/ChadFarrow/vibe-kit/pulls) (1 with checks pending) · private repo, counts only
 
 #### [C3](projects/C3.md)
 
@@ -311,7 +316,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 ### Quiet — no open work
 
-[castr.me](projects/castr.me.md) · [chadf-server](projects/chadf-server.md) · [Helipad-to-Nostr-BoostBot](projects/Helipad-to-Nostr-BoostBot.md) · [HGH-checker](projects/HGH-checker.md) · [ITDV-Lightning](projects/ITDV-Lightning.md) · [lnurl-test-feed](projects/lnurl-test-feed.md) · [msp-nsite-gateway](projects/msp-nsite-gateway.md) · [msp-podping-service](projects/msp-podping-service.md) · [music-index-test](projects/music-index-test.md) · [musicL-playlist-updater](projects/musicL-playlist-updater.md) · [obsidian-candr](projects/obsidian-candr.md) · [pc20-archive](projects/pc20-archive.md) · [pc20-clips](projects/pc20-clips.md) · [pc20-timeline](projects/pc20-timeline.md) · [pc20-wiki](projects/pc20-wiki.md) · [podcast-index-notify](projects/podcast-index-notify.md) · [project-notes](projects/project-notes.md) · [sidecar](projects/sidecar.md) · [sovereign-feeds](projects/sovereign-feeds.md) · [square-my-art](projects/square-my-art.md) · [thelounge-candr](projects/thelounge-candr.md) · [TRM-Lightning](projects/TRM-Lightning.md) · [v4v-core-rs](projects/v4v-core-rs.md) · [v4v-toolkit](projects/v4v-toolkit.md) · [vibe-kit](projects/vibe-kit.md) · [web-ui](projects/web-ui.md)
+[castr.me](projects/castr.me.md) · [chadf-server](projects/chadf-server.md) · [Helipad-to-Nostr-BoostBot](projects/Helipad-to-Nostr-BoostBot.md) · [HGH-checker](projects/HGH-checker.md) · [ITDV-Lightning](projects/ITDV-Lightning.md) · [lnurl-test-feed](projects/lnurl-test-feed.md) · [msp-nsite-gateway](projects/msp-nsite-gateway.md) · [msp-podping-service](projects/msp-podping-service.md) · [music-index-test](projects/music-index-test.md) · [musicL-playlist-updater](projects/musicL-playlist-updater.md) · [obsidian-candr](projects/obsidian-candr.md) · [pc20-archive](projects/pc20-archive.md) · [pc20-clips](projects/pc20-clips.md) · [pc20-timeline](projects/pc20-timeline.md) · [pc20-wiki](projects/pc20-wiki.md) · [podcast-index-notify](projects/podcast-index-notify.md) · [project-notes](projects/project-notes.md) · [sidecar](projects/sidecar.md) · [sovereign-feeds](projects/sovereign-feeds.md) · [square-my-art](projects/square-my-art.md) · [thelounge-candr](projects/thelounge-candr.md) · [TRM-Lightning](projects/TRM-Lightning.md) · [v4v-core-rs](projects/v4v-core-rs.md) · [v4v-toolkit](projects/v4v-toolkit.md) · [web-ui](projects/web-ui.md)
 
 ## Stale — no push in 180+ days
 
@@ -323,4 +328,4 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 - `projects/lnaddress-music.md` matches no non-archived repo: archive or delete the note
 - `alby-go`: shows 100 of 170 open branches (list is truncated)
-- `shrincs.review`: shows 100 of 152 open branches (list is truncated)
+- `shrincs.review`: shows 100 of 154 open branches (list is truncated)

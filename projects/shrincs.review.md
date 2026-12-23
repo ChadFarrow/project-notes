@@ -93,8 +93,10 @@
 - [`r/REV-035918`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035918)
 - [`r/REV-035922`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035922)
 - [`r/REV-035929`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035929)
+- [`r/REV-035967`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035967)
 - [`r/REV-035972`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035972)
 - [`r/REV-035980`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-035980)
+- [`r/REV-036042`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-036042)
 - [`t/TASK-928577/234818`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-928577/234818)
 - [`t/TASK-938656/235490`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-938656/235490)
 - [`t/TASK-939303/235349`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-939303/235349)
@@ -121,6 +123,4 @@
 - [`t/TASK-949200/223110`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-949200/223110)
 - [`t/TASK-949203/223011`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-949203/223011)
 - [`t/TASK-949208/223218`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-949208/223218)
-- [`t/TASK-949209/223269`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-949209/223269)
-- [`t/TASK-949227/223401`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-949227/223401)
 <!-- AUTO:END -->
