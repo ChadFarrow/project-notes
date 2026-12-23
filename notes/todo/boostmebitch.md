@@ -24,6 +24,11 @@
 
 - [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Saving playlists and clips and bug reports work there too (2026-12-12; the bug token expires about 2027-03-12). Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
 
+- [ ] Before merge: #1024 streamed sats are not sent while the player is paused; they go out once at the press on play. The reviews and the tests pass. The review gate leaves two money rules to you, and the PR has the label `hold`
+  - [ ] Computer: decide: you pause, then turn streaming off. May the sats for the time already heard still go out at the next press on play? Tell Claude: yes (as the PR does it), or no
+  - [ ] Computer: decide: may the waiting sats of an item go to the receivers that the app saved when you heard it, for up to one day? Tell Claude: yes (as the PR does it), or no (then they go out only when that item plays again)
+  - [ ] Computer: after your answers, take the label `hold` off #1024 on GitHub. An agent then merges it into `ui-batch` and updates alpha and beta
+
 ## Already works
 
 - Playlists to GitHub and Podcast Index (2026-11-22): `GITHUB_ARCHIVE_TOKEN` is on beta, and your SAVE of "Test playlist from my phone" at 14:55:54Z started the GitHub copy at 14:55:55Z (commit `c3f4b227` on the `playlists` branch, equal to the live feed). You added "WrathfulTs Top Tracks" by Sir TJ The Wrathful to Podcast Index by hand: id 8125553, parsed as `musicL` one minute later. Docs: #654, #655, #656
