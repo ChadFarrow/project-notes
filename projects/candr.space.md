@@ -23,7 +23,11 @@ Website for the Chad and Reeds Podcast at [candr.space](https://candr.space). On
 ## Live status
 
 - **Repo:** [ChadFarrow/candr.space](https://github.com/ChadFarrow/candr.space) · private
-- **Open work:** [2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches)
+- **Open work:** [1 PR](https://github.com/ChadFarrow/candr.space/pulls) (1 draft) · [2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches)
 
 _A private repo: this public note shows counts only, never a title or a branch name._
+
+### Opened elsewhere for this project (1)
+
+- [C3](C3.md) — 1 PR · private repo, counts only
 <!-- AUTO:END -->

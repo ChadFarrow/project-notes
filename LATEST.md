@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-23 03:51 UTC
+# Dashboard — 2026-12-23 11:00 UTC
 
-42 open PRs · 16 open issues · 207 branches with no PR · 51 tracked repos (12 not tracked)
+43 open PRs · 16 open issues · 269 branches with no PR · 51 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -8,7 +8,7 @@
 
 ### Ready to merge — idle 7+ days (9)
 
-- **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 31 days · private repo, counts only
+- **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 32 days · private repo, counts only
 - **libre-listener-wallet-monorepo** [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — idle 25 days · checks passing
 - **libre-listener-wallet-monorepo** [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — idle 25 days · checks passing
 - **libre-listener-wallet-monorepo** [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — idle 24 days · checks passing
@@ -107,7 +107,7 @@
 
 3 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 15 hours ago · draft
+- PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 22 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 6 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 32 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 17 days ago
@@ -140,7 +140,7 @@
 
 10 PRs · 4 issues · 8 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 13 hours ago · draft
+- PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 20 hours ago · draft
 - PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 1 day ago · draft
 - PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 1 day ago · draft
 - PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 10 days ago · draft · merge conflict
@@ -209,7 +209,9 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [candr.space](projects/candr.space.md)
 
-[2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches) · private repo, counts only
+[1 PR](https://github.com/ChadFarrow/candr.space/pulls) (1 draft) · [2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches) · private repo, counts only
+
+- Opened elsewhere: [C3](projects/C3.md) — 1 PR · private repo, counts only
 
 #### [chadf-landing-page](projects/chadf-landing-page.md)
 
@@ -225,17 +227,31 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 ### Uncategorized
 
-#### [vibe-kit](projects/vibe-kit.md)
+#### [shrincs.review](projects/shrincs.review.md)
 
-[1 PR](https://github.com/ChadFarrow/vibe-kit/pulls) · private repo, counts only
+99 branches with no PR
+
+- Branch [`t/TASK-949888/226051`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-949888/226051) — no PR
+- Branch [`t/TASK-949106/225953`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-949106/225953) — no PR
+- Branch [`r/REV-034236`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-034236) — no PR
+- Branch [`r/REV-034219`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-034219) — no PR
+- Branch [`t/TASK-950206/225474`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-950206/225474) — no PR
+- Branch [`t/TASK-950120/225186`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-950120/225186) — no PR
+- Branch [`t/TASK-950061/225121`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-950061/225121) — no PR
+- Branch [`t/TASK-950000/225046`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-950000/225046) — no PR
+- Branch [`t/TASK-949028/224935`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-949028/224935) — no PR
+- Branch [`t/TASK-949927/224857`](https://github.com/ChadFarrow/shrincs.review/tree/t/TASK-949927/224857) — no PR
+- [89 more branches with no PR](projects/shrincs.review.md)
+
+#### [C3](projects/C3.md)
+
+[1 PR](https://github.com/ChadFarrow/C3/pulls) (1 draft) · [2 branches with no PR](https://github.com/ChadFarrow/C3/branches) · private repo, counts only
+
+- Opened elsewhere: [candr.space](projects/candr.space.md) — 1 PR · private repo, counts only
 
 #### [zap-tag](projects/zap-tag.md)
 
 [4 PRs](https://github.com/ChadFarrow/zap-tag/pulls) (1 draft) · [2 issues](https://github.com/ChadFarrow/zap-tag/issues) · [2 branches with no PR](https://github.com/ChadFarrow/zap-tag/branches) · private repo, counts only
-
-#### [C3](projects/C3.md)
-
-[2 branches with no PR](https://github.com/ChadFarrow/C3/branches) · private repo, counts only
 
 #### [onlyboosts](projects/onlyboosts.md)
 
@@ -261,22 +277,6 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 - Branch [`chore/dependency-upgrades`](https://github.com/ChadFarrow/jumble/tree/chore/dependency-upgrades) — no PR
 - Branch [`bot/issue-68-profile-card-clicks`](https://github.com/ChadFarrow/jumble/tree/bot/issue-68-profile-card-clicks) — no PR
 - [8 more branches with no PR](projects/jumble.md)
-
-#### [shrincs.review](projects/shrincs.review.md)
-
-37 branches with no PR
-
-- Branch [`m/gate-retry-group-post`](https://github.com/ChadFarrow/shrincs.review/tree/m/gate-retry-group-post) — no PR
-- Branch [`m/remove-leasefree-graph-curation-2`](https://github.com/ChadFarrow/shrincs.review/tree/m/remove-leasefree-graph-curation-2) — no PR
-- Branch [`m/plain-writing-2`](https://github.com/ChadFarrow/shrincs.review/tree/m/plain-writing-2) — no PR
-- Branch [`m/remove-leasefree-graph-curation`](https://github.com/ChadFarrow/shrincs.review/tree/m/remove-leasefree-graph-curation) — no PR
-- Branch [`m/pay-graveyard-reviews`](https://github.com/ChadFarrow/shrincs.review/tree/m/pay-graveyard-reviews) — no PR
-- Branch [`gh-readonly-queue/main/pr-1329-9467240c3089c85911dfcfef98af65eb0b1fdeb6`](https://github.com/ChadFarrow/shrincs.review/tree/gh-readonly-queue/main/pr-1329-9467240c3089c85911dfcfef98af65eb0b1fdeb6) — no PR
-- Branch [`gh-readonly-queue/main/pr-1325-7bfce98e72490b754071b4675005ebc89bd43783`](https://github.com/ChadFarrow/shrincs.review/tree/gh-readonly-queue/main/pr-1325-7bfce98e72490b754071b4675005ebc89bd43783) — no PR
-- Branch [`gh-readonly-queue/main/pr-1326-9ee57de3226e1fb3b0b2949e880b2fa19c5fac82`](https://github.com/ChadFarrow/shrincs.review/tree/gh-readonly-queue/main/pr-1326-9ee57de3226e1fb3b0b2949e880b2fa19c5fac82) — no PR
-- Branch [`gh-readonly-queue/main/pr-1323-84644099e988f7d5dc2e4f34d161ffcf93500552`](https://github.com/ChadFarrow/shrincs.review/tree/gh-readonly-queue/main/pr-1323-84644099e988f7d5dc2e4f34d161ffcf93500552) — no PR
-- Branch [`gh-readonly-queue/main/pr-1324-6b9cb9357303978853699ec969b6d9325c637042`](https://github.com/ChadFarrow/shrincs.review/tree/gh-readonly-queue/main/pr-1324-6b9cb9357303978853699ec969b6d9325c637042) — no PR
-- [27 more branches with no PR](projects/shrincs.review.md)
 
 #### [onlyboosts-security-2026-12](projects/onlyboosts-security-2026-12.md)
 
@@ -310,7 +310,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 ### Quiet — no open work
 
-[castr.me](projects/castr.me.md) · [chadf-server](projects/chadf-server.md) · [Helipad-to-Nostr-BoostBot](projects/Helipad-to-Nostr-BoostBot.md) · [HGH-checker](projects/HGH-checker.md) · [ITDV-Lightning](projects/ITDV-Lightning.md) · [lnurl-test-feed](projects/lnurl-test-feed.md) · [msp-nsite-gateway](projects/msp-nsite-gateway.md) · [msp-podping-service](projects/msp-podping-service.md) · [music-index-test](projects/music-index-test.md) · [musicL-playlist-updater](projects/musicL-playlist-updater.md) · [obsidian-candr](projects/obsidian-candr.md) · [pc20-archive](projects/pc20-archive.md) · [pc20-clips](projects/pc20-clips.md) · [pc20-timeline](projects/pc20-timeline.md) · [pc20-wiki](projects/pc20-wiki.md) · [podcast-index-notify](projects/podcast-index-notify.md) · [project-notes](projects/project-notes.md) · [sidecar](projects/sidecar.md) · [sovereign-feeds](projects/sovereign-feeds.md) · [square-my-art](projects/square-my-art.md) · [thelounge-candr](projects/thelounge-candr.md) · [TRM-Lightning](projects/TRM-Lightning.md) · [v4v-core-rs](projects/v4v-core-rs.md) · [v4v-toolkit](projects/v4v-toolkit.md) · [web-ui](projects/web-ui.md)
+[castr.me](projects/castr.me.md) · [chadf-server](projects/chadf-server.md) · [Helipad-to-Nostr-BoostBot](projects/Helipad-to-Nostr-BoostBot.md) · [HGH-checker](projects/HGH-checker.md) · [ITDV-Lightning](projects/ITDV-Lightning.md) · [lnurl-test-feed](projects/lnurl-test-feed.md) · [msp-nsite-gateway](projects/msp-nsite-gateway.md) · [msp-podping-service](projects/msp-podping-service.md) · [music-index-test](projects/music-index-test.md) · [musicL-playlist-updater](projects/musicL-playlist-updater.md) · [obsidian-candr](projects/obsidian-candr.md) · [pc20-archive](projects/pc20-archive.md) · [pc20-clips](projects/pc20-clips.md) · [pc20-timeline](projects/pc20-timeline.md) · [pc20-wiki](projects/pc20-wiki.md) · [podcast-index-notify](projects/podcast-index-notify.md) · [project-notes](projects/project-notes.md) · [sidecar](projects/sidecar.md) · [sovereign-feeds](projects/sovereign-feeds.md) · [square-my-art](projects/square-my-art.md) · [thelounge-candr](projects/thelounge-candr.md) · [TRM-Lightning](projects/TRM-Lightning.md) · [v4v-core-rs](projects/v4v-core-rs.md) · [v4v-toolkit](projects/v4v-toolkit.md) · [vibe-kit](projects/vibe-kit.md) · [web-ui](projects/web-ui.md)
 
 ## Stale — no push in 180+ days
 
@@ -322,3 +322,4 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 - `projects/lnaddress-music.md` matches no non-archived repo: archive or delete the note
 - `alby-go`: shows 100 of 170 open branches (list is truncated)
+- `shrincs.review`: shows 100 of 108 open branches (list is truncated)
