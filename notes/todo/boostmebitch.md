@@ -1,3 +1,7 @@
+- [ ] After merge: #1028 the community database moved from Neon to Railway (2026-12-23). Two last steps, on Thursday 2026-12-24, in this order
+  - [ ] Computer: run the last copy in a Terminal window, type `y`, and send Claude what it prints. It brings over what an old browser tab still saved on Neon: `node /Users/chad-mini/Vibe/.worktrees/boostmebitch/community-db-railway/scripts/community-db-copy.mjs`
+  - [ ] Computer: after that copy, reset the password of the old Neon database (Neon console, project `bmb-community-test`, Roles, `neondb_owner`, Reset password). No live site uses it
+
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
