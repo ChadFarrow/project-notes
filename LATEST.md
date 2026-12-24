@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-24 03:54 UTC
+# Dashboard — 2026-12-24 11:01 UTC
 
-44 open PRs · 16 open issues · 269 branches with no PR · 51 tracked repos (12 not tracked)
+45 open PRs · 16 open issues · 269 branches with no PR · 51 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -8,7 +8,7 @@
 
 ### Ready to merge — idle 7+ days (9)
 
-- **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 32 days · private repo, counts only
+- **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 33 days · private repo, counts only
 - **libre-listener-wallet-monorepo** [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — idle 26 days · checks passing
 - **libre-listener-wallet-monorepo** [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — idle 26 days · checks passing
 - **libre-listener-wallet-monorepo** [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — idle 25 days · checks passing
@@ -105,9 +105,12 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-4 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+7 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#1028 Community database: move from Neon to its own database on Railway](https://github.com/ChadFarrow/boostmebitch/pull/1028) — opened 14 hours ago · draft
+- PR [#1031 Streamed sats: their own choice, My name or Anonymous, apart from the boost choice](https://github.com/ChadFarrow/boostmebitch/pull/1031) — opened 4 hours ago · draft
+- PR [#1030 An item whose main file is a video starts with its picture and has the Audio | Video switch](https://github.com/ChadFarrow/boostmebitch/pull/1030) — opened 4 hours ago · draft
+- PR [#1029 Replies name the post that started the thread (NIP-10 root tag)](https://github.com/ChadFarrow/boostmebitch/pull/1029) — opened 5 hours ago · draft
+- PR [#1028 Community database: move from Neon to its own database on Railway](https://github.com/ChadFarrow/boostmebitch/pull/1028) — opened 21 hours ago · draft
 - PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 1 day ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 7 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 33 days ago · draft
@@ -210,9 +213,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [candr.space](projects/candr.space.md)
 
-[1 PR](https://github.com/ChadFarrow/candr.space/pulls) (1 draft) · [2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches) · private repo, counts only
-
-- Opened elsewhere: [C3](projects/C3.md) — 1 PR · private repo, counts only
+[2 branches with no PR](https://github.com/ChadFarrow/candr.space/branches) · private repo, counts only
 
 #### [chadf-landing-page](projects/chadf-landing-page.md)
 
@@ -227,6 +228,10 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 - Branch [`docs/claude-local-dev`](https://github.com/ChadFarrow/localbitcoiners/tree/docs/claude-local-dev) — no PR
 
 ### Uncategorized
+
+#### [C3](projects/C3.md)
+
+[2 branches with no PR](https://github.com/ChadFarrow/C3/branches) · private repo, counts only
 
 #### [shrincs.review](projects/shrincs.review.md)
 
@@ -243,12 +248,6 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 - Branch [`r/REV-036328`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-036328) — no PR
 - Branch [`r/REV-036313`](https://github.com/ChadFarrow/shrincs.review/tree/r/REV-036313) — no PR
 - [89 more branches with no PR](projects/shrincs.review.md)
-
-#### [C3](projects/C3.md)
-
-[1 PR](https://github.com/ChadFarrow/C3/pulls) (1 draft) · [2 branches with no PR](https://github.com/ChadFarrow/C3/branches) · private repo, counts only
-
-- Opened elsewhere: [candr.space](projects/candr.space.md) — 1 PR · private repo, counts only
 
 #### [zap-tag](projects/zap-tag.md)
 
