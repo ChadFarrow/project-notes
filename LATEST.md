@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-24 16:14 UTC
+# Dashboard — 2026-12-24 16:17 UTC
 
 42 open PRs · 16 open issues · 270 branches with no PR · 51 tracked repos (12 not tracked)
 
@@ -90,7 +90,7 @@
 
 9 PRs · 2 issues · 1 branch with no PR
 
-- PR [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — opened 25 days ago
+- PR [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — opened 26 days ago
 - PR [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — opened 25 days ago
 - PR [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — opened 26 days ago
 - PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 26 days ago
@@ -107,9 +107,9 @@
 
 4 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#1031 Streamed sats: their own choice, My name or Anonymous, apart from the boost choice](https://github.com/ChadFarrow/boostmebitch/pull/1031) — opened 9 hours ago · checks pending
+- PR [#1031 Streamed sats: their own choice, My name or Anonymous, apart from the boost choice](https://github.com/ChadFarrow/boostmebitch/pull/1031) — opened 9 hours ago
 - PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 2 days ago · draft
-- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 7 days ago · draft
+- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 7 days ago · draft · merge conflict
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 34 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 18 days ago
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 3 days ago
