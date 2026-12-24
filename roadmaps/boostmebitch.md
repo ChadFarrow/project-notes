@@ -87,6 +87,7 @@ Questions for a design session with Chad.
 - UI review of 2026-12-08, finding 3 (Medium): in album and episode rows the Play glyph is invisible on a phone until the cover is pressed. Show a small always-visible play badge on touch screens. Report: `bmb-ui-review-2026-12-08.md` Done on alpha: [#865](https://github.com/ChadFarrow/boostmebitch/pull/865)
 - UI review of 2026-12-08, finding 8 (Bigger): at desktop width the app keeps the phone dock at the bottom. Use a left rail from `lg:`. Report: `bmb-ui-review-2026-12-08.md` Answered: [#869](https://github.com/ChadFarrow/boostmebitch/pull/869) made the rail, and [#887](https://github.com/ChadFarrow/boostmebitch/pull/887) took it out again. Chad, 2026-12-11: "I think we'll just leave it at the bottom for everything."
 - UI review of 2026-12-08, finding 9 (Medium): at desktop width the list text sits over the busiest part of the background art. Give the list area a solid panel from `lg:`. Report: `bmb-ui-review-2026-12-08.md` Done on alpha: [#869](https://github.com/ChadFarrow/boostmebitch/pull/869) (the list panel stays after [#887](https://github.com/ChadFarrow/boostmebitch/pull/887))
+- Proposed (2026-12-24, Chad decides): one private "Up Next" list for a person, the same on all devices and in OnlyBoosts ([PC20-Nostr #55](https://github.com/ChadFarrow/PC20-Nostr/pull/55), the issue is [#523](https://github.com/ChadFarrow/boostmebitch/issues/523)). After that, the place in an episode, so that another device continues where the first one stopped.
 
 ## Done
 
