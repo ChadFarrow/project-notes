@@ -35,9 +35,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (4)
+### Pull requests (5)
 
-- [#1034 Audio plays the MP3 beside a video, not the sound of the video](https://github.com/ChadFarrow/boostmebitch/pull/1034) — opened 2026-12-24 · draft
+- [#1036 A video that is too slow for the connection goes to its audio file by itself; YouTube pages are no video files](https://github.com/ChadFarrow/boostmebitch/pull/1036) — opened 2026-12-24 · draft
+- [#1035 Video episodes on www: the picture first, an Audio | Video switch, and Audio plays the MP3](https://github.com/ChadFarrow/boostmebitch/pull/1035) — opened 2026-12-24 · draft
 - [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 2026-12-22 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft

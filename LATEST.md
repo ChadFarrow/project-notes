@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-24 17:59 UTC
+# Dashboard — 2026-12-24 23:49 UTC
 
-43 open PRs · 16 open issues · 269 branches with no PR · 51 tracked repos (12 not tracked)
+43 open PRs · 16 open issues · 271 branches with no PR · 51 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -103,16 +103,28 @@
 
 ### Music apps & sites
 
+#### [stablekraft-app](projects/stablekraft-app.md)
+
+1 PR · 1 issue · 5 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+
+- PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 10 days ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
+- Branch [`signer-stays-paired`](https://github.com/ChadFarrow/stablekraft-app/tree/signer-stays-paired) — no PR
+- Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
+- Branch [`worktree-fix-private-item-leak`](https://github.com/ChadFarrow/stablekraft-app/tree/worktree-fix-private-item-leak) — no PR
+- Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
+- Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
+
 #### [boostmebitch](projects/boostmebitch.md)
 
-4 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+5 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#1034 Audio plays the MP3 beside a video, not the sound of the video](https://github.com/ChadFarrow/boostmebitch/pull/1034) — opened 1 hour ago · draft
+- PR [#1036 A video that is too slow for the connection goes to its audio file by itself; YouTube pages are no video files](https://github.com/ChadFarrow/boostmebitch/pull/1036) — opened 31 minutes ago · draft
+- PR [#1035 Video episodes on www: the picture first, an Audio | Video switch, and Audio plays the MP3](https://github.com/ChadFarrow/boostmebitch/pull/1035) — opened 1 hour ago · draft
 - PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 2 days ago · draft
-- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 7 days ago · draft
+- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 8 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 34 days ago · draft
-- Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 18 days ago
-- Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 3 days ago
+- Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 19 days ago
+- Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 4 days ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
@@ -125,16 +137,6 @@
 - Branch [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet) — no PR
 - [7 more branches with no PR](projects/boostmebitch.md)
 
-#### [stablekraft-app](projects/stablekraft-app.md)
-
-1 PR · 1 issue · 4 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
-
-- PR [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 10 days ago · draft · for [PC20-Nostr](projects/PC20-Nostr.md)
-- Branch [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar) — no PR
-- Branch [`worktree-fix-private-item-leak`](https://github.com/ChadFarrow/stablekraft-app/tree/worktree-fix-private-item-leak) — no PR
-- Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
-- Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
-
 ### Music publishing
 
 #### [MSP-2.0](projects/MSP-2.0.md)
@@ -142,8 +144,8 @@
 10 PRs · 4 issues · 8 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
 - PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 2 days ago · draft
-- PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 2 days ago · draft
-- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 2 days ago · draft
+- PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 3 days ago · draft
+- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 3 days ago · draft
 - PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 12 days ago · draft · merge conflict
 - PR [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 14 days ago · draft
 - PR [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 14 days ago · draft · merge conflict
@@ -193,8 +195,8 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 3 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 18 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
-- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 3 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
+- PR [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 19 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
+- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 4 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
 - PR [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 10 days ago · draft · merge conflict
 - Opened elsewhere: [stablekraft-app #356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — PR · opened 10 days ago
 
@@ -228,7 +230,23 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [C3](projects/C3.md)
 
-[1 PR](https://github.com/ChadFarrow/C3/pulls) (1 draft) · [2 branches with no PR](https://github.com/ChadFarrow/C3/branches) · private repo, counts only
+[3 branches with no PR](https://github.com/ChadFarrow/C3/branches) · private repo, counts only
+
+#### [jumble](projects/jumble.md)
+
+18 branches with no PR
+
+- Branch [`fork/settings-sync-plan`](https://github.com/ChadFarrow/jumble/tree/fork/settings-sync-plan) — no PR
+- Branch [`beta`](https://github.com/ChadFarrow/jumble/tree/beta) — no PR
+- Branch [`feat/cod-93-mute-note-notifications`](https://github.com/ChadFarrow/jumble/tree/feat/cod-93-mute-note-notifications) — no PR
+- Branch [`feat/cod-6-follow-lists`](https://github.com/ChadFarrow/jumble/tree/feat/cod-6-follow-lists) — no PR
+- Branch [`feat/cod-92-distinguish-notification-types`](https://github.com/ChadFarrow/jumble/tree/feat/cod-92-distinguish-notification-types) — no PR
+- Branch [`feat/nip-cd-post-editor`](https://github.com/ChadFarrow/jumble/tree/feat/nip-cd-post-editor) — no PR
+- Branch [`fix/prevent-double-zaps`](https://github.com/ChadFarrow/jumble/tree/fix/prevent-double-zaps) — no PR
+- Branch [`feat/android`](https://github.com/ChadFarrow/jumble/tree/feat/android) — no PR
+- Branch [`chore/dependency-upgrades`](https://github.com/ChadFarrow/jumble/tree/chore/dependency-upgrades) — no PR
+- Branch [`bot/issue-68-profile-card-clicks`](https://github.com/ChadFarrow/jumble/tree/bot/issue-68-profile-card-clicks) — no PR
+- [8 more branches with no PR](projects/jumble.md)
 
 #### [zap-tag](projects/zap-tag.md)
 
@@ -258,22 +276,6 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 - Branch [`favorites-item-first-reader`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-item-first-reader) — no PR
 - Branch [`favorites-legacy-two-elements`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-legacy-two-elements) — no PR
 - Branch [`favorites-created-after-read`](https://github.com/ChadFarrow/onlyboosts/tree/favorites-created-after-read) — no PR
-
-#### [jumble](projects/jumble.md)
-
-18 branches with no PR
-
-- Branch [`fork/settings-sync-plan`](https://github.com/ChadFarrow/jumble/tree/fork/settings-sync-plan) — no PR
-- Branch [`beta`](https://github.com/ChadFarrow/jumble/tree/beta) — no PR
-- Branch [`feat/cod-93-mute-note-notifications`](https://github.com/ChadFarrow/jumble/tree/feat/cod-93-mute-note-notifications) — no PR
-- Branch [`feat/cod-6-follow-lists`](https://github.com/ChadFarrow/jumble/tree/feat/cod-6-follow-lists) — no PR
-- Branch [`feat/cod-92-distinguish-notification-types`](https://github.com/ChadFarrow/jumble/tree/feat/cod-92-distinguish-notification-types) — no PR
-- Branch [`feat/nip-cd-post-editor`](https://github.com/ChadFarrow/jumble/tree/feat/nip-cd-post-editor) — no PR
-- Branch [`fix/prevent-double-zaps`](https://github.com/ChadFarrow/jumble/tree/fix/prevent-double-zaps) — no PR
-- Branch [`feat/android`](https://github.com/ChadFarrow/jumble/tree/feat/android) — no PR
-- Branch [`chore/dependency-upgrades`](https://github.com/ChadFarrow/jumble/tree/chore/dependency-upgrades) — no PR
-- Branch [`bot/issue-68-profile-card-clicks`](https://github.com/ChadFarrow/jumble/tree/bot/issue-68-profile-card-clicks) — no PR
-- [8 more branches with no PR](projects/jumble.md)
 
 #### [onlyboosts-security-2026-12](projects/onlyboosts-security-2026-12.md)
 
