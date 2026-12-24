@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-24 11:01 UTC
+# Dashboard — 2026-12-24 14:11 UTC
 
-45 open PRs · 16 open issues · 269 branches with no PR · 51 tracked repos (12 not tracked)
+42 open PRs · 16 open issues · 269 branches with no PR · 51 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -105,15 +105,12 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-7 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
+4 PRs · 4 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 PR, 1 issue)
 
-- PR [#1031 Streamed sats: their own choice, My name or Anonymous, apart from the boost choice](https://github.com/ChadFarrow/boostmebitch/pull/1031) — opened 4 hours ago · draft
-- PR [#1030 An item whose main file is a video starts with its picture and has the Audio | Video switch](https://github.com/ChadFarrow/boostmebitch/pull/1030) — opened 4 hours ago · draft
-- PR [#1029 Replies name the post that started the thread (NIP-10 root tag)](https://github.com/ChadFarrow/boostmebitch/pull/1029) — opened 5 hours ago · draft
-- PR [#1028 Community database: move from Neon to its own database on Railway](https://github.com/ChadFarrow/boostmebitch/pull/1028) — opened 21 hours ago · draft
-- PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 1 day ago · draft
-- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 7 days ago · draft
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 33 days ago · draft
+- PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 7 days ago · draft · merge conflict
+- PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 2 days ago · draft
+- PR [#1031 Streamed sats: their own choice, My name or Anonymous, apart from the boost choice](https://github.com/ChadFarrow/boostmebitch/pull/1031) — opened 7 hours ago · draft
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 34 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 18 days ago
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 3 days ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
