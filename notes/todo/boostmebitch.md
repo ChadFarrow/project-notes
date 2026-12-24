@@ -1,5 +1,4 @@
-- [ ] Before merge: #1028 the community database moved from Neon to Railway (2026-12-23). The live sites already use it. The steps on Thursday 2026-12-24 go in this order
-  - [ ] Computer: merge #1028 on Thursday in the day. The reviews passed and the approver recommends it: remove the label `hold`, press Ready for review, then Squash and merge. Then tell Claude, who checks the live sites and updates beta and alpha
+- [ ] After merge: #1028 the community database moved from Neon to Railway (2026-12-23), merged on 2026-12-24, and the live sites are checked. Two steps stay, in this order
   - [ ] Computer: run the last copy in a Terminal window (the fixed script is ready, bob sends you the reminder), type `y`, and send Claude what it prints. It brings over what an old browser tab still saved on Neon: `node /Users/chad-mini/Vibe/.worktrees/boostmebitch/community-db-railway/scripts/community-db-copy.mjs`
   - [ ] Computer: after that copy, reset the password of the old Neon database (Neon console, project `bmb-community-test`, Roles, `neondb_owner`, Reset password). No live site uses it
 
