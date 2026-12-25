@@ -24,10 +24,11 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (2)
+### Pull requests (3)
 
-- [#386 Scan a bunker:// QR code to sign in on a phone](https://github.com/ChadFarrow/stablekraft-app/pull/386) — opened 2026-12-25 · draft
-- [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 2026-12-14 · draft · for [PC20-Nostr](PC20-Nostr.md)
+- [#388 Keep the Boost window's buttons and messages in view on a phone](https://github.com/ChadFarrow/stablekraft-app/pull/388) — opened 2026-12-25
+- [#387 A page load with nobody signed in clears the saved signer connections](https://github.com/ChadFarrow/stablekraft-app/pull/387) — opened 2026-12-25 · draft
+- [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 2026-12-14 · draft · merge conflict · for [PC20-Nostr](PC20-Nostr.md)
 
 ### Issues (1)
 

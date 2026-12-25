@@ -33,20 +33,16 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (3 PRs, 1 issue)
 
-### Pull requests (5)
+### Pull requests (3)
 
-- [#1044 Remote signer: name the relay that does not answer, and keep a dead one out of the pairing code (#1042)](https://github.com/ChadFarrow/boostmebitch/pull/1044) — opened 2026-12-25 · draft
-- [#1040 Scan a bunker:// QR code with the phone's camera on the Bunker URI screen (for www)](https://github.com/ChadFarrow/boostmebitch/pull/1040) — opened 2026-12-25 · draft
 - [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 2026-12-22 · draft
-- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft · checks pending
+- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
-### Issues (6)
+### Issues (4)
 
-- [#1043 \[BMB\] Bunker check](https://github.com/ChadFarrow/boostmebitch/issues/1043) — opened 2026-12-25
-- [#1042 \[BMB\] Bunker failed](https://github.com/ChadFarrow/boostmebitch/issues/1042) — opened 2026-12-25
 - [#923 \[BMB\] Clave error](https://github.com/ChadFarrow/boostmebitch/issues/923) — opened 2026-12-16
 - [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 2026-12-15
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
