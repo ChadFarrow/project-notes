@@ -25,8 +25,7 @@ Creates playlist from RSS feeds containing value-for-value music
 
 - **Repo:** [ChadFarrow/Auto-musicL-Maker](https://github.com/ChadFarrow/Auto-musicL-Maker) · JavaScript
 
-### Branches with no open PR (2)
+### Branches with no open PR (1)
 
-- [`claude/localbitcoiners-podcast-playlist-069mwk`](https://github.com/ChadFarrow/Auto-musicL-Maker/tree/claude/localbitcoiners-podcast-playlist-069mwk)
 - [`wip/claude-md-2026-07-13`](https://github.com/ChadFarrow/Auto-musicL-Maker/tree/wip/claude-md-2026-07-13)
 <!-- AUTO:END -->

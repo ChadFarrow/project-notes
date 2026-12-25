@@ -24,20 +24,17 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (3)
+### Pull requests (2)
 
-- [#388 Keep the Boost window's buttons and messages in view on a phone](https://github.com/ChadFarrow/stablekraft-app/pull/388) — opened 2026-12-25
-- [#387 A page load with nobody signed in clears the saved signer connections](https://github.com/ChadFarrow/stablekraft-app/pull/387) — opened 2026-12-25 · draft
-- [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 2026-12-14 · draft · merge conflict · for [PC20-Nostr](PC20-Nostr.md)
+- [#389 Take Coinos out of the wallet advice, and make the Boost window's ✕ 44px to tap](https://github.com/ChadFarrow/stablekraft-app/pull/389) — opened 2026-12-25
+- [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 2026-12-14 · draft · for [PC20-Nostr](PC20-Nostr.md)
 
 ### Issues (1)
 
 - [#309 Playlist maker: invalid XML from the description, wrong namespace, copied or changing guid; musicL children imported as albums](https://github.com/ChadFarrow/stablekraft-app/issues/309) — opened 2026-11-16 · for [chadf-musicl-playlists](chadf-musicl-playlists.md)
 
-### Branches with no open PR (4)
+### Branches with no open PR (2)
 
 - [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter)
 - [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags)
-- [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar)
-- [`worktree-fix-private-item-leak`](https://github.com/ChadFarrow/stablekraft-app/tree/worktree-fix-private-item-leak)
 <!-- AUTO:END -->
