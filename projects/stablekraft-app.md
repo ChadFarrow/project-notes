@@ -24,19 +24,19 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (1)
+### Pull requests (2)
 
+- [#386 Scan a bunker:// QR code to sign in on a phone](https://github.com/ChadFarrow/stablekraft-app/pull/386) — opened 2026-12-25 · draft
 - [#356 Favorites: read the item-first episode tag with its own feed (PC20-Nostr #59, step 2)](https://github.com/ChadFarrow/stablekraft-app/pull/356) — opened 2026-12-14 · draft · for [PC20-Nostr](PC20-Nostr.md)
 
 ### Issues (1)
 
 - [#309 Playlist maker: invalid XML from the description, wrong namespace, copied or changing guid; musicL children imported as albums](https://github.com/ChadFarrow/stablekraft-app/issues/309) — opened 2026-11-16 · for [chadf-musicl-playlists](chadf-musicl-playlists.md)
 
-### Branches with no open PR (5)
+### Branches with no open PR (4)
 
 - [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter)
 - [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags)
 - [`ios26-status-bar`](https://github.com/ChadFarrow/stablekraft-app/tree/ios26-status-bar)
-- [`signer-stays-paired`](https://github.com/ChadFarrow/stablekraft-app/tree/signer-stays-paired)
 - [`worktree-fix-private-item-leak`](https://github.com/ChadFarrow/stablekraft-app/tree/worktree-fix-private-item-leak)
 <!-- AUTO:END -->
