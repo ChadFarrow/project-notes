@@ -21,13 +21,12 @@ Repo for code example for my apps
 ## Live status
 
 - **Repo:** [ChadFarrow/PC20-Nostr](https://github.com/ChadFarrow/PC20-Nostr) · TypeScript
-- **Uses:** [stablekraft-app](stablekraft-app.md) (2 PRs, 1 issue)
+- **Uses:** [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (3)
+### Pull requests (2)
 
-- [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 2026-12-20 · draft · merge conflict · for [boostmebitch](boostmebitch.md)
-- [#59 Every reader reads the item-first tag; the list is the newest copy, and a publish is newer still](https://github.com/ChadFarrow/PC20-Nostr/pull/59) — opened 2026-12-13 · draft · merge conflict
-- [#55 A queue is one private list every app may add to, not a playlist](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 2026-12-05 · draft · merge conflict · for [boostmebitch](boostmebitch.md)
+- [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 2026-12-20 · draft · for [boostmebitch](boostmebitch.md)
+- [#55 Up Next queue (draft): one private list, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 2026-12-05 · draft · for [boostmebitch](boostmebitch.md)
 
 ### Issues (1)
 
