@@ -37,14 +37,15 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (5)
 
-- [#1075 Seven browser tests find a row by its title element](https://github.com/ChadFarrow/boostmebitch/pull/1075) — opened 2026-12-26 · draft
-- [#1074 UI fixes C: the boost window, long words and separators](https://github.com/ChadFarrow/boostmebitch/pull/1074) — opened 2026-12-26 · draft
+- [#1084 The app no longer signs you out by itself (#1077)](https://github.com/ChadFarrow/boostmebitch/pull/1084) — opened 2026-12-26 · draft
+- [#1076 One runner for the browser tests: npm run e2e](https://github.com/ChadFarrow/boostmebitch/pull/1076) — opened 2026-12-26 · draft
 - [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 2026-12-22 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
-### Issues (5)
+### Issues (6)
 
+- [#1077 \[BMB\] Signed out from Nostr](https://github.com/ChadFarrow/boostmebitch/issues/1077) — opened 2026-12-26
 - [#1064 The playing episode should always be at the top of the queue](https://github.com/ChadFarrow/boostmebitch/issues/1064) — opened 2026-12-26 · by ReedBTC
 - [#923 \[BMB\] Clave error](https://github.com/ChadFarrow/boostmebitch/issues/923) — opened 2026-12-16
 - [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 2026-12-15
@@ -56,11 +57,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (13)
+### Branches with no open PR (12)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
-- [`faster-tests`](https://github.com/ChadFarrow/boostmebitch/tree/faster-tests)
 - [`feat/libre-wallet-embed`](https://github.com/ChadFarrow/boostmebitch/tree/feat/libre-wallet-embed)
 - [`libre-l1-pending`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l1-pending)
 - [`libre-l2-core`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l2-core)
