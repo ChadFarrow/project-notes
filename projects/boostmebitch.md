@@ -35,15 +35,17 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (4)
+### Pull requests (5)
 
-- [#1060 One boost is one card for every show](https://github.com/ChadFarrow/boostmebitch/pull/1060) — opened 2026-12-25 · draft
+- [#1063 Sync my queue: Up Next is the same on your own devices (alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1063) — opened 2026-12-26 · draft
+- [#1062 The settings of alpha on every device (alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1062) — opened 2026-12-26 · draft
 - [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 2026-12-22 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
-### Issues (4)
+### Issues (5)
 
+- [#1064 The playing episode should always be at the top of the queue](https://github.com/ChadFarrow/boostmebitch/issues/1064) — opened 2026-12-26 · by ReedBTC
 - [#923 \[BMB\] Clave error](https://github.com/ChadFarrow/boostmebitch/issues/923) — opened 2026-12-16
 - [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 2026-12-15
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
@@ -54,7 +56,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 Up Next queue (draft): one private list, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (14)
+### Branches with no open PR (12)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
@@ -67,7 +69,5 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
-- [`queue-sync`](https://github.com/ChadFarrow/boostmebitch/tree/queue-sync)
-- [`settings-sync`](https://github.com/ChadFarrow/boostmebitch/tree/settings-sync)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
 <!-- AUTO:END -->

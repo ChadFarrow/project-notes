@@ -25,7 +25,7 @@ Repo for code example for my apps
 
 ### Pull requests (2)
 
-- [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 2026-12-20 · draft · for [boostmebitch](boostmebitch.md)
+- [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 2026-12-20 · draft · merge conflict · for [boostmebitch](boostmebitch.md)
 - [#55 Up Next queue (draft): one private list, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 2026-12-05 · draft · for [boostmebitch](boostmebitch.md)
 
 ### Issues (1)
