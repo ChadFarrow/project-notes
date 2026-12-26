@@ -1,4 +1,2 @@
-- [ ] In development: #55 is the draft spec for one Up Next queue across apps (kind 10334, private). Read it, and say if the format is OK. Then the vectors become code, and a Boost Me Bitch agent builds its side.
-    - [ ] In development: Ask Reed: should onlyboosts read the queue, add the episode and publish it (design A, the spec's choice), or publish a small "add" event that Boost Me Bitch folds in (design B)?
-
-- [ ] Before merge: #59 is the favorites spec update (step 1: relays, newest copy, created_at, item-first read, letter case). Decide with Reed, then remove the hold label and merge it on GitHub.
+- [ ] In development: #55 is the draft format for one Up Next queue across apps. Reed agrees with the add note, and his changes are in: one queue per app (kind 32334), "Play next", and the playing episode first. Boost Me Bitch builds it on alpha now. OnlyBoosts builds its side later. It stays a draft until you say that it can merge.
+    - [ ] In development: Answer Reed on ChadFarrow/boostmebitch#523. Ask him to allow kinds 32334 and 8334 on relay.onlyboosts.social.
