@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-26 21:35 UTC
+# Dashboard — 2026-12-26 23:12 UTC
 
-40 open PRs · 18 open issues · 272 branches with no PR · 52 tracked repos (12 not tracked)
+41 open PRs · 18 open issues · 272 branches with no PR · 52 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -22,9 +22,9 @@
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#1077 \[BMB\] Signed out from Nostr](https://github.com/ChadFarrow/boostmebitch/issues/1077) — opened 3 hours ago · 1 comment
+- [#1077 \[BMB\] Signed out from Nostr](https://github.com/ChadFarrow/boostmebitch/issues/1077) — opened 5 hours ago · 1 comment
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 48 days ago · 6 comments
-- [#1064 The playing episode should always be at the top of the queue](https://github.com/ChadFarrow/boostmebitch/issues/1064) — opened 21 hours ago · by ReedBTC
+- [#1064 The playing episode should always be at the top of the queue](https://github.com/ChadFarrow/boostmebitch/issues/1064) — opened 22 hours ago · by ReedBTC
 - [#923 \[BMB\] Clave error](https://github.com/ChadFarrow/boostmebitch/issues/923) — opened 10 days ago · 1 comment
 - [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 10 days ago · 1 comment
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2 months ago · 1 comment
@@ -107,14 +107,15 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-5 PRs · 6 issues · 12 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 issue)
+6 PRs · 6 issues · 12 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 issue)
 
-- PR [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 4 days ago · draft
-- PR [#1084 The app no longer signs you out by itself (#1077)](https://github.com/ChadFarrow/boostmebitch/pull/1084) — opened 2 hours ago · draft
-- PR [#1076 One runner for the browser tests: npm run e2e](https://github.com/ChadFarrow/boostmebitch/pull/1076) — opened 4 hours ago · draft · merge conflict
+- PR [#1088 e2e: skip the app's own waits, so the slowest browser tests take about half the time](https://github.com/ChadFarrow/boostmebitch/pull/1088) — opened just now · draft · checks pending
+- PR [#1084 The app no longer signs you out by itself (#1077)](https://github.com/ChadFarrow/boostmebitch/pull/1084) — opened 3 hours ago · draft
+- PR [#1076 One runner for the browser tests: npm run e2e](https://github.com/ChadFarrow/boostmebitch/pull/1076) — opened 6 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 10 days ago · draft
+- PR [#1087 e2e: a page clock, so a test skips the app's timers instead of sleeping](https://github.com/ChadFarrow/boostmebitch/pull/1087) — opened 29 minutes ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 36 days ago · draft
-- Opened elsewhere: [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 20 days ago
+- Opened elsewhere: [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 21 days ago
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 6 days ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
@@ -190,7 +191,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (1 issue)
 
-- PR [#55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 20 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
+- PR [#55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 21 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
 - PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 6 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
 
 ### Podcasting 2.0 reference

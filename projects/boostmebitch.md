@@ -35,11 +35,12 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 issue)
 
-### Pull requests (5)
+### Pull requests (6)
 
+- [#1088 e2e: skip the app's own waits, so the slowest browser tests take about half the time](https://github.com/ChadFarrow/boostmebitch/pull/1088) — opened 2026-12-26 · draft · checks pending
+- [#1087 e2e: a page clock, so a test skips the app's timers instead of sleeping](https://github.com/ChadFarrow/boostmebitch/pull/1087) — opened 2026-12-26 · draft
 - [#1084 The app no longer signs you out by itself (#1077)](https://github.com/ChadFarrow/boostmebitch/pull/1084) — opened 2026-12-26 · draft
-- [#1076 One runner for the browser tests: npm run e2e](https://github.com/ChadFarrow/boostmebitch/pull/1076) — opened 2026-12-26 · draft · merge conflict
-- [#1017 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1017) — opened 2026-12-22 · draft
+- [#1076 One runner for the browser tests: npm run e2e](https://github.com/ChadFarrow/boostmebitch/pull/1076) — opened 2026-12-26 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
