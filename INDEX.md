@@ -89,6 +89,7 @@ One note per repository in [`projects/`](projects/). The [dashboard](LATEST.md) 
 - [music-index-test](projects/music-index-test.md) · private
 - [onlyboosts](projects/onlyboosts.md) - A nostr client of only podcasting 2.0 boosts with stats, social features and podcasts.  (`JavaScript`) · fork
 - [onlyboosts-security-2026-12](projects/onlyboosts-security-2026-12.md) · private
+- [registry-of-kinds](projects/registry-of-kinds.md) - No description (`JavaScript`) · fork
 - [shrincs.review](projects/shrincs.review.md) - No description (`TypeScript`) · fork
 - [small-group-scoop](projects/small-group-scoop.md) · fork · private
 - [sovereign-feeds](projects/sovereign-feeds.md) · private
