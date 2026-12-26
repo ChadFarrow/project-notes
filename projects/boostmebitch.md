@@ -54,9 +54,9 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ### Opened elsewhere for this project (2)
 
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
-- [PC20-Nostr #55 Up Next queue (draft): one private list, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
+- [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (12)
+### Branches with no open PR (14)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
@@ -69,5 +69,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
+- [`queue-notes`](https://github.com/ChadFarrow/boostmebitch/tree/queue-notes)
+- [`queue-top`](https://github.com/ChadFarrow/boostmebitch/tree/queue-top)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
 <!-- AUTO:END -->
