@@ -18,7 +18,7 @@
 ## Live status
 
 - **Repo:** [ChadFarrow/zap-tag](https://github.com/ChadFarrow/zap-tag) · private
-- **Open work:** [3 PRs](https://github.com/ChadFarrow/zap-tag/pulls) (3 drafts) · [2 issues](https://github.com/ChadFarrow/zap-tag/issues) · [16 branches with no PR](https://github.com/ChadFarrow/zap-tag/branches)
+- **Open work:** [3 PRs](https://github.com/ChadFarrow/zap-tag/pulls) (3 drafts, 2 merge conflicts) · [2 issues](https://github.com/ChadFarrow/zap-tag/issues) · [16 branches with no PR](https://github.com/ChadFarrow/zap-tag/branches)
 
 _A private repo: this public note shows counts only, never a title or a branch name._
 <!-- AUTO:END -->
