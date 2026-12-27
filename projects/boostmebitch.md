@@ -33,10 +33,11 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (3 PRs, 1 issue)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (4 PRs, 1 issue)
 
-### Pull requests (7)
+### Pull requests (8)
 
+- [#1095 A shared link asks for its show once, not twice](https://github.com/ChadFarrow/boostmebitch/pull/1095) — opened 2026-12-27 · draft
 - [#1094 The live bar keeps its height with TAP TO RESUME on a narrow phone](https://github.com/ChadFarrow/boostmebitch/pull/1094) — opened 2026-12-27 · draft
 - [#1093 Test runner: gaps in the map and small points of the last review](https://github.com/ChadFarrow/boostmebitch/pull/1093) — opened 2026-12-27 · draft
 - [#1092 Review routes: the files that keep the browser tests off the network](https://github.com/ChadFarrow/boostmebitch/pull/1092) — opened 2026-12-27
@@ -61,6 +62,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ### Branches with no open PR (14)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
+- [`bar-keeps-place`](https://github.com/ChadFarrow/boostmebitch/tree/bar-keeps-place)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
 - [`feat/libre-wallet-embed`](https://github.com/ChadFarrow/boostmebitch/tree/feat/libre-wallet-embed)
 - [`libre-l1-pending`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l1-pending)
@@ -68,7 +70,6 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`libre-l3-streaming`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l3-streaming)
 - [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet)
 - [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove)
-- [`link-asks-once`](https://github.com/ChadFarrow/boostmebitch/tree/link-asks-once)
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)

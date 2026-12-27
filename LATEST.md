@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-27 06:42 UTC
+# Dashboard — 2026-12-27 07:06 UTC
 
-50 open PRs · 17 open issues · 274 branches with no PR · 52 tracked repos (12 not tracked)
+52 open PRs · 17 open issues · 275 branches with no PR · 52 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -106,29 +106,32 @@
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
-3 PRs · 1 issue · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+4 PRs · 1 issue · 3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#399 Library: Boost and AutoBoost pay as they do from the album page](https://github.com/ChadFarrow/stablekraft-app/pull/399) — opened 41 minutes ago · draft
+- PR [#400 Library: leave out the songs of albums that every other list leaves out](https://github.com/ChadFarrow/stablekraft-app/pull/400) — opened 6 minutes ago · draft
+- PR [#399 Library: Boost and AutoBoost pay as they do from the album page](https://github.com/ChadFarrow/stablekraft-app/pull/399) — opened 1 hour ago · draft
 - PR [#398 Player: a song from the library says its name; Share, radio and avatars](https://github.com/ChadFarrow/stablekraft-app/pull/398) — opened 1 hour ago · draft
-- PR [#396 UI batch: changes for Chad to test](https://github.com/ChadFarrow/stablekraft-app/pull/396) — opened 1 hour ago · draft
+- PR [#396 UI batch: changes for Chad to test](https://github.com/ChadFarrow/stablekraft-app/pull/396) — opened 2 hours ago · draft
+- Branch [`jump-back`](https://github.com/ChadFarrow/stablekraft-app/tree/jump-back) — no PR
 - Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
 - Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-7 PRs · 5 issues · 14 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (3 PRs, 1 issue)
+8 PRs · 5 issues · 14 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (4 PRs, 1 issue)
 
-- PR [#1094 The live bar keeps its height with TAP TO RESUME on a narrow phone](https://github.com/ChadFarrow/boostmebitch/pull/1094) — opened 2 minutes ago · draft
+- PR [#1095 A shared link asks for its show once, not twice](https://github.com/ChadFarrow/boostmebitch/pull/1095) — opened 14 minutes ago · draft
+- PR [#1094 The live bar keeps its height with TAP TO RESUME on a narrow phone](https://github.com/ChadFarrow/boostmebitch/pull/1094) — opened 26 minutes ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 10 days ago · draft
-- PR [#1093 Test runner: gaps in the map and small points of the last review](https://github.com/ChadFarrow/boostmebitch/pull/1093) — opened 1 hour ago · draft
-- PR [#1092 Review routes: the files that keep the browser tests off the network](https://github.com/ChadFarrow/boostmebitch/pull/1092) — opened 1 hour ago
+- PR [#1093 Test runner: gaps in the map and small points of the last review](https://github.com/ChadFarrow/boostmebitch/pull/1093) — opened 2 hours ago · draft
+- PR [#1092 Review routes: the files that keep the browser tests off the network](https://github.com/ChadFarrow/boostmebitch/pull/1092) — opened 2 hours ago
 - PR [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 7 hours ago · draft
-- PR [#1087 e2e: a page clock, so a test skips the app's timers instead of sleeping](https://github.com/ChadFarrow/boostmebitch/pull/1087) — opened 7 hours ago · draft · merge conflict
+- PR [#1087 e2e: a page clock, so a test skips the app's timers instead of sleeping](https://github.com/ChadFarrow/boostmebitch/pull/1087) — opened 8 hours ago · draft · merge conflict
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 36 days ago · draft
 - Opened elsewhere: [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 21 days ago
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 6 days ago
+- Branch [`bar-keeps-place`](https://github.com/ChadFarrow/boostmebitch/tree/bar-keeps-place) — no PR
 - Branch [`test-waits-2`](https://github.com/ChadFarrow/boostmebitch/tree/test-waits-2) — no PR
-- Branch [`link-asks-once`](https://github.com/ChadFarrow/boostmebitch/tree/link-asks-once) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
@@ -143,8 +146,8 @@
 
 2 PRs · uses [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work)
 
-- PR [#57 Keep the boost window of the full player on its song](https://github.com/ChadFarrow/ITDV-Lightning/pull/57) — opened 1 hour ago · draft
-- PR [#56 Keep the player bar and the toasts off the boost window](https://github.com/ChadFarrow/ITDV-Lightning/pull/56) — opened 2 hours ago
+- PR [#57 Keep the boost window of the full player on its song](https://github.com/ChadFarrow/ITDV-Lightning/pull/57) — opened 2 hours ago · draft
+- PR [#56 Keep the player bar and the toasts off the boost window](https://github.com/ChadFarrow/ITDV-Lightning/pull/56) — opened 3 hours ago
 
 ### Music publishing
 
@@ -160,7 +163,7 @@
 
 11 PRs · 4 issues · 6 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#256 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/256) — opened 3 hours ago · draft
+- PR [#256 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/256) — opened 4 hours ago · draft
 - PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 4 days ago · draft
 - PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 5 days ago · draft
 - PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 5 days ago · draft
@@ -203,7 +206,7 @@ used by [boostmebitch](projects/boostmebitch.md), [musicL-playlist-updater](proj
 
 #### [PC20-Nostr](projects/PC20-Nostr.md)
 
-2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (3 PRs, 1 issue)
+2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (4 PRs, 1 issue)
 
 - PR [#55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 21 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
 - PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 6 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
