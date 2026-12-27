@@ -7,4 +7,5 @@
 
 - [ ] After merge: one real test of #340, #341, #342, #343 and #348 with bob (all live since 2026-12-10): one small Boost button boost (about 10 sats) to an album whose split has a Lightning Address row and a node row, all on live nodes (not the retired getalby.com node `030a58b8…`, which has no channels). Expect each row paid once, and no `invoice-mismatch` or `outcome-unknown` in the /admin diagnostics.
 
-- [ ] Before merge: decide #406 (local test copy of the database, and the rule for changes of the real one). The review found no defect. It is on hold only because it adds two files to the security list of the review gate. If you agree: remove the label `hold`, press "Ready for review", and merge. The merge deploys the live site, and no migration is needed. Then tell bob: an agent checks the live site and opens the small PR for the skill texts (branch `db-safeguards-skills`).
+- [ ] Before merge: merge #407 (texts for agents under `.claude/skills/` only; no app code). An agent may not merge a change of `.claude/`. The merge deploys the live site again.
+- [ ] In development: say yes to an agent task before 1 January 2027: move the Railway settings out of `railway.toml`. Railway stops reading that file on that day (health check, restart rule and builder of StableKraft). The change of the live service stays your decision.
