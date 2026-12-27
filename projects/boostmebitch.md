@@ -37,10 +37,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (9)
 
-- [#1096 Browser tests: wait for a sign or move the page clock, not a fixed time](https://github.com/ChadFarrow/boostmebitch/pull/1096) — opened 2026-12-27 · draft
+- [#1099 A Google sign-up sends its wallet backup once, not sometimes twice](https://github.com/ChadFarrow/boostmebitch/pull/1099) — opened 2026-12-27 · draft
+- [#1098 The seek bar stays where you put it while an old place still loads](https://github.com/ChadFarrow/boostmebitch/pull/1098) — opened 2026-12-27 · draft
+- [#1097 Test runner: a long run keeps the lock once short runs had their 20 minutes](https://github.com/ChadFarrow/boostmebitch/pull/1097) — opened 2026-12-27 · draft
 - [#1095 A shared link asks for its show once, not twice](https://github.com/ChadFarrow/boostmebitch/pull/1095) — opened 2026-12-27 · draft
-- [#1094 The live bar keeps its height with TAP TO RESUME on a narrow phone](https://github.com/ChadFarrow/boostmebitch/pull/1094) — opened 2026-12-27 · draft
-- [#1093 Test runner: gaps in the map and small points of the last review](https://github.com/ChadFarrow/boostmebitch/pull/1093) — opened 2026-12-27 · draft
 - [#1092 Review routes: the files that keep the browser tests off the network](https://github.com/ChadFarrow/boostmebitch/pull/1092) — opened 2026-12-27
 - [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft
 - [#1087 e2e: a page clock, so a test skips the app's timers instead of sleeping](https://github.com/ChadFarrow/boostmebitch/pull/1087) — opened 2026-12-26 · draft · merge conflict
@@ -63,7 +63,6 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ### Branches with no open PR (13)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
-- [`bar-keeps-place`](https://github.com/ChadFarrow/boostmebitch/tree/bar-keeps-place)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
 - [`feat/libre-wallet-embed`](https://github.com/ChadFarrow/boostmebitch/tree/feat/libre-wallet-embed)
 - [`libre-l1-pending`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l1-pending)
@@ -71,6 +70,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`libre-l3-streaming`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l3-streaming)
 - [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet)
 - [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove)
+- [`old-red-tests`](https://github.com/ChadFarrow/boostmebitch/tree/old-red-tests)
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
