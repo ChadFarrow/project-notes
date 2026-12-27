@@ -34,5 +34,3 @@
   - [ ] 3. Open Manage Account, OAuth clients, Create client. Client name `MSP proof`, response type `code`, grant type Authorization Code, token authentication method `none`, redirect URL `http://localhost:5180/callback`.
   - [ ] 4. Choose three permissions: Account Read, Workers R2 Storage Write, Workers Scripts Write ("Write" can be "Edit"). Leave the client private.
   - [ ] 5. Send Claude the Client ID and your notes. Do not send a client secret.
-- [ ] Before merge: #256: the editor works with a screen reader and by keyboard, and no meaning depends on color alone (#255, with the follow-up #257).
-  - [ ] First merge ChadFarrow/MSP-2.0-Desktop-App#160. Then remove the label `hold` and merge #256. It goes live, and it starts the sync of the Desktop App.
