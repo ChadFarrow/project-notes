@@ -47,8 +47,9 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - **Used by:** [MSP-2.0-Desktop-App](MSP-2.0-Desktop-App.md)
 - **Watch:** [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-### Pull requests (10)
+### Pull requests (11)
 
+- [#256 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/256) — opened 2026-12-27 · draft
 - [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 2026-12-22 · draft
 - [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 2026-12-21 · draft
 - [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 2026-12-21 · draft
@@ -66,6 +67,10 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - [#179 Podping: offer to send a feed URL with spaces as %20, or keep refusing it?](https://github.com/ChadFarrow/MSP-2.0/issues/179) — opened 2026-11-06
 - [#21 Make feed layout match the DeMu template.](https://github.com/ChadFarrow/MSP-2.0/issues/21) — opened 2026-01-27
 - [#13 Support \<podcast:category\> - RFC](https://github.com/ChadFarrow/MSP-2.0/issues/13) — opened 2026-01-19 · by Kolomona
+
+### Opened elsewhere for this project (1)
+
+- [MSP-2.0-Desktop-App #160 Make the app work by keyboard, by screen reader and without color](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/160) — PR · opened 2026-12-27
 
 ### Branches with no open PR (6)
 

@@ -27,5 +27,7 @@ Lightning implementation for ITDV
 - **Repo:** [ChadFarrow/ITDV-Lightning](https://github.com/ChadFarrow/ITDV-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-_No open work._
+### Pull requests (1)
+
+- [#55 Pay no auto boost for a song that was skipped to its end](https://github.com/ChadFarrow/ITDV-Lightning/pull/55) — opened 2026-12-27 · draft
 <!-- AUTO:END -->
