@@ -24,8 +24,9 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (4)
+### Pull requests (5)
 
+- [#401 AutoBoost: a jump back into talk pays the show, not the part that was left](https://github.com/ChadFarrow/stablekraft-app/pull/401) — opened 2026-12-27 · draft
 - [#400 Library: leave out the songs of albums that every other list leaves out](https://github.com/ChadFarrow/stablekraft-app/pull/400) — opened 2026-12-27 · draft
 - [#399 Library: Boost and AutoBoost pay as they do from the album page](https://github.com/ChadFarrow/stablekraft-app/pull/399) — opened 2026-12-27 · draft
 - [#398 Player: a song from the library says its name; Share, radio and avatars](https://github.com/ChadFarrow/stablekraft-app/pull/398) — opened 2026-12-27 · draft
@@ -39,5 +40,5 @@ Stablekraft application
 
 - [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter)
 - [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags)
-- [`jump-back`](https://github.com/ChadFarrow/stablekraft-app/tree/jump-back)
+- [`library-one`](https://github.com/ChadFarrow/stablekraft-app/tree/library-one)
 <!-- AUTO:END -->
