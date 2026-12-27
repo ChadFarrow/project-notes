@@ -7,5 +7,4 @@
 
 - [ ] After merge: one real test of #340, #341, #342, #343 and #348 with bob (all live since 2026-12-10): one small Boost button boost (about 10 sats) to an album whose split has a Lightning Address row and a node row, all on live nodes (not the retired getalby.com node `030a58b8…`, which has no channels). Expect each row paid once, and no `invoice-mismatch` or `outcome-unknown` in the /admin diagnostics.
 
-- [ ] Before merge: merge #407 (texts for agents under `.claude/skills/` only; no app code). An agent may not merge a change of `.claude/`. The merge deploys the live site again.
-- [ ] In development: say yes to an agent task before 1 January 2027: move the Railway settings out of `railway.toml`. Railway stops reading that file on that day (health check, restart rule and builder of StableKraft). The change of the live service stays your decision.
+- [ ] Before merge: merge #408 before Wednesday 30 December 16:00 (EST). It removes `railway.toml`, which Railway stops reading on 1 January 2027; the settings are already on the service. The merge deploys the live site, and an agent then checks the build log and the health check.
