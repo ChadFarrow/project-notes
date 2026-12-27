@@ -1,0 +1,3 @@
+- [ ] Before merge: #160: the same accessibility work for the Desktop App, with its own faults (saved feeds, accounts, zoom keys).
+  - [ ] Tell Claude yes or no: one more review job. Its three rounds are used up, and the last small fixes are in.
+  - [ ] After the merge of ChadFarrow/MSP-2.0#256: remove the label `hold` and merge. The merge makes a release.

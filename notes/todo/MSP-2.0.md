@@ -34,3 +34,6 @@
   - [ ] 3. Open Manage Account, OAuth clients, Create client. Client name `MSP proof`, response type `code`, grant type Authorization Code, token authentication method `none`, redirect URL `http://localhost:5180/callback`.
   - [ ] 4. Choose three permissions: Account Read, Workers R2 Storage Write, Workers Scripts Write ("Write" can be "Edit"). Leave the client private.
   - [ ] 5. Send Claude the Client ID and your notes. Do not send a client secret.
+- [ ] Before merge: #256: the editor works with a screen reader and by keyboard, and no meaning depends on color alone (#255, with the follow-up #257).
+  - [ ] Tell Claude yes or no: one more review job for #257. Its three rounds are used up, and the last small fix is in.
+  - [ ] When #257 is in #256: remove the label `hold` and merge #256. It goes live, and it starts the sync and a release of the Desktop App.
