@@ -1,9 +1,3 @@
-- [ ] Before merge: #402 (one PR in place of #398, #399, #400 and #401). Take the label `hold` off, press Ready, and merge it into main. That merge deploys the live site. Your merge accepts these points.
-  - [ ] Boost and AutoBoost start to pay for songs that are started from /library, as from their album page. AutoBoost stays off for a person who did not turn it on (#399).
-  - [ ] After a jump in an episode with time splits, the show gets the auto boost of the talk, not the artist of the part that was left (#401).
-  - [ ] Songs of albums that every other list hides leave the Library, its search and its shuffle. A link to such an album still works (#400).
-  - [ ] Three documentation lines in `.claude/skills/` are corrected (#398).
-
 - [ ] In development: decide how StableKraft moves past Next 15.5.28 (#318). Next 15.5.29 strips `Content-Encoding` from route responses, so route-level gzip stops working. Options: a new way to compress the catalog JSON (agent work), or raw JSON (about 10 times the egress on the catalog routes). Either path also needs a Safari audio check, because 15.5.29 sends audio range responses without `Content-Length`
 - [ ] In development: decide if you want the older gap closed inside `BitcoinConnectProvider`. #348 (live since 2026-12-10) stops the LNURL fallback and any invoice payment for a split row after its timer fires, but a wallet call that started before the timer is not stopped: the provider can still wait for the wallet to connect or unlock. A fix changes that file, so it is a UI job.
 
