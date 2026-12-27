@@ -33,14 +33,12 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (5 PRs, 1 issue)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (4 PRs, 1 issue)
 
-### Pull requests (9)
+### Pull requests (7)
 
 - [#1099 A Google sign-up sends its wallet backup once, not sometimes twice](https://github.com/ChadFarrow/boostmebitch/pull/1099) — opened 2026-12-27 · draft
 - [#1098 The seek bar stays where you put it while an old place still loads](https://github.com/ChadFarrow/boostmebitch/pull/1098) — opened 2026-12-27 · draft
-- [#1097 Test runner: a long run keeps the lock once short runs had their 20 minutes](https://github.com/ChadFarrow/boostmebitch/pull/1097) — opened 2026-12-27 · draft
-- [#1095 A shared link asks for its show once, not twice](https://github.com/ChadFarrow/boostmebitch/pull/1095) — opened 2026-12-27 · draft
 - [#1092 Review routes: the files that keep the browser tests off the network](https://github.com/ChadFarrow/boostmebitch/pull/1092) — opened 2026-12-27
 - [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft
 - [#1087 e2e: a page clock, so a test skips the app's timers instead of sleeping](https://github.com/ChadFarrow/boostmebitch/pull/1087) — opened 2026-12-26 · draft · merge conflict
