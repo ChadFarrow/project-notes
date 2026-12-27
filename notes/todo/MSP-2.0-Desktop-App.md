@@ -1,3 +1,2 @@
 - [ ] Before merge: #160: the same accessibility work for the Desktop App, with its own faults (saved feeds, accounts, zoom keys).
-  - [ ] Decide: a short check in the real app before the release, yes or no. The review found no fault, but it changes the screens that unlock and remove keys, and nobody opened the real app. The four steps are in the last comment of #160.
   - [ ] Directly after the merge of ChadFarrow/MSP-2.0#256: remove the label `hold` and merge #160, before the sync PR merges by itself. The merge makes a release.
