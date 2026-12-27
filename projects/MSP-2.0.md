@@ -47,8 +47,9 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - **Used by:** [MSP-2.0-Desktop-App](MSP-2.0-Desktop-App.md)
 - **Watch:** [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-### Pull requests (11)
+### Pull requests (12)
 
+- [#257 Finish the small leftovers of the accessibility work](https://github.com/ChadFarrow/MSP-2.0/pull/257) — opened 2026-12-27 · draft
 - [#256 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/256) — opened 2026-12-27 · draft
 - [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 2026-12-22 · draft
 - [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 2026-12-21 · draft
