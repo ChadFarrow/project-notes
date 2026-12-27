@@ -33,10 +33,11 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (4 PRs, 1 issue)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 PR, 1 issue)
 
-### Pull requests (7)
+### Pull requests (8)
 
+- [#1100 The 18 browser tests that were red before the runner are green, and none is on the known-red list](https://github.com/ChadFarrow/boostmebitch/pull/1100) — opened 2026-12-27 · draft
 - [#1099 A Google sign-up sends its wallet backup once, not sometimes twice](https://github.com/ChadFarrow/boostmebitch/pull/1099) — opened 2026-12-27 · draft
 - [#1098 The seek bar stays where you put it while an old place still loads](https://github.com/ChadFarrow/boostmebitch/pull/1098) — opened 2026-12-27 · draft
 - [#1092 Review routes: the files that keep the browser tests off the network](https://github.com/ChadFarrow/boostmebitch/pull/1092) — opened 2026-12-27
@@ -58,7 +59,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (13)
+### Branches with no open PR (12)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
@@ -68,7 +69,6 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`libre-l3-streaming`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l3-streaming)
 - [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet)
 - [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove)
-- [`old-red-tests`](https://github.com/ChadFarrow/boostmebitch/tree/old-red-tests)
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
