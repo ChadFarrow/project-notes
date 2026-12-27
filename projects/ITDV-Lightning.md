@@ -27,11 +27,8 @@ Lightning implementation for ITDV
 - **Repo:** [ChadFarrow/ITDV-Lightning](https://github.com/ChadFarrow/ITDV-Lightning) · TypeScript
 - **Uses:** [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 
-### Pull requests (1)
+### Pull requests (2)
 
+- [#57 Keep the boost window of the full player on its song](https://github.com/ChadFarrow/ITDV-Lightning/pull/57) — opened 2026-12-27 · draft
 - [#56 Keep the player bar and the toasts off the boost window](https://github.com/ChadFarrow/ITDV-Lightning/pull/56) — opened 2026-12-27
-
-### Branches with no open PR (1)
-
-- [`boost-window-song`](https://github.com/ChadFarrow/ITDV-Lightning/tree/boost-window-song)
 <!-- AUTO:END -->

@@ -26,7 +26,7 @@ Stablekraft application
 
 ### Pull requests (1)
 
-- [#395 Covers: a cover that fails is asked for once, then the placeholder stands there](https://github.com/ChadFarrow/stablekraft-app/pull/395) — opened 2026-12-27 · draft · checks pending
+- [#396 UI batch: changes for Chad to test](https://github.com/ChadFarrow/stablekraft-app/pull/396) — opened 2026-12-27 · draft
 
 ### Issues (1)
 
