@@ -1,2 +1,2 @@
 - [ ] Before merge: #160: the same accessibility work for the Desktop App, with its own faults (saved feeds, accounts, zoom keys).
-  - [ ] Directly after the merge of ChadFarrow/MSP-2.0#256: remove the label `hold` and merge #160, before the sync PR merges by itself. The merge makes a release.
+  - [ ] Remove the label `hold` and merge #160, before ChadFarrow/MSP-2.0#256. The merge makes a release. (#256 starts a sync, and without #160 that sync would release only half of the change.)

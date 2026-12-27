@@ -35,4 +35,4 @@
   - [ ] 4. Choose three permissions: Account Read, Workers R2 Storage Write, Workers Scripts Write ("Write" can be "Edit"). Leave the client private.
   - [ ] 5. Send Claude the Client ID and your notes. Do not send a client secret.
 - [ ] Before merge: #256: the editor works with a screen reader and by keyboard, and no meaning depends on color alone (#255, with the follow-up #257).
-  - [ ] Remove the label `hold` and merge #256. It goes live, and it starts the sync of the Desktop App, which releases by itself. So merge ChadFarrow/MSP-2.0-Desktop-App#160 directly after it.
+  - [ ] First merge ChadFarrow/MSP-2.0-Desktop-App#160. Then remove the label `hold` and merge #256. It goes live, and it starts the sync of the Desktop App.
