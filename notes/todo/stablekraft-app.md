@@ -1,7 +1,7 @@
-- [ ] Before merge: #396 (UI batch with #395 and #397). #395: a dead cover is asked for once and shows the orange placeholder. #397: a page is no longer drawn twice (React error #418). Take the label `hold` off, press Ready, and merge it into main. That merge deploys the live site.
-- [ ] Before merge: wait with #398, #399, #400 and #401. After your merge of #396 an agent puts the four into one PR, so that you have one merge to the live site. The link of that PR comes here. Your merge of it accepts these points.
+- [ ] Before merge: #402 (one PR in place of #398, #399, #400 and #401). Take the label `hold` off, press Ready, and merge it into main. That merge deploys the live site. Your merge accepts these points.
   - [ ] Boost and AutoBoost start to pay for songs that are started from /library, as from their album page. AutoBoost stays off for a person who did not turn it on (#399).
   - [ ] After a jump in an episode with time splits, the show gets the auto boost of the talk, not the artist of the part that was left (#401).
+  - [ ] Songs of albums that every other list hides leave the Library, its search and its shuffle. A link to such an album still works (#400).
   - [ ] Three documentation lines in `.claude/skills/` are corrected (#398).
 
 - [ ] In development: decide how StableKraft moves past Next 15.5.28 (#318). Next 15.5.29 strips `Content-Encoding` from route responses, so route-level gzip stops working. Options: a new way to compress the catalog JSON (agent work), or raw JSON (about 10 times the egress on the catalog routes). Either path also needs a Safari audio check, because 15.5.29 sends audio range responses without `Content-Length`
