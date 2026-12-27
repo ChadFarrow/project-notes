@@ -30,4 +30,8 @@ Lightning implementation for ITDV
 ### Pull requests (1)
 
 - [#56 Keep the player bar and the toasts off the boost window](https://github.com/ChadFarrow/ITDV-Lightning/pull/56) — opened 2026-12-27
+
+### Branches with no open PR (1)
+
+- [`boost-window-song`](https://github.com/ChadFarrow/ITDV-Lightning/tree/boost-window-song)
 <!-- AUTO:END -->
