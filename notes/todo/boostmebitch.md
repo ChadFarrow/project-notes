@@ -1,3 +1,9 @@
+- [ ] Before merge: #1111 the direct link to Amber works again with Amber 7.2.0 and 7.3.0, for alpha and beta. The review found no fault; it leaves code of a signer to you
+  - [ ] Computer: on GitHub press "Ready for review", then "Squash and merge". Claude then updates alpha and beta
+
+- [ ] Before merge: #1112 the same fix alone, for the main sites (your words, 2026-12-28: "push that to all 3 versions of the app")
+  - [ ] Computer: on GitHub press "Ready for review", then "Squash and merge", after #1111 and not from Wednesday 16:00 to Thursday 01:00. Claude then checks both sites and brings `main` back into `ui-batch`
+
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
