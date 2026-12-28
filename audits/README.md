@@ -2,6 +2,7 @@
 
 Point-in-time cross-repo sweeps. [LATEST.md](../LATEST.md) is the newest entry.
 
+- [2026-12-28](2026-12-28.md)
 - [2026-12-27](2026-12-27.md)
 - [2026-12-26](2026-12-26.md)
 - [2026-12-25](2026-12-25.md)
