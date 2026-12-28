@@ -1,3 +1,6 @@
+- [ ] Before merge: #1113 removes `railway.json`, which Railway stops reading on 1 January 2027. The service holds the same values itself, so nothing changes in the running index. The review found no fault; it leaves deploy settings to you
+  - [ ] Computer: decide if the settings may stand only on the Railway service, with `docs/ops.md` as the record. Yes: on GitHub remove the label `hold`, press "Ready for review", then "Squash and merge". No: tell Claude
+
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
