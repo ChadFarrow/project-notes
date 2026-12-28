@@ -1,0 +1,1 @@
+- [ ] After merge: Computer: on Thursday 31 December, after the show, install the new Helipad build 0.2.2:13.2 on your node (#3). Back up Helipad first, then Sideload `helipad-0.2.2_13.2_x86_64.s9pk` from your Desktop.
