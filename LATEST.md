@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-28 16:59 UTC
+# Dashboard — 2026-12-28 17:13 UTC
 
-42 open PRs · 17 open issues · 275 branches with no PR · 52 tracked repos (12 not tracked)
+41 open PRs · 17 open issues · 274 branches with no PR · 52 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -106,27 +106,26 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-6 PRs · 5 issues · 15 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 issue)
+5 PRs · 5 issues · 14 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (1 issue)
 
-- PR [#1112 Amber 7.2.0 reads our link again (the direct link, NIP-55), on main](https://github.com/ChadFarrow/boostmebitch/pull/1112) — opened 28 minutes ago · draft
-- PR [#1111 Amber 7.2.0 reads our link again (the direct link, NIP-55)](https://github.com/ChadFarrow/boostmebitch/pull/1111) — opened 44 minutes ago · draft
-- PR [#1110 A settings page holds every setting, and the top right menu holds what is used often.](https://github.com/ChadFarrow/boostmebitch/pull/1110) — opened 20 hours ago · draft
+- PR [#1113 Remove railway.json: Railway stops reading it on 1 January 2027](https://github.com/ChadFarrow/boostmebitch/pull/1113) — opened 2 minutes ago · draft
 - PR [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 1 day ago · draft
+- PR [#1110 A settings page holds every setting, and the top right menu holds what is used often.](https://github.com/ChadFarrow/boostmebitch/pull/1110) — opened 20 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 11 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 38 days ago · draft
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 7 days ago
 - Opened elsewhere: [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 22 days ago
-- Branch [`railway-json`](https://github.com/ChadFarrow/boostmebitch/tree/railway-json) — no PR
-- Branch [`auto-nostr-choice`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-choice) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
+- Branch [`auto-nostr-choice`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-choice) — no PR
 - Branch [`e2e-page-clock`](https://github.com/ChadFarrow/boostmebitch/tree/e2e-page-clock) — no PR
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page) — no PR
 - Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
 - Branch [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag) — no PR
 - Branch [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove) — no PR
-- [5 more branches with no PR](projects/boostmebitch.md)
+- Branch [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet) — no PR
+- [4 more branches with no PR](projects/boostmebitch.md)
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 

@@ -35,10 +35,9 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 issue)
 
-### Pull requests (6)
+### Pull requests (5)
 
-- [#1112 Amber 7.2.0 reads our link again (the direct link, NIP-55), on main](https://github.com/ChadFarrow/boostmebitch/pull/1112) — opened 2026-12-28 · draft
-- [#1111 Amber 7.2.0 reads our link again (the direct link, NIP-55)](https://github.com/ChadFarrow/boostmebitch/pull/1111) — opened 2026-12-28 · draft
+- [#1113 Remove railway.json: Railway stops reading it on 1 January 2027](https://github.com/ChadFarrow/boostmebitch/pull/1113) — opened 2026-12-28 · draft
 - [#1110 A settings page holds every setting, and the top right menu holds what is used often.](https://github.com/ChadFarrow/boostmebitch/pull/1110) — opened 2026-12-27 · draft
 - [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
@@ -57,7 +56,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (15)
+### Branches with no open PR (14)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`auto-nostr-choice`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-choice)
@@ -72,6 +71,5 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
-- [`railway-json`](https://github.com/ChadFarrow/boostmebitch/tree/railway-json)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
 <!-- AUTO:END -->
