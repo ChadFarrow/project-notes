@@ -95,6 +95,7 @@ Milestones, newest first. Older work is in the merged PRs.
 
 - 2026-12-29, on alpha only: SAVE VIDEO and POST TO NOSTR stand on the clip page itself, and the files are small enough for a phone (2 minutes: 50 MB became 19 MB, cover and waveform 34 MB became 7 MB) https://github.com/ChadFarrow/boostmebitch/pull/1118
 - 2026-12-29, on alpha only: in "Make a clip" you can type START and END, also as `5.45` https://github.com/ChadFarrow/boostmebitch/pull/1119
+- 2026-12-29, on alpha only: new looks for the video of a clip. A sound clip has its cover over the whole frame. A video clip has the free picture between two bands in its own colours, with the words of the transcript under it https://github.com/ChadFarrow/boostmebitch/pull/1126
 - 2026-12-29, on alpha only: "Post to Nostr" posts one note with the link to the clip and the clip as a square video, and square is the first look in SAVE VIDEO https://github.com/ChadFarrow/boostmebitch/pull/1120
 - 2026-12-29, on alpha only: "Make a clip" keeps the episode that it was opened for, and "Clip saved" asks before a video that is not saved is lost https://github.com/ChadFarrow/boostmebitch/pull/1122
 - 2026-12-29, on alpha only: digits alone are a time (200 is 2:00), SAVE VIDEO opens in view and is also in the "Clip saved" window, and the panel says about how much data a video uses https://github.com/ChadFarrow/boostmebitch/pull/1121
