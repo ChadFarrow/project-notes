@@ -63,7 +63,7 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - [#21 Make feed layout match the DeMu template.](https://github.com/ChadFarrow/MSP-2.0/issues/21) — opened 2026-01-27
 - [#13 Support \<podcast:category\> - RFC](https://github.com/ChadFarrow/MSP-2.0/issues/13) — opened 2026-01-19 · by Kolomona
 
-### Branches with no open PR (10)
+### Branches with no open PR (7)
 
 - [`compare/studios-way`](https://github.com/ChadFarrow/MSP-2.0/tree/compare/studios-way)
 - [`docs/host-connect-plan`](https://github.com/ChadFarrow/MSP-2.0/tree/docs/host-connect-plan)
@@ -72,7 +72,4 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - [`feat/move-tour`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/move-tour)
 - [`feat/r2-bucket-upload`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/r2-bucket-upload)
 - [`new-onboarding-v2`](https://github.com/ChadFarrow/MSP-2.0/tree/new-onboarding-v2)
-- [`start-preview`](https://github.com/ChadFarrow/MSP-2.0/tree/start-preview)
-- [`wip/storage-modal`](https://github.com/ChadFarrow/MSP-2.0/tree/wip/storage-modal)
-- [`workshop-easier`](https://github.com/ChadFarrow/MSP-2.0/tree/workshop-easier)
 <!-- AUTO:END -->
