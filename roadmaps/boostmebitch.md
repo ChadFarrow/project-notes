@@ -93,6 +93,8 @@ Questions for a design session with Chad.
 
 Milestones, newest first. Older work is in the merged PRs.
 
+- 2026-12-29, on alpha only: SAVE VIDEO and POST TO NOSTR stand on the clip page itself, and the files are small enough for a phone (2 minutes: 50 MB became 19 MB, cover and waveform 34 MB became 7 MB) https://github.com/ChadFarrow/boostmebitch/pull/1118
+- 2026-12-29, on alpha only: in "Make a clip" you can type START and END, also as `5.45` or in seconds https://github.com/ChadFarrow/boostmebitch/pull/1119
 - 2026-12-28, on alpha only: a test page that makes a clip into an MP4 on the visitor's own device and posts it to Nostr as a native video https://github.com/ChadFarrow/boostmebitch/pull/1117
 - 2026-12-28, on alpha only: video clips. A clip that is made on Video remembers the show's own video file and plays with the picture https://github.com/ChadFarrow/boostmebitch/pull/1116
 - 2026-12-27, on alpha only: a clip sent to Nostr is also a comment under the episode, in the clip format of the Hopp app, and clip notes in the comments are cards with ▶ https://github.com/ChadFarrow/boostmebitch/pull/1104 (spec text, a draft: https://github.com/ChadFarrow/PC20-Nostr/pull/64)
