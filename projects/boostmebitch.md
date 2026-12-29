@@ -38,7 +38,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ### Pull requests (4)
 
 - [#1110 A settings page holds every setting, and the top right menu holds what is used often.](https://github.com/ChadFarrow/boostmebitch/pull/1110) — opened 2026-12-27 · draft
-- [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft · checks pending
+- [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
@@ -55,10 +55,11 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (14)
+### Branches with no open PR (15)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`auto-nostr-choice`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-choice)
+- [`auto-nostr-page-trial`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-page-trial)
 - [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta)
 - [`e2e-page-clock`](https://github.com/ChadFarrow/boostmebitch/tree/e2e-page-clock)
 - [`feat/libre-wallet-embed`](https://github.com/ChadFarrow/boostmebitch/tree/feat/libre-wallet-embed)
