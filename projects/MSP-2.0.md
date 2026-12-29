@@ -47,18 +47,14 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - **Used by:** [MSP-2.0-Desktop-App](MSP-2.0-Desktop-App.md)
 - **Watch:** [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-### Pull requests (10)
+### Pull requests (6)
 
 - [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 2026-12-22 · draft
-- [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 2026-12-21 · draft
-- [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 2026-12-21 · draft
-- [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 2026-12-12 · draft
-- [#215 Artist feed for the bucket upload (stacked on #214)](https://github.com/ChadFarrow/MSP-2.0/pull/215) — opened 2026-12-10 · draft
-- [#214 Upload songs and art to the artist's own storage (R2 and other S3-compatible hosts, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/214) — opened 2026-12-10 · draft
-- [#207 Plan host connect: base URL and zip, bucket upload, Desktop SFTP](https://github.com/ChadFarrow/MSP-2.0/pull/207) — opened 2026-12-07 · draft
-- [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 2026-12-06 · draft
-- [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 2026-11-03 · draft
-- [#71 Add first-time artist setup flow for album + publisher feeds](https://github.com/ChadFarrow/MSP-2.0/pull/71) — opened 2026-06-04 · draft
+- [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 2026-12-21 · draft · merge conflict
+- [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 2026-12-21 · draft · merge conflict
+- [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 2026-12-12 · draft · merge conflict
+- [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 2026-12-06 · draft · merge conflict
+- [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 2026-11-03 · draft · merge conflict
 
 ### Issues (4)
 
@@ -67,11 +63,15 @@ Its `AGENTS.md` says it replaces MSP 2.0. It is AGPL-3.0 and MSP is MIT: take id
 - [#21 Make feed layout match the DeMu template.](https://github.com/ChadFarrow/MSP-2.0/issues/21) — opened 2026-01-27
 - [#13 Support \<podcast:category\> - RFC](https://github.com/ChadFarrow/MSP-2.0/issues/13) — opened 2026-01-19 · by Kolomona
 
-### Branches with no open PR (6)
+### Branches with no open PR (10)
 
 - [`compare/studios-way`](https://github.com/ChadFarrow/MSP-2.0/tree/compare/studios-way)
+- [`docs/host-connect-plan`](https://github.com/ChadFarrow/MSP-2.0/tree/docs/host-connect-plan)
 - [`drop-songs-preview`](https://github.com/ChadFarrow/MSP-2.0/tree/drop-songs-preview)
+- [`feat/bucket-publisher-feed`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/bucket-publisher-feed)
 - [`feat/move-tour`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/move-tour)
+- [`feat/r2-bucket-upload`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/r2-bucket-upload)
+- [`new-onboarding-v2`](https://github.com/ChadFarrow/MSP-2.0/tree/new-onboarding-v2)
 - [`start-preview`](https://github.com/ChadFarrow/MSP-2.0/tree/start-preview)
 - [`wip/storage-modal`](https://github.com/ChadFarrow/MSP-2.0/tree/wip/storage-modal)
 - [`workshop-easier`](https://github.com/ChadFarrow/MSP-2.0/tree/workshop-easier)

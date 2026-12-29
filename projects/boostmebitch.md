@@ -35,18 +35,16 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (1 issue)
 
-### Pull requests (4)
+### Pull requests (5)
 
+- [#1116 Video clips: a clip made on Video remembers its file and plays with the picture (alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1116) — opened 2026-12-29 · draft
 - [#1110 A settings page holds every setting, and the top right menu holds what is used often.](https://github.com/ChadFarrow/boostmebitch/pull/1110) — opened 2026-12-27 · draft
 - [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
-### Issues (5)
+### Issues (2)
 
-- [#1064 The playing episode should always be at the top of the queue](https://github.com/ChadFarrow/boostmebitch/issues/1064) — opened 2026-12-26 · by ReedBTC
-- [#923 \[BMB\] Clave error](https://github.com/ChadFarrow/boostmebitch/issues/923) — opened 2026-12-16
-- [#922 \[BMB\] Clave issue](https://github.com/ChadFarrow/boostmebitch/issues/922) — opened 2026-12-15
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
 
