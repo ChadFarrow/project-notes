@@ -93,6 +93,7 @@ Questions for a design session with Chad.
 
 Milestones, newest first. Older work is in the merged PRs.
 
+- 2026-12-29, on alpha only: the video of a sound clip has a sharp cover and a clean waveform, 1080 wide in place of 720 (2 minutes: about 9 to 11 MB) https://github.com/ChadFarrow/boostmebitch/pull/1135
 - 2026-12-29, on alpha only: SAVE VIDEO and POST TO NOSTR stand on the clip page itself, and the files are small enough for a phone (2 minutes: 50 MB became 19 MB, cover and waveform 34 MB became 7 MB) https://github.com/ChadFarrow/boostmebitch/pull/1118
 - 2026-12-29, on alpha only: in "Make a clip" you can type START and END, also as `5.45` https://github.com/ChadFarrow/boostmebitch/pull/1119
 - 2026-12-29, on alpha only: a clip video gets its cover also when the first address of the picture does not answer, and the panel says why when no cover comes https://github.com/ChadFarrow/boostmebitch/pull/1131
