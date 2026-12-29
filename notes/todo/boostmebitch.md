@@ -1,5 +1,3 @@
-- [ ] Before merge: #1125 merge it on GitHub: a Community playlist that its owner deleted leaves /playlists by itself, now on the main site. The review said APPROVE and the checks are green. Then tell Claude: it checks both live sites and rebuilds beta
-
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
