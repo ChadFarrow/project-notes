@@ -88,11 +88,14 @@ Questions for a design session with Chad.
 - UI review of 2026-12-08, finding 8 (Bigger): at desktop width the app keeps the phone dock at the bottom. Use a left rail from `lg:`. Report: `bmb-ui-review-2026-12-08.md` Answered: [#869](https://github.com/ChadFarrow/boostmebitch/pull/869) made the rail, and [#887](https://github.com/ChadFarrow/boostmebitch/pull/887) took it out again. Chad, 2026-12-11: "I think we'll just leave it at the bottom for everything."
 - UI review of 2026-12-08, finding 9 (Medium): at desktop width the list text sits over the busiest part of the background art. Give the list area a solid panel from `lg:`. Report: `bmb-ui-review-2026-12-08.md` Done on alpha: [#869](https://github.com/ChadFarrow/boostmebitch/pull/869) (the list panel stays after [#887](https://github.com/ChadFarrow/boostmebitch/pull/887))
 - Proposed (2026-12-24, Chad decides): one private "Up Next" list for a person, the same on all devices and in OnlyBoosts ([PC20-Nostr #55](https://github.com/ChadFarrow/PC20-Nostr/pull/55), the issue is [#523](https://github.com/ChadFarrow/boostmebitch/issues/523)). After that, the place in an episode, so that another device continues where the first one stopped.
+- Before the record of a streamed payment leaves alpha: a proof of payment for the Anonymous one, which the site signs. Chad said yes to it without proof for alpha only (2026-12-30), and he is asked again. https://github.com/ChadFarrow/boostmebitch/pull/1138
 
 ## Done
 
 Milestones, newest first. Older work is in the merged PRs.
 
+- 2026-12-30, on alpha only: "When I stream sats" in Settings › Nostr. Each streamed payment can make a quiet public record (kind 3369): My feed, Anonymous or None, and None until the person picks https://github.com/ChadFarrow/boostmebitch/pull/1138 (spec text, a draft: https://github.com/ChadFarrow/PC20-Nostr/pull/68)
+- 2026-12-30, in the UI batch (alpha and beta): per track, a song that is heard only for its last seconds after a jump pays at its end https://github.com/ChadFarrow/boostmebitch/pull/1139
 - 2026-12-29, on alpha only: the cover + waveform video of a clip reads only the sound out of a video file, not the picture. A clip of two minutes went from 83 MB to 5 MB, and the panel says the amount https://github.com/ChadFarrow/boostmebitch/pull/1137
 - 2026-12-29, on alpha only: the video of a sound clip has a sharp cover and a clean waveform, 1080 wide in place of 720 (2 minutes: about 9 to 11 MB) https://github.com/ChadFarrow/boostmebitch/pull/1135
 - 2026-12-29, on alpha only: SAVE VIDEO and POST TO NOSTR stand on the clip page itself, and the files are small enough for a phone (2 minutes: 50 MB became 19 MB, cover and waveform 34 MB became 7 MB) https://github.com/ChadFarrow/boostmebitch/pull/1118

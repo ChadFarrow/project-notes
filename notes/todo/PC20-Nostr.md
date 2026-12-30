@@ -1,2 +1,3 @@
 - [ ] In development: #55 is the draft format for one Up Next queue across apps. Reed agrees with the add note, and his changes are in: one queue per app (kind 32334), "Play next", and the playing episode first. Boost Me Bitch builds it on alpha now. OnlyBoosts builds its side later. It stays a draft until you say that it can merge.
     - [ ] In development: Answer Reed on ChadFarrow/boostmebitch#523. Ask him to allow kinds 32334 and 8334 on relay.onlyboosts.social.
+- [ ] Merge https://github.com/ChadFarrow/PC20-Nostr/pull/68 (a draft: press "Ready for review" first). It adds the anonymous record to the spec of kind 3369, as you chose for Boost Me Bitch. Reed has the spec from before this change.
