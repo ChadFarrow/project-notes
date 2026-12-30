@@ -37,8 +37,8 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (5)
 
+- [#1137 Clips: the sound looks read only the sound out of a video file (alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1137) — opened 2026-12-30 · draft
 - [#1123 Streaming sats: an amount per minute and per track at once, None for the name (alpha), and ON/OFF in the top right menu](https://github.com/ChadFarrow/boostmebitch/pull/1123) — opened 2026-12-29 · draft
-- [#1110 A settings page holds every setting, and the top right menu holds what is used often.](https://github.com/ChadFarrow/boostmebitch/pull/1110) — opened 2026-12-27 · draft
 - [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
