@@ -46,9 +46,8 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
 
-### Opened elsewhere for this project (3)
+### Opened elsewhere for this project (2)
 
-- [PC20-Nostr #68 Kind 3369: an anonymous record, signed by the app](https://github.com/ChadFarrow/PC20-Nostr/pull/68) — PR · opened 2026-12-30
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
