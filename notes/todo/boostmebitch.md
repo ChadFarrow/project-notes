@@ -1,6 +1,3 @@
-- [ ] Before merge: #1123 streaming sats per minute and per track, "None" for the name, and ON/OFF in the menu (parked with `hold`; it goes into `ui-batch`)
-  - [ ] Decide the limit for very short songs. A song that you hear for more than about 30 seconds always pays its amount at its end. Of a long row of songs under 30 seconds, the first three pay, then about one for each 30 seconds of listening. Yes: take `hold` off #1123 and tell Claude. No: tell Claude the rule that you want
-
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
