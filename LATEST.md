@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-30 11:24 UTC
+# Dashboard — 2026-12-30 18:04 UTC
 
-37 open PRs · 13 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
+38 open PRs · 13 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -11,12 +11,12 @@
 - **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 39 days · private repo, counts only
 - **libre-listener-wallet-monorepo** [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — idle 32 days · checks passing
 - **libre-listener-wallet-monorepo** [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — idle 32 days · checks passing
-- **libre-listener-wallet-monorepo** [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — idle 31 days · checks passing
-- **libre-listener-wallet-monorepo** [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — idle 31 days · checks passing
-- **libre-listener-wallet-monorepo** [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — idle 31 days · checks passing
-- **libre-listener-wallet-monorepo** [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — idle 31 days · checks passing
-- **libre-listener-wallet-monorepo** [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — idle 31 days · checks passing
-- **libre-listener-wallet-monorepo** [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — idle 31 days · checks passing
+- **libre-listener-wallet-monorepo** [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — idle 32 days · checks passing
+- **libre-listener-wallet-monorepo** [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — idle 32 days · checks passing
+- **libre-listener-wallet-monorepo** [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — idle 32 days · checks passing
+- **libre-listener-wallet-monorepo** [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — idle 32 days · checks passing
+- **libre-listener-wallet-monorepo** [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — idle 32 days · checks passing
+- **libre-listener-wallet-monorepo** [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — idle 32 days · checks passing
 
 ### Open issues (13)
 
@@ -84,12 +84,12 @@
 
 9 PRs · 2 issues · 1 branch with no PR
 
-- PR [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — opened 31 days ago
-- PR [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — opened 31 days ago
-- PR [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — opened 31 days ago
-- PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 31 days ago
-- PR [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 31 days ago
-- PR [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — opened 31 days ago
+- PR [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — opened 32 days ago
+- PR [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — opened 32 days ago
+- PR [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — opened 32 days ago
+- PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 32 days ago
+- PR [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 32 days ago
+- PR [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — opened 32 days ago
 - PR [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — opened 32 days ago
 - PR [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — opened 32 days ago
 - PR [#9 \[Info\] Mobile browser extension feasibility note (not for merge)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/9) — opened 5 months ago · draft
@@ -103,7 +103,8 @@
 
 - PR [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 3 days ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 13 days ago · draft
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 39 days ago · draft
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 40 days ago · draft
+- Opened elsewhere: [PC20-Nostr #68 Kind 3369: an anonymous record, signed by the app](https://github.com/ChadFarrow/PC20-Nostr/pull/68) — PR · opened 2 minutes ago
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 9 days ago
 - Opened elsewhere: [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 24 days ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
@@ -131,11 +132,11 @@
 
 6 PRs · 4 issues · 7 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 7 days ago · draft
+- PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 8 days ago · draft
 - PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 8 days ago · draft · merge conflict
 - PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 8 days ago · draft · merge conflict
-- PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 17 days ago · draft · merge conflict
-- PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 23 days ago · draft · merge conflict
+- PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 18 days ago · draft · merge conflict
+- PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 24 days ago · draft · merge conflict
 - PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 57 days ago · draft · merge conflict
 - Branch [`drop-songs-preview`](https://github.com/ChadFarrow/MSP-2.0/tree/drop-songs-preview) — no PR
 - Branch [`compare/studios-way`](https://github.com/ChadFarrow/MSP-2.0/tree/compare/studios-way) — no PR
@@ -169,9 +170,10 @@
 
 #### [PC20-Nostr](projects/PC20-Nostr.md)
 
-2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (no open work)
+3 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (no open work)
 
-- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 9 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
+- PR [#68 Kind 3369: an anonymous record, signed by the app](https://github.com/ChadFarrow/PC20-Nostr/pull/68) — opened 2 minutes ago · draft · for [boostmebitch](projects/boostmebitch.md)
+- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 9 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
 - PR [#55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 24 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
 
 ### Podcasting 2.0 reference

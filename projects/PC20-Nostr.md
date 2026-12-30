@@ -23,9 +23,10 @@ Repo for code example for my apps
 - **Repo:** [ChadFarrow/PC20-Nostr](https://github.com/ChadFarrow/PC20-Nostr) · TypeScript
 - **Uses:** [stablekraft-app](stablekraft-app.md) (no open work)
 
-### Pull requests (2)
+### Pull requests (3)
 
-- [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 2026-12-20 · draft · merge conflict · for [boostmebitch](boostmebitch.md)
+- [#68 Kind 3369: an anonymous record, signed by the app](https://github.com/ChadFarrow/PC20-Nostr/pull/68) — opened 2026-12-30 · draft · for [boostmebitch](boostmebitch.md)
+- [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 2026-12-20 · draft · for [boostmebitch](boostmebitch.md)
 - [#55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 2026-12-05 · draft · for [boostmebitch](boostmebitch.md)
 
 ### Issues (1)
