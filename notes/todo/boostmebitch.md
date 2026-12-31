@@ -1,5 +1,3 @@
-- [ ] Before merge: #1153 the Spark wallet closes at once at a sign-out. Merge it into `ui-batch`: remove the `hold` label, press Ready for review, then Squash and merge. The gate and the four reviews pass. It was tested with stand-in wallets, not with a real wallet. If you want a test with a real wallet first, say which one
-
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
