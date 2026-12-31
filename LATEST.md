@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-31 00:43 UTC
+# Dashboard — 2026-12-31 11:43 UTC
 
-38 open PRs · 14 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
+39 open PRs · 14 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -8,9 +8,9 @@
 
 ### Ready to merge — idle 7+ days (9)
 
-- **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 39 days · private repo, counts only
-- **libre-listener-wallet-monorepo** [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — idle 32 days · checks passing
-- **libre-listener-wallet-monorepo** [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — idle 32 days · checks passing
+- **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 40 days · private repo, counts only
+- **libre-listener-wallet-monorepo** [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — idle 33 days · checks passing
+- **libre-listener-wallet-monorepo** [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — idle 33 days · checks passing
 - **libre-listener-wallet-monorepo** [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — idle 32 days · checks passing
 - **libre-listener-wallet-monorepo** [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — idle 32 days · checks passing
 - **libre-listener-wallet-monorepo** [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — idle 32 days · checks passing
@@ -22,9 +22,9 @@
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#1145 The first public record of a listen can lack its session tag on a slow device](https://github.com/ChadFarrow/boostmebitch/issues/1145) — opened 3 hours ago · 2 comments
-- [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 52 days ago · 6 comments
-- [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2 months ago · 1 comment
+- [#1145 The first public record of a listen can lack its session tag on a slow device](https://github.com/ChadFarrow/boostmebitch/issues/1145) — opened 14 hours ago · 2 comments
+- [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 53 days ago · 6 comments
+- [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 3 months ago · 1 comment
 
 **[MSP-2.0](projects/MSP-2.0.md)**
 
@@ -91,8 +91,8 @@
 - PR [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 32 days ago
 - PR [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 32 days ago
 - PR [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — opened 32 days ago
-- PR [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — opened 32 days ago
-- PR [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — opened 32 days ago
+- PR [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — opened 33 days ago
+- PR [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — opened 33 days ago
 - PR [#9 \[Info\] Mobile browser extension feasibility note (not for merge)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/9) — opened 5 months ago · draft
 - Branch [`feat/lsps2-jit-m1`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/feat/lsps2-jit-m1) — no PR
 
@@ -103,7 +103,7 @@
 4 PRs · 3 issues · 15 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
 
 - PR [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 4 days ago · draft
-- PR [#1142 Streaming sats: per minute OR per track, and per track only for what plays music, where the talk pays too](https://github.com/ChadFarrow/boostmebitch/pull/1142) — opened 5 hours ago · draft
+- PR [#1142 Streaming sats: per minute OR per track, and per track only for what plays music, where the talk pays too](https://github.com/ChadFarrow/boostmebitch/pull/1142) — opened 16 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 14 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 40 days ago · draft
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 10 days ago
@@ -138,7 +138,7 @@
 - PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 9 days ago · draft · merge conflict
 - PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 18 days ago · draft · merge conflict
 - PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 24 days ago · draft · merge conflict
-- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 57 days ago · draft · merge conflict
+- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 58 days ago · draft · merge conflict
 - Branch [`drop-songs-preview`](https://github.com/ChadFarrow/MSP-2.0/tree/drop-songs-preview) — no PR
 - Branch [`compare/studios-way`](https://github.com/ChadFarrow/MSP-2.0/tree/compare/studios-way) — no PR
 - Branch [`feat/bucket-publisher-feed`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/bucket-publisher-feed) — no PR
@@ -208,7 +208,7 @@
 
 #### [C3](projects/C3.md)
 
-[2 PRs](https://github.com/ChadFarrow/C3/pulls) (2 drafts) · [1 branch with no PR](https://github.com/ChadFarrow/C3/branches) · private repo, counts only
+[3 PRs](https://github.com/ChadFarrow/C3/pulls) (3 drafts) · [1 branch with no PR](https://github.com/ChadFarrow/C3/branches) · private repo, counts only
 
 - Opened elsewhere: [candr.space](projects/candr.space.md) — 1 PR · private repo, counts only
 
