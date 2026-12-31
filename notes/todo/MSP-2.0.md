@@ -29,4 +29,3 @@
   - [ ] 3. Open Manage Account, OAuth clients, Create client. Client name `MSP proof`, response type `code`, grant type Authorization Code, token authentication method `none`, redirect URL `http://localhost:5180/callback`.
   - [ ] 4. Choose three permissions: Account Read, Workers R2 Storage Write, Workers Scripts Write ("Write" can be "Edit"). Leave the client private.
   - [ ] 5. Send Claude the Client ID and your notes. Do not send a client secret.
-- [ ] Before merge: #266: a Save dialog that you open again soon after a save no longer closes by itself, a slow "Import & Link" no longer replaces the feed in the editor after you go on, and a failed copy says so. Reviewed and tested, no change of the look. Remove the label `hold`, mark it ready and merge it. Merge this one before ChadFarrow/MSP-2.0-Desktop-App#169.
