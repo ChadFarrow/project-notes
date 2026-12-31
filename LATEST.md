@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-31 17:26 UTC
+# Dashboard — 2026-12-31 18:42 UTC
 
-43 open PRs · 18 open issues · 282 branches with no PR · 52 tracked repos (12 not tracked)
+45 open PRs · 17 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -18,11 +18,11 @@
 - **libre-listener-wallet-monorepo** [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — idle 33 days · checks passing
 - **libre-listener-wallet-monorepo** [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — idle 33 days · checks passing
 
-### Open issues (18)
+### Open issues (17)
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#1145 The first public record of a listen can lack its session tag on a slow device](https://github.com/ChadFarrow/boostmebitch/issues/1145) — opened 20 hours ago · 2 comments
+- [#1145 The first public record of a listen can lack its session tag on a slow device](https://github.com/ChadFarrow/boostmebitch/issues/1145) — opened 21 hours ago · 2 comments
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 53 days ago · 6 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 3 months ago · 1 comment
 
@@ -48,7 +48,7 @@
 
 **[chadf-server](projects/chadf-server.md)**
 
-- [4 open issues](https://github.com/ChadFarrow/chadf-server/issues) — private repo, counts only
+- [3 open issues](https://github.com/ChadFarrow/chadf-server/issues) — private repo, counts only
 
 **[onlyboosts-security-2026-12](projects/onlyboosts-security-2026-12.md)**
 
@@ -104,21 +104,21 @@
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
-3 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+2 PRs · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- Branch [`signout-list`](https://github.com/ChadFarrow/stablekraft-app/tree/signout-list) — no PR
+- PR [#417 The session ends with the sign-out, also after a failed request](https://github.com/ChadFarrow/stablekraft-app/pull/417) — opened 19 minutes ago · draft
+- PR [#416 UI batch: changes for Chad to test](https://github.com/ChadFarrow/stablekraft-app/pull/416) — opened 33 minutes ago · draft
 - Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
 - Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-7 PRs · 3 issues · 15 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
+6 PRs · 3 issues · 15 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (2 PRs)
 
-- PR [#1149 Comments, likes, playlists and clips also go to the app's own relay, and the outage test (3 of 3, alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1149) — opened 1 hour ago · draft
-- PR [#1148 The lists also go to the app's own relay (alpha, part 2 of 3)](https://github.com/ChadFarrow/boostmebitch/pull/1148) — opened 3 hours ago · draft
-- PR [#1152 A tab change asks the wallet nothing, and the wallet box stays in the header](https://github.com/ChadFarrow/boostmebitch/pull/1152) — opened 37 minutes ago · draft
+- PR [#1153 The Spark wallet closes at once at a sign-out](https://github.com/ChadFarrow/boostmebitch/pull/1153) — opened 47 minutes ago · draft
+- PR [#1149 Comments, likes, playlists and clips also go to the app's own relay, and the outage test (3 of 3, alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1149) — opened 3 hours ago · draft
 - PR [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 4 days ago · draft
-- PR [#1142 Streaming sats: per minute OR per track, and per track only for what plays music, where the talk pays too](https://github.com/ChadFarrow/boostmebitch/pull/1142) — opened 22 hours ago · draft
+- PR [#1142 Streaming sats: per minute OR per track, and per track only for what plays music, where the talk pays too](https://github.com/ChadFarrow/boostmebitch/pull/1142) — opened 23 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 14 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 41 days ago · draft
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 10 days ago
@@ -137,11 +137,19 @@
 
 ### Music publishing
 
+#### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
+
+1 PR · 1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (7 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
+
+- PR [#169 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/169) — opened just now · draft · checks pending
+- Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
+
 #### [MSP-2.0](projects/MSP-2.0.md)
 
-6 PRs · 4 issues · 7 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
+7 PRs · 4 issues · 7 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 18 days ago · draft
+- PR [#266 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0/pull/266) — opened 3 minutes ago · draft
+- PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 19 days ago · draft
 - PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 9 days ago · draft
 - PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 9 days ago · draft
 - PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 9 days ago · draft
@@ -154,13 +162,6 @@
 - Branch [`docs/host-connect-plan`](https://github.com/ChadFarrow/MSP-2.0/tree/docs/host-connect-plan) — no PR
 - Branch [`feat/move-tour`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/move-tour) — no PR
 - Branch [`new-onboarding-v2`](https://github.com/ChadFarrow/MSP-2.0/tree/new-onboarding-v2) — no PR
-
-#### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
-
-1 PR · 1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (6 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
-
-- PR [#165 Sync updates from web repo](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/165) — opened 4 minutes ago · checks failing
-- Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
 
 #### [RSS-music-site-template](projects/RSS-music-site-template.md)
 
@@ -180,7 +181,7 @@
 
 #### [PC20-Nostr](projects/PC20-Nostr.md)
 
-2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (no open work)
+2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (2 PRs)
 
 - PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 10 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
 - PR [#55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 25 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
@@ -217,7 +218,7 @@
 
 #### [chadf-server](projects/chadf-server.md)
 
-[4 issues](https://github.com/ChadFarrow/chadf-server/issues) · [5 branches with no PR](https://github.com/ChadFarrow/chadf-server/branches) · private repo, counts only
+[3 issues](https://github.com/ChadFarrow/chadf-server/issues) · private repo, counts only
 
 #### [C3](projects/C3.md)
 

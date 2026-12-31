@@ -21,7 +21,7 @@
 ## Live status
 
 - **Repo:** [ChadFarrow/chadf-server](https://github.com/ChadFarrow/chadf-server) · private
-- **Open work:** [4 issues](https://github.com/ChadFarrow/chadf-server/issues) · [5 branches with no PR](https://github.com/ChadFarrow/chadf-server/branches)
+- **Open work:** [3 issues](https://github.com/ChadFarrow/chadf-server/issues)
 
 _A private repo: this public note shows counts only, never a title or a branch name._
 <!-- AUTO:END -->

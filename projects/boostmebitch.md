@@ -33,13 +33,12 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (no open work)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (2 PRs)
 
-### Pull requests (7)
+### Pull requests (6)
 
-- [#1152 A tab change asks the wallet nothing, and the wallet box stays in the header](https://github.com/ChadFarrow/boostmebitch/pull/1152) — opened 2026-12-31 · draft
+- [#1153 The Spark wallet closes at once at a sign-out](https://github.com/ChadFarrow/boostmebitch/pull/1153) — opened 2026-12-31 · draft
 - [#1149 Comments, likes, playlists and clips also go to the app's own relay, and the outage test (3 of 3, alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1149) — opened 2026-12-31 · draft
-- [#1148 The lists also go to the app's own relay (alpha, part 2 of 3)](https://github.com/ChadFarrow/boostmebitch/pull/1148) — opened 2026-12-31 · draft
 - [#1142 Streaming sats: per minute OR per track, and per track only for what plays music, where the talk pays too](https://github.com/ChadFarrow/boostmebitch/pull/1142) — opened 2026-12-30 · draft
 - [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
