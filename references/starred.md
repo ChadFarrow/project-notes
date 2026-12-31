@@ -44,6 +44,7 @@
 - [podcast-platform-links](https://github.com/nathangathright/podcast-platform-links) - No description
 
 ## Other
+- [hugstr](https://github.com/dyne/hugstr) - A hugo site leveraging nostr as a dataBass
 - [markdown-preview](https://github.com/pluk-inc/markdown-preview) - A simple Markdown viewer for reading .md files
 - [ppwatch](https://github.com/ericpp/ppwatch) - No description
 - [shrincs.review](https://github.com/shrincsnet/shrincs.review) - No description
@@ -122,4 +123,4 @@
 - [podverse-rn](https://github.com/podverse/podverse-rn) - Podverse mobile app written in React Native for iOS, Android, and F-Droid
 
 ---
-*Last synced: 2026-12-30 18:48 UTC*
+*Last synced: 2026-12-31 00:43 UTC*
