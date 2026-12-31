@@ -35,12 +35,11 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (no open work)
 
-### Pull requests (8)
+### Pull requests (7)
 
 - [#1152 A tab change asks the wallet nothing, and the wallet box stays in the header](https://github.com/ChadFarrow/boostmebitch/pull/1152) — opened 2026-12-31 · draft
 - [#1149 Comments, likes, playlists and clips also go to the app's own relay, and the outage test (3 of 3, alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1149) — opened 2026-12-31 · draft
 - [#1148 The lists also go to the app's own relay (alpha, part 2 of 3)](https://github.com/ChadFarrow/boostmebitch/pull/1148) — opened 2026-12-31 · draft
-- [#1147 Boost notes and receipts also go to the app's own relay (alpha, part 1 of 3)](https://github.com/ChadFarrow/boostmebitch/pull/1147) — opened 2026-12-31 · draft
 - [#1142 Streaming sats: per minute OR per track, and per track only for what plays music, where the talk pays too](https://github.com/ChadFarrow/boostmebitch/pull/1142) — opened 2026-12-30 · draft
 - [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
@@ -52,11 +51,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
 
-### Opened elsewhere for this project (4)
+### Opened elsewhere for this project (2)
 
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
-- [chadf-server](chadf-server.md) — 2 PRs · private repo, counts only
 
 ### Branches with no open PR (15)
 
