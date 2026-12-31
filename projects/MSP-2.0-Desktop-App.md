@@ -27,11 +27,15 @@ Desktop application for MSP-2.0
 ## Live status
 
 - **Repo:** [ChadFarrow/MSP-2.0-Desktop-App](https://github.com/ChadFarrow/MSP-2.0-Desktop-App) · TypeScript
-- **Uses:** [MSP-2.0](MSP-2.0.md) (7 PRs, 4 issues), [msp-podping-service](msp-podping-service.md) (no open work)
+- **Uses:** [MSP-2.0](MSP-2.0.md) (8 PRs, 4 issues), [msp-podping-service](msp-podping-service.md) (no open work)
 
 ### Pull requests (1)
 
-- [#169 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/169) — opened 2026-12-31 · draft · checks pending
+- [#169 UI batch: changes for Chad to test](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/pull/169) — opened 2026-12-31 · draft
+
+### Opened elsewhere for this project (1)
+
+- [MSP-2.0 #267 Keep a late answer of the Save dialog from acting after the person went on](https://github.com/ChadFarrow/MSP-2.0/pull/267) — PR · opened 2026-12-31
 
 ### Branches with no open PR (1)
 

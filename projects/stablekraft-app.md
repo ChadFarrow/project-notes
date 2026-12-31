@@ -29,8 +29,9 @@ Stablekraft application
 - [#417 The session ends with the sign-out, also after a failed request](https://github.com/ChadFarrow/stablekraft-app/pull/417) — opened 2026-12-31 · draft
 - [#416 UI batch: changes for Chad to test](https://github.com/ChadFarrow/stablekraft-app/pull/416) — opened 2026-12-31 · draft
 
-### Branches with no open PR (2)
+### Branches with no open PR (3)
 
 - [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter)
 - [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags)
+- [`nip05-shared-fetch`](https://github.com/ChadFarrow/stablekraft-app/tree/nip05-shared-fetch)
 <!-- AUTO:END -->
