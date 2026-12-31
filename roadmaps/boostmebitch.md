@@ -94,6 +94,7 @@ Questions for a design session with Chad.
 
 Milestones, newest first. Older work is in the merged PRs.
 
+- 2026-12-31, in the UI batch (alpha and beta): streaming sats pays per minute or per track, never both. Per track is only for what plays music, and there the talk between the songs pays too, when it ends https://github.com/ChadFarrow/boostmebitch/pull/1142
 - 2026-12-31, on alpha only: the app has its own Nostr relay, relay.boostmebitch.com. It sends to it and reads from it, beside the big relays, so it goes on when Primal, Damus, nos.lol and Fountain are all down: boosts https://github.com/ChadFarrow/boostmebitch/pull/1147, favorites, settings and lists https://github.com/ChadFarrow/boostmebitch/pull/1148, comments, likes, playlists, clips and the outage test https://github.com/ChadFarrow/boostmebitch/pull/1149
 - 2026-12-30, on alpha only: "When I stream sats" in Settings › Nostr. Each streamed payment can make a quiet public record (kind 3369): My feed, Anonymous or None, and None until the person picks https://github.com/ChadFarrow/boostmebitch/pull/1138 (spec text: https://github.com/ChadFarrow/PC20-Nostr/pull/68)
 - 2026-12-30, in the UI batch (alpha and beta): per track, a song that is heard only for its last seconds after a jump pays at its end https://github.com/ChadFarrow/boostmebitch/pull/1139
