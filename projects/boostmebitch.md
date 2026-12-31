@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (6)
 
-- [#1153 The Spark wallet closes at once at a sign-out](https://github.com/ChadFarrow/boostmebitch/pull/1153) — opened 2026-12-31 · draft
+- [#1153 The Spark wallet closes at once at a sign-out](https://github.com/ChadFarrow/boostmebitch/pull/1153) — opened 2026-12-31 · draft · checks pending
 - [#1149 Comments, likes, playlists and clips also go to the app's own relay, and the outage test (3 of 3, alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1149) — opened 2026-12-31 · draft
 - [#1142 Streaming sats: per minute OR per track, and per track only for what plays music, where the talk pays too](https://github.com/ChadFarrow/boostmebitch/pull/1142) — opened 2026-12-30 · draft
 - [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 2026-12-26 · draft
