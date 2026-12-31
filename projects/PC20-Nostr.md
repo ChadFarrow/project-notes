@@ -21,7 +21,7 @@ Repo for code example for my apps
 ## Live status
 
 - **Repo:** [ChadFarrow/PC20-Nostr](https://github.com/ChadFarrow/PC20-Nostr) · TypeScript
-- **Uses:** [stablekraft-app](stablekraft-app.md) (no open work)
+- **Uses:** [stablekraft-app](stablekraft-app.md) (1 PR)
 
 ### Pull requests (2)
 
