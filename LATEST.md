@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-31 19:52 UTC
+# Dashboard — 2026-12-31 19:57 UTC
 
-44 open PRs · 17 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
+43 open PRs · 17 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -104,18 +104,17 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-6 PRs · 3 issues · 15 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (3 PRs)
+5 PRs · 3 issues · 15 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (3 PRs)
 
-- PR [#1153 The Spark wallet closes at once at a sign-out](https://github.com/ChadFarrow/boostmebitch/pull/1153) — opened 1 hour ago · draft · checks pending
-- PR [#1149 Comments, likes, playlists and clips also go to the app's own relay, and the outage test (3 of 3, alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1149) — opened 4 hours ago · draft
-- PR [#1089 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1089) — opened 4 days ago · draft
+- PR [#1154 Clip videos: show and episode are the heading, the clip's name stands under them](https://github.com/ChadFarrow/boostmebitch/pull/1154) — opened 5 minutes ago · draft
+- PR [#1149 Comments, likes, playlists and clips also go to the app's own relay, and the outage test (3 of 3, alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1149) — opened 4 hours ago · draft · merge conflict
 - PR [#1142 Streaming sats: per minute OR per track, and per track only for what plays music, where the talk pays too](https://github.com/ChadFarrow/boostmebitch/pull/1142) — opened 1 day ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 15 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 41 days ago · draft
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 11 days ago
 - Opened elsewhere: [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 25 days ago
-- Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
+- Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
 - Branch [`auto-nostr-page-trial`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-page-trial) — no PR
 - Branch [`auto-nostr-choice`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-choice) — no PR
 - Branch [`e2e-page-clock`](https://github.com/ChadFarrow/boostmebitch/tree/e2e-page-clock) — no PR
@@ -130,7 +129,7 @@
 
 3 PRs · 2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
 
-- PR [#418 NIP-05 lookups use the shared fetch](https://github.com/ChadFarrow/stablekraft-app/pull/418) — opened 38 minutes ago · draft
+- PR [#418 NIP-05 lookups use the shared fetch](https://github.com/ChadFarrow/stablekraft-app/pull/418) — opened 43 minutes ago · draft
 - PR [#417 The session ends with the sign-out, also after a failed request](https://github.com/ChadFarrow/stablekraft-app/pull/417) — opened 1 hour ago · draft
 - PR [#416 UI batch: changes for Chad to test](https://github.com/ChadFarrow/stablekraft-app/pull/416) — opened 1 hour ago · draft
 - Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
@@ -148,12 +147,12 @@
 
 6 PRs · 4 issues · 7 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
 
-- PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 19 days ago · draft
+- PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 19 days ago · draft · merge conflict
 - PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 9 days ago · draft
-- PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 9 days ago · draft
-- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 10 days ago · draft
-- PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 25 days ago · draft
-- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 58 days ago · draft
+- PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 9 days ago · draft · merge conflict
+- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 10 days ago · draft · merge conflict
+- PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 25 days ago · draft · merge conflict
+- PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 58 days ago · draft · merge conflict
 - Branch [`drop-songs-preview`](https://github.com/ChadFarrow/MSP-2.0/tree/drop-songs-preview) — no PR
 - Branch [`compare/studios-way`](https://github.com/ChadFarrow/MSP-2.0/tree/compare/studios-way) — no PR
 - Branch [`feat/bucket-publisher-feed`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/bucket-publisher-feed) — no PR
