@@ -20,10 +20,6 @@
 
 
 
-- [ ] Before merge: #1156 the payee of a live show comes from the relays. All reviews passed on 2026-12-31. On hold for one decision
-  - [ ] Computer: decide what BOOST of a live show does when no relay answers. A (in the PR): use the address that a relay gave this device in the last 7 days. B: keep BOOST closed until a relay answers
-  - [ ] Computer: for A, remove the `hold` label on GitHub and merge #1156 into `ui-batch`. For B, tell Claude "close BOOST until a relay answers"
-
 - [ ] After merge: #892 + #893 listener clips, on alpha only (in `ui-batch` since 2026-12-12). ✂ CLIP is in the player's ⋯ menu on alpha, and `/admin` › Clips can delete a clip and ban its maker. The clips table is on Neon, and saving clips and playlists works on alpha (agent test save and delete, 2026-12-12)
 
 - [ ] After merge: #845 alpha (https://alpha.boostmebitch.com) shows every screen of www (your words, 2026-12-08: "add all the UI items to the site so I can see them"). Every setting an agent can copy is on alpha. Saving playlists and clips and bug reports work there too (2026-12-12; the bug token expires about 2027-03-12). Google sign-in and the IRC chat stay off on alpha by your choice (2026-12-12)
