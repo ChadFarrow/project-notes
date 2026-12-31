@@ -20,9 +20,9 @@
 
 
 
-- [ ] Before merge: #1156 the payee of a live show comes from the relays. On hold: the three review rounds ran out, and the last two commits have no review
-  - [ ] Computer: tell Claude "start a new review job for #1156", or remove the `hold` label on GitHub and merge it into `ui-batch`
-  - [ ] Computer: decide what BOOST of a live show does when no relay answers. Now it uses the address that a relay gave this device in the last 7 days. Tell Claude: keep it, or close BOOST until a relay answers
+- [ ] Before merge: #1156 the payee of a live show comes from the relays. All reviews passed on 2026-12-31. On hold for one decision
+  - [ ] Computer: decide what BOOST of a live show does when no relay answers. A (in the PR): use the address that a relay gave this device in the last 7 days. B: keep BOOST closed until a relay answers
+  - [ ] Computer: for A, remove the `hold` label on GitHub and merge #1156 into `ui-batch`. For B, tell Claude "close BOOST until a relay answers"
 
 - [ ] After merge: #892 + #893 listener clips, on alpha only (in `ui-batch` since 2026-12-12). ✂ CLIP is in the player's ⋯ menu on alpha, and `/admin` › Clips can delete a clip and ban its maker. The clips table is on Neon, and saving clips and playlists works on alpha (agent test save and delete, 2026-12-12)
 
