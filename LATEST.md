@@ -1,6 +1,6 @@
-# Dashboard — 2026-12-31 22:05 UTC
+# Dashboard — 2026-12-31 22:12 UTC
 
-40 open PRs · 17 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
+39 open PRs · 17 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -102,13 +102,19 @@
 
 ### Music apps & sites
 
+#### [stablekraft-app](projects/stablekraft-app.md)
+
+2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
+
+- Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
+- Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
+
 #### [boostmebitch](projects/boostmebitch.md)
 
-5 PRs · 3 issues · 15 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
+4 PRs · 3 issues · 15 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
 
-- PR [#1157 A press that signs waits for a remote signer that is on its way](https://github.com/ChadFarrow/boostmebitch/pull/1157) — opened 59 minutes ago · draft
-- PR [#1156 The payee of a live show comes from the relays](https://github.com/ChadFarrow/boostmebitch/pull/1156) — opened 1 hour ago · draft · checks pending
 - PR [#1155 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1155) — opened 2 hours ago · draft
+- PR [#1156 The payee of a live show comes from the relays](https://github.com/ChadFarrow/boostmebitch/pull/1156) — opened 1 hour ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 15 days ago · draft · merge conflict
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 41 days ago · draft
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 11 days ago
@@ -124,13 +130,6 @@
 - Branch [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag) — no PR
 - Branch [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove) — no PR
 - [5 more branches with no PR](projects/boostmebitch.md)
-
-#### [stablekraft-app](projects/stablekraft-app.md)
-
-2 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work), [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](projects/lnurl-test-feed.md) (no open work) · used by [boostmebitch](projects/boostmebitch.md), [PC20-Nostr](projects/PC20-Nostr.md)
-
-- Branch [`feature/genre-and-v4v-tags`](https://github.com/ChadFarrow/stablekraft-app/tree/feature/genre-and-v4v-tags) — no PR
-- Branch [`archive/feature-genre-filter`](https://github.com/ChadFarrow/stablekraft-app/tree/archive/feature-genre-filter) — no PR
 
 ### Music publishing
 
