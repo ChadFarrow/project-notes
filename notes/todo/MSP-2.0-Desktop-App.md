@@ -1,0 +1,1 @@
+- [ ] Before merge: #169: the same Save dialog fix for the Desktop App. Merge it only after ChadFarrow/MSP-2.0#266. Remove the label `hold`, mark it ready and merge it. The merge publishes a new release.
