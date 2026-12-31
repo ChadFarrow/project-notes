@@ -33,14 +33,14 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 ## Live status
 
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
-- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (3 PRs)
+- **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (no open work)
 
 ### Pull requests (5)
 
-- [#1154 Clip videos: show and episode are the heading, the clip's name stands under them](https://github.com/ChadFarrow/boostmebitch/pull/1154) — opened 2026-12-31 · draft
-- [#1149 Comments, likes, playlists and clips also go to the app's own relay, and the outage test (3 of 3, alpha only)](https://github.com/ChadFarrow/boostmebitch/pull/1149) — opened 2026-12-31 · draft · merge conflict
-- [#1142 Streaming sats: per minute OR per track, and per track only for what plays music, where the talk pays too](https://github.com/ChadFarrow/boostmebitch/pull/1142) — opened 2026-12-30 · draft
-- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
+- [#1157 A press that signs waits for a remote signer that is on its way](https://github.com/ChadFarrow/boostmebitch/pull/1157) — opened 2026-12-31 · draft
+- [#1156 The payee of a live show comes from the relays](https://github.com/ChadFarrow/boostmebitch/pull/1156) — opened 2026-12-31 · draft
+- [#1155 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1155) — opened 2026-12-31 · draft
+- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft · merge conflict
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
 ### Issues (3)
