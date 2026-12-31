@@ -1,4 +1,4 @@
-# Dashboard — 2026-12-31 22:01 UTC
+# Dashboard — 2026-12-31 22:05 UTC
 
 40 open PRs · 17 open issues · 276 branches with no PR · 52 tracked repos (12 not tracked)
 
@@ -106,9 +106,9 @@
 
 5 PRs · 3 issues · 15 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
 
+- PR [#1157 A press that signs waits for a remote signer that is on its way](https://github.com/ChadFarrow/boostmebitch/pull/1157) — opened 59 minutes ago · draft
+- PR [#1156 The payee of a live show comes from the relays](https://github.com/ChadFarrow/boostmebitch/pull/1156) — opened 1 hour ago · draft · checks pending
 - PR [#1155 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1155) — opened 2 hours ago · draft
-- PR [#1156 The payee of a live show comes from the relays](https://github.com/ChadFarrow/boostmebitch/pull/1156) — opened 1 hour ago · draft
-- PR [#1157 A press that signs waits for a remote signer that is on its way](https://github.com/ChadFarrow/boostmebitch/pull/1157) — opened 55 minutes ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 15 days ago · draft · merge conflict
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 41 days ago · draft
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 11 days ago
