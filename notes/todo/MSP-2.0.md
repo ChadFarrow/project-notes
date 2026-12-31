@@ -29,4 +29,3 @@
   - [ ] 3. Open Manage Account, OAuth clients, Create client. Client name `MSP proof`, response type `code`, grant type Authorization Code, token authentication method `none`, redirect URL `http://localhost:5180/callback`.
   - [ ] 4. Choose three permissions: Account Read, Workers R2 Storage Write, Workers Scripts Write ("Write" can be "Edit"). Leave the client private.
   - [ ] 5. Send Claude the Client ID and your notes. Do not send a client secret.
-- [ ] Before merge: #262: name a publisher feed that Podcast Index does not have, only with Show Beta Features on. It is built, tested and reviewed. A merge puts it live. Merge #262, or tell Claude what to change.
