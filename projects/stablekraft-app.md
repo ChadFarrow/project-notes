@@ -26,7 +26,7 @@ Stablekraft application
 
 ### Pull requests (1)
 
-- [#423 Relay routes: refuse past the limit again, and six open requests per visitor](https://github.com/ChadFarrow/stablekraft-app/pull/423) — opened 2026-12-31 · draft · checks pending
+- [#424 Skill auth-and-security: a limit counts on x-real-ip](https://github.com/ChadFarrow/stablekraft-app/pull/424) — opened 2026-12-31 · draft · checks pending
 
 ### Branches with no open PR (2)
 
