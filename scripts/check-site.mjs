@@ -180,6 +180,10 @@ const WATCHED = normalizeWatched({ data: { r0: {
   pushedAt: '2026-09-27T08:00:00Z', pullRequests: { totalCount: 0 }, issues: { totalCount: 4 }, mine: { totalCount: 1 },
 } } }, ['upstream/thing']);
 
+// What normalizeUpstream returns: work in another account's public repo.
+const UPSTREAM = [{ repo: 'Other/tool', kind: 'PR', number: 21, title: 'A fix for <b>them</b>', url: 'https://github.com/Other/tool/pull/21',
+  isDraft: false, comments: 2, createdAt: '2026-09-01T00:00:00Z', updatedAt: '2026-09-02T00:00:00Z' }];
+
 // The same files sync.mjs --site writes, built by the same function.
 async function siteFiles() {
   const sources = new Map();
@@ -193,7 +197,7 @@ async function siteFiles() {
     const pages = JSON.parse(await readFile(path.join(ROOT, 'test/fixtures/repos-pages.json'), 'utf8'));
     ({ siteData } = buildOutputs({
       owner: 'ChadFarrow', now: new Date(), repos: normalizeRepos(pages), stars: [], notes: NOTES,
-      auditFiles: [], degradedReason: null, watched: WATCHED, todoFiles: TODO_FILES,
+      auditFiles: [], degradedReason: null, watched: WATCHED, todoFiles: TODO_FILES, upstream: UPSTREAM,
     }));
     // A second private project, so that a token which sees only one private repo can be refused.
     const parsed = JSON.parse(siteData);
@@ -595,7 +599,11 @@ async function main() {
     // What the page shows: a finished line is hidden, so count what `groupTodo` keeps.
     const shownGroups = groupTodo(data.todo || []);
     const todoItems = shownGroups.flatMap((g) => g.items).reduce((n, { top, subs }) => n + (top.type === 'item' ? 1 + subs.length : 0), 0);
-    check('the to-do list comes first on the board', (await text('#content h2')) === 'To do');
+    check('the PRs come first on the board, and the to-do list is closed', (await text('#content h2')) === 'Needs you now'
+      && await evaluate(`document.querySelector('#todo-list')?.closest('details')?.open !== true`));
+    await evaluate(`localStorage.setItem('pn:section:todo', 'true')`);
+    await go();
+    check('the to-do list stays open after a reload', await evaluate(`document.querySelector('#todo-list')?.closest('details')?.open !== false`));
     check('the to-do list shows every item', (await count('#todo-list .todo-item')) === todoItems, `${todoItems} items`);
     check('every to-do item has a box to mark it done', (await count('#todo-list .todo-item button.todo-box')) === todoItems);
 
@@ -758,6 +766,48 @@ async function main() {
       await evaluate(`for (const b of document.querySelectorAll(".disclose[aria-expanded=true]")) b.click()`);
     }
 
+    // ---- the tabs ----
+    const tabbed = tracked.filter((p) => p.prsTotal || p.issuesTotal);
+    const others = (data.upstream || []).length;
+    const tabNames = await evaluate('[...document.querySelectorAll("#tabs .tab")].map((t) => t.dataset.tab)');
+    check('there is an All tab, one tab for each repo with a PR or an issue, and Waiting on others',
+      js(tabNames) === js(['all', ...tabbed.map((p) => p.name), ...(others ? ['others'] : [])]), js(tabNames));
+    for (const p of tabbed) {
+      await click(`#tabs [data-tab="${p.name}"]`);
+      const shown = await evaluate(`(() => {
+        const n = (g) => Number(/\\((\\d+)\\)$/.exec(document.querySelector('#content .group-' + g + ' h3')?.textContent)?.[1]);
+        return { sum: n('ready') + n('fix') + n('hold'), other: [...document.querySelectorAll('#content [data-pr]')].filter((li) => !li.dataset.pr.startsWith(${js(`${p.name}#`)})).length,
+          count: document.querySelector('#tabs [aria-selected="true"] .tab-count').textContent, rows: document.querySelectorAll('article.project').length };
+      })()`);
+      check(`the ${p.name} tab shows each of its PRs in one group, and no other repo`, shown?.sum === prsOf(p).length && shown.other === 0 && shown.rows === 0
+        && shown.count === `(${p.prsTotal + p.issuesTotal})`, js(shown));
+    }
+    if (!HOST && !DATA_FILE) {
+      const inGroup = (g) => evaluate(`[...document.querySelectorAll('#content .group-${g} [data-pr]')].map((li) => li.dataset.pr).sort()`);
+      await click('#tabs [data-tab="app-one"]');
+      check('a PR with the alpha label is on hold, not ready', js(await inGroup('ready')) === js(['app-one#1', 'app-one#11', 'app-one#6'])
+        && js(await inGroup('hold')) === js(['app-one#2', 'app-one#5']) && js(await inGroup('fix')) === js(['app-one#10', 'app-one#3', 'app-one#9']));
+      check('the alpha PR has a yellow badge', await evaluate(`[...document.querySelectorAll('[data-pr="app-one#5"] .badge.wait')].some((b) => b.textContent === 'Test in alpha')`));
+      check('the tab shows only the to-do items of its repo', (await count('#todo-list .todo-item')) > 0
+        && await evaluate(`[...document.querySelectorAll('#todo-list .todo-item')].every((li) => /app-one|TODO\\.md/.test(li.dataset.file)) && !document.querySelector('#todo-list').textContent.includes('Delete a folder.')`));
+      await shoot('repo-tab');
+      await click('[data-mark="now:app-one#PR6"]');
+      check('a Now mark moves the PR to the top of its group', await evaluate(`document.querySelector('#content .group-ready [data-pr]').dataset.pr === 'app-one#6'`));
+      await go();
+      check('the tab and the mark are remembered after a reload', await evaluate(`document.querySelector('#tabs [aria-selected="true"]').dataset.tab === 'app-one'
+        && document.querySelector('[data-mark="now:app-one#PR6"]').getAttribute('aria-pressed') === 'true'`));
+      await evaluate(`document.querySelector('#tabs [aria-selected="true"]').dispatchEvent(new KeyboardEvent('keydown', { key: 'Home', bubbles: true }))`);
+      check('the Home key goes to the All tab', await evaluate(`document.activeElement.dataset.tab === 'all' && document.activeElement.getAttribute('aria-selected') === 'true'`));
+      check('the All tab lists what is marked Now', (await text('#now-list h3')) === 'Working on now (1)');
+      check('the All tab keeps the held PRs closed', await evaluate(`document.querySelector('details.group-hold').open === false && document.querySelectorAll('details.group-hold [data-pr]').length > 0`));
+      await click('[data-mark="now:app-one#PR6"]');
+      await click('#tabs [data-tab="others"]');
+      check('Waiting on others lists the work as text, with its link', await evaluate(`document.querySelector('#content a[href="https://github.com/Other/tool/pull/21"]')?.textContent === 'Other/tool #21 A fix for <b>them</b>'`));
+      await click('#tabs [data-tab="secret-repo"]');
+      check('a private repo\'s tab has counts and no title', await evaluate(`!/Secret|Helper for/.test(document.querySelector('#content').innerText) && !document.querySelector('#content [data-pr]')`));
+    }
+    await click('#tabs [data-tab="all"]');
+
     // ---- filters ----
     const conflicted = active.filter((p) => prsOf(p).some((pr) => pr.mergeable === 'CONFLICTING')).map((p) => p.name).sort();
     await click('#status-filter input[value="conflict"]');
@@ -812,7 +862,7 @@ async function main() {
     await sleep(100);
     const rowsInCategory = active.filter((p) => p.category === category).length;
     check('the category filter shows only that category', (await count('article.project')) === rowsInCategory
-      && (await evaluate(`[...document.querySelectorAll('#content h3')].filter((h) => !h.textContent.startsWith('Ready') && !h.textContent.startsWith('Open issues')).every((h) => h.textContent === ${js(category)})`)),
+      && (await evaluate(`[...document.querySelectorAll('#content > h3')].every((h) => h.textContent === ${js(category)})`)),
     category);
     await fill('#category', 'all');
 
@@ -1366,6 +1416,13 @@ async function main() {
     const small = await smallTargets();
     check('every control on the board is at least 24 by 24 px', small.length === 0, small.map((s) => s.join(' ')).join(' | '));
     await shoot('board-mobile');
+    for (const name of tabNames) {
+      await click(`#tabs [data-tab="${name}"]`);
+      const wide = await overflow();
+      const tiny = await smallTargets();
+      check(`the ${name} tab fits the phone, and its controls are large enough`, wide <= 0 && tiny.length === 0, `${wide}px ${js(tiny)}`);
+    }
+    await click('#tabs [data-tab="all"]');
     await evaluate('for (const b of document.querySelectorAll(".disclose[aria-expanded=true]")) b.click()');
 
     if (EDITOR_CHECKS) {

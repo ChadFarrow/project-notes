@@ -24,6 +24,8 @@
   <div id="banners"></div>
   <p class="summary" id="summary"></p>
 
+  <div class="tabs" id="tabs" role="tablist" aria-label="Repos" hidden></div>
+
   <form class="controls" id="controls" role="search" hidden>
     <label class="search">
       <span class="visually-hidden">Search projects, PRs and issues</span>
@@ -32,7 +34,7 @@
     <fieldset class="chips" id="status-filter">
       <legend class="visually-hidden">Show PRs</legend>
     </fieldset>
-    <div class="control-row">
+    <div class="control-row" id="board-controls">
       <label class="select">
         <span>Category</span>
         <select id="category"></select>
@@ -41,7 +43,7 @@
     </div>
   </form>
 
-  <main id="content">
+  <main id="content" role="tabpanel" tabindex="-1">
     <p class="loading">Loading the dashboard…</p>
   </main>
 

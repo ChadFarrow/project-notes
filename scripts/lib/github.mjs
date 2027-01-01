@@ -18,7 +18,7 @@ export const REPOS_QUERY = `query($owner: String!, $endCursor: String) {
         pullRequests(states: OPEN, first: 50, orderBy: {field: UPDATED_AT, direction: DESC}) {
           totalCount
           nodes { number title url isDraft createdAt updatedAt headRefName mergeable body
-                  author { login } statusCheckRollup { state } } }
+                  author { login } statusCheckRollup { state } labels(first: 20) { nodes { name } } } }
         issues(states: OPEN, first: 50, orderBy: {field: UPDATED_AT, direction: DESC}) {
           totalCount
           nodes { number title url createdAt updatedAt body author { login } comments { totalCount } } }
@@ -125,6 +125,18 @@ export async function fetchRepos(token, owner) {
 
 export async function fetchStars(token, owner) {
   return (await ghJson(['api', `users/${owner}/starred`, '--paginate', '--slurp'], token)).flat();
+}
+
+// The open PRs and issues that `owner` opened in public repos of other accounts. `is:public` is
+// in the search, so a title of a private repo never comes back. Returns the raw search items;
+// `normalizeUpstream` reads them.
+export async function fetchUpstream(token, owner) {
+  const items = [];
+  for (const kind of ['pr', 'issue']) {
+    const q = `author:${owner} is:open is:public archived:false -user:${owner} is:${kind}`;
+    items.push(...(await ghJson(['api', '-X', 'GET', 'search/issues', '-f', `q=${q}`, '-f', 'per_page=100'], token)).items);
+  }
+  return items;
 }
 
 // names: `owner/repo` strings; me: the dashboard owner. Returns the raw response;

@@ -5,7 +5,7 @@
 import {
   activeProjects, branchUrl, buildModel, groupByCategory, hasWork, IDLE_DAYS, issueGroups, STALE_DAYS,
 } from './model.mjs';
-import { parseHeader, spliceAutoBlock, stubNote } from './notes.mjs';
+import { parseHeader, prHold, spliceAutoBlock, stubNote } from './notes.mjs';
 import { publicTodo, renderSiteData } from './site.mjs';
 
 const MD_SPECIAL = /[\\[\]<>*_`]/g;
@@ -48,6 +48,8 @@ const watchText = (w) => `[${w.repo}](${w.url}) (${[
 // The state words of a PR, in this order, and how a private repo counts them.
 const PR_STATES = [
   ['draft', (pr) => pr.isDraft, (n) => plural(n, 'draft')],
+  ['test first', (pr) => prHold(pr)?.kind === 'test', (n) => `${n} to test first`],
+  ['on hold', (pr) => prHold(pr)?.kind === 'hold', (n) => `${n} on hold`],
   ['merge conflict', (pr) => pr.mergeable === 'CONFLICTING', (n) => plural(n, 'merge conflict')],
   ['checks failing', (pr) => pr.checks === 'FAILURE' || pr.checks === 'ERROR', (n) => `${n} with checks failing`],
   ['checks pending', (pr) => pr.checks === 'PENDING' || pr.checks === 'EXPECTED', (n) => `${n} with checks pending`],
@@ -239,6 +241,15 @@ export function renderDashboard(model, { generatedAt, degradedReason, base, prob
   }
   if (!issues.total) out.push('', '_None._');
 
+  // Work that ChadFarrow opened in public repos of other accounts.
+  if (model.upstream.length) {
+    out.push('', `## Waiting on others (${model.upstream.length})`, '');
+    for (const i of model.upstream) {
+      out.push(line(itemLink(i, `${i.repo} #${i.number}`), [i.kind, `opened ${ago(i.createdAt, now)}`,
+        ...(i.isDraft ? ['draft'] : []), ...(i.comments ? [plural(i.comments, 'comment')] : [])]));
+    }
+  }
+
   // Projects with open work, by category.
   out.push('', '## Projects');
   const active = activeProjects(tracked);
@@ -364,10 +375,10 @@ export function renderAuditsReadme(files) {
 // listedPrivate: the repos whose To do note the .gitignore lists; they show counts only, as a private repo does.
 // roadmapFiles: the paths of the roadmaps/ notes that git does not ignore. No output shows them.
 export function buildOutputs({
-  owner, now, repos, stars, notes, auditFiles, degradedReason, watched, todoFiles, listedPrivate, roadmapFiles = [],
+  owner, now, repos, stars, notes, auditFiles, degradedReason, watched, todoFiles, listedPrivate, roadmapFiles = [], upstream = [],
 }) {
   const parsed = notes.map((n) => ({ ...n, header: parseHeader(n.text) }));
-  const model = buildModel({ repos, notes: parsed, now, owner, degraded: Boolean(degradedReason), watched, listedPrivate });
+  const model = buildModel({ repos, notes: parsed, now, owner, degraded: Boolean(degradedReason), watched, listedPrivate, upstream });
   const problems = [...model.problems];
   const files = new Map();
 

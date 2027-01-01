@@ -1,7 +1,7 @@
 // Pure data work: raw GraphQL pages → normalized repos → the model the renderers use.
 // Nothing here reads the clock, the disk or the network; `now` is passed in.
 
-import { parseHeader } from './notes.mjs';
+import { parseHeader, prGroup, prHold, stackedOn } from './notes.mjs';
 
 const DAY = 24 * 60 * 60 * 1000;
 export const IDLE_DAYS = 7;
@@ -49,6 +49,7 @@ export function normalizeRepos(pages) {
       mergeable: p.mergeable,
       checks: p.statusCheckRollup?.state ?? null,
       author: p.author?.login ?? 'ghost',
+      labels: (p.labels?.nodes ?? []).map((l) => l.name),
       forTargets: parseForMarkers(p.body),
     })),
     issuesTotal: r.issues.totalCount,
@@ -65,6 +66,24 @@ export function normalizeRepos(pages) {
     branchesTotal: r.refs.totalCount,
     branches: r.refs.nodes.map((b) => ({ name: b.name, committedDate: b.target?.committedDate ?? null })),
   }));
+}
+
+// The `fetchUpstream` items → the work that waits on another account, newest activity first.
+export function normalizeUpstream(items, owner) {
+  return items
+    .map((i) => ({
+      repo: i.repository_url.split('/').slice(-2).join('/'),
+      kind: i.pull_request ? 'PR' : 'issue',
+      number: i.number,
+      title: i.title,
+      url: i.html_url,
+      isDraft: Boolean(i.draft),
+      comments: i.comments,
+      createdAt: i.created_at,
+      updatedAt: i.updated_at,
+    }))
+    .filter((i) => !i.repo.toLowerCase().startsWith(`${owner.toLowerCase()}/`))
+    .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
 }
 
 // The `fetchWatched` response → Map<lower-case owner/repo, repo or null>. null means
@@ -92,7 +111,12 @@ const byName = (a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base
 const newest = (a, b) => (a.updatedAt < b.updatedAt ? 1 : a.updatedAt > b.updatedAt ? -1 : 0);
 
 // The state of a PR with nothing that names it: what a private repo keeps of each PR.
-const prState = (pr) => ({ isDraft: pr.isDraft, mergeable: pr.mergeable, checks: pr.checks });
+// `hold` is the kind of `prHold` and `waits` says that it is stacked on an open PR, never the words.
+const openNumbers = (prs) => new Set(prs.map((pr) => pr.number));
+const prState = (pr, open) => ({
+  isDraft: pr.isDraft, mergeable: pr.mergeable, checks: pr.checks,
+  hold: prHold(pr)?.kind ?? null, waits: open.has(stackedOn(pr)),
+});
 
 // notes: [{ file: 'repo.md', header }]. `degraded` means private repos are missing
 // from `repos`, so their notes must not be reported as orphans. watched: the
@@ -108,7 +132,7 @@ const prState = (pr) => ({ isDraft: pr.isDraft, mergeable: pr.mergeable, checks:
 // An item it opened for another project is `{ repo, kind, countsOnly: true }` there, and its
 // ready PRs are one `readyIdle` entry with a count.
 export function buildModel({
-  repos, notes, now, owner, degraded = false, watched = new Map(), listedPrivate = new Set(),
+  repos, notes, now, owner, degraded = false, watched = new Map(), listedPrivate = new Set(), upstream = [],
 }) {
   const problems = [];
   const lookup = new Map(repos.map((r) => [r.name.toLowerCase(), r.name]));
@@ -217,8 +241,7 @@ export function buildModel({
   const readyCounts = new Map();
   for (const { project, pr } of tracked
     .flatMap((p) => p.prs.map((pr) => ({ project: p, pr })))
-    .filter(({ pr }) => pr.author === owner && !pr.isDraft && pr.mergeable !== 'CONFLICTING'
-      && (pr.checks === null || pr.checks === 'SUCCESS')
+    .filter(({ project, pr }) => pr.author === owner && prGroup(pr, openNumbers(project.prs)) === 'ready'
       && now - new Date(pr.updatedAt) >= IDLE_DAYS * DAY)
     .sort((a, b) => a.pr.updatedAt.localeCompare(b.pr.updatedAt))) {
     const idleDays = Math.floor((now - new Date(pr.updatedAt)) / DAY);
@@ -238,7 +261,8 @@ export function buildModel({
   // Now that every list above is made, a private project keeps counts only.
   for (const p of projects) {
     if (!p.countsOnly) continue;
-    p.prStates = p.prs.map(prState);
+    const open = openNumbers(p.prs);
+    p.prStates = p.prs.map((pr) => prState(pr, open));
     p.prs = [];
     p.issues = [];
     p.orphanBranches = [];
@@ -248,7 +272,7 @@ export function buildModel({
 
   const stale = projects.filter((p) => p.stale).sort((a, b) => a.pushedAt.localeCompare(b.pushedAt));
 
-  return { owner, now, projects, index, readyIdle, stale, problems };
+  return { owner, now, projects, index, readyIdle, stale, problems, upstream };
 }
 
 // ---------- shared by the dashboard and the site data ----------

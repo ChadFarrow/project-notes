@@ -141,7 +141,7 @@ test('site data gives a private project counts and PR states, and no title, numb
   assert.deepEqual([p.prsTotal, p.issuesTotal, p.orphanBranchesTotal], [3, 2, 1]);
   assert.deepEqual([p.prs, p.issues, p.orphanBranches, p.openedElsewhere], [[], [], [], []]);
   assert.deepEqual(p.prStates.map((s) => s.isDraft), [false, false, true]);
-  assert.deepEqual(Object.keys(p.prStates[0]).sort(), ['checks', 'isDraft', 'mergeable']);
+  assert.deepEqual(Object.keys(p.prStates[0]).sort(), ['checks', 'hold', 'isDraft', 'mergeable', 'waits']);
   // An item it opened for a public project: the repo and the kind, nothing more.
   assert.deepEqual(project(data, 'app-one').openedElsewhere.find((e) => e.repo === 'secret-repo'),
     { repo: 'secret-repo', kind: 'PR', countsOnly: true });

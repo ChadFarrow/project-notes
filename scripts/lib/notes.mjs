@@ -634,3 +634,40 @@ export function todoMark(entry, titles, nowMs) {
   const text = days === 0 ? 'merged today' : days === 1 ? 'merged 1 day ago' : `merged ${days} days ago`;
   return { tone: days > 14 ? 'wait' : 'quiet', text };
 }
+
+// ---------- which PRs may merge ----------
+
+// Labels that mean "test this first", and labels that mean "do not merge yet", in any case and
+// with a space, `-` or `_` between the words.
+const TEST_LABELS = ['alpha', 'needs testing', 'needs test', 'to test', 'test in alpha'];
+const HOLD_LABELS = ['hold', 'on hold', 'do not merge', 'parked', 'blocked', 'wip'];
+const ALPHA_TITLE = /[([]alpha[)\]]|^alpha:/i;
+const TEST_TITLE = /\bfor chad to test\b/i;
+const HOLD_TITLE = /\b(?:do not|don['\u2019]t|not for) merge\b/i;
+
+// Why a PR must not merge yet, from its labels, its title and its draft state. → null, or
+// { kind: 'test' | 'hold' | 'draft', text }. A PR of a private repo has no labels and no title
+// here: `buildModel` stores the kind as `hold`.
+export function prHold(pr) {
+  if (pr.hold) return { kind: pr.hold, text: { test: 'Test first', hold: 'On hold', draft: 'Draft' }[pr.hold] };
+  const labels = (pr.labels || []).map((l) => l.toLowerCase().replace(/[\s_-]+/g, ' ').trim());
+  const title = pr.title || '';
+  if (labels.some((l) => l.includes('alpha') && TEST_LABELS.includes(l)) || ALPHA_TITLE.test(title)) return { kind: 'test', text: 'Test in alpha' };
+  if (labels.some((l) => TEST_LABELS.includes(l)) || TEST_TITLE.test(title)) return { kind: 'test', text: 'Test first' };
+  if (labels.some((l) => HOLD_LABELS.includes(l)) || HOLD_TITLE.test(title)) return { kind: 'hold', text: 'On hold' };
+  return pr.isDraft ? { kind: 'draft', text: 'Draft' } : null;
+}
+
+// "stacked on #94" in a title: the number of the PR that must merge first, or null.
+export function stackedOn(pr) {
+  const m = /\bstacked on #(\d+)/i.exec(pr.title || '');
+  return m ? Number(m[1]) : null;
+}
+
+// 'hold': do not merge. 'fix': a conflict, checks that fail or still run, or a PR below it in the
+// stack that is still open. 'ready': it can merge. `open`: the numbers of the repo's open PRs.
+export function prGroup(pr, open = new Set()) {
+  if (prHold(pr)) return 'hold';
+  if (pr.mergeable === 'CONFLICTING' || (pr.checks && pr.checks !== 'SUCCESS')) return 'fix';
+  return pr.waits || open.has(stackedOn(pr)) ? 'fix' : 'ready';
+}

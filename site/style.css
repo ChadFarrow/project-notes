@@ -167,6 +167,27 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.85; 
 .select { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 0.92rem; flex: 1 1 220px; }
 .select select { flex: 1; color: var(--ink); }
 
+/* ---------- the tabs ---------- */
+
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0 0; padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
+.tab { display: inline-flex; align-items: center; gap: 6px; flex: none; min-height: 40px; padding: 6px 12px; font-size: 0.95rem; white-space: nowrap; }
+.tab-count { color: var(--muted); }
+.tab[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 600; }
+.tab[aria-selected="true"] .tab-count { color: inherit; }
+#content:focus { outline: none; }
+.repo-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 24px; }
+.repo-head h2 { margin: 0; overflow-wrap: anywhere; }
+.repo-head h2 a { color: inherit; }
+.repo-head .edit-button { margin-right: 0; }
+
+/* The held PRs: a broken line round the panel, so they never look like the ones that can merge. */
+.group-hold .panel { background: transparent; border-style: dashed; border-color: var(--muted); }
+
+.marks { display: inline-flex; gap: 4px; margin-left: auto; }
+.mark { min-height: 32px; padding: 2px 10px; font-size: 0.85rem; background: transparent; color: var(--muted); }
+.mark[aria-pressed="true"].now { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.mark[aria-pressed="true"].later { background: var(--draft-soft); color: var(--ink); font-weight: 600; }
+
 /* ---------- lamps ---------- */
 
 .lamp {
@@ -219,7 +240,7 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.85; 
 .item-title { overflow-wrap: anywhere; }
 .item-title a { font-weight: 600; }
 .item-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 3px; color: var(--muted); font-size: 0.88rem; }
-.repo-tag { font-weight: 700; color: var(--ink); }
+.repo-tag { display: inline; min-height: 24px; padding: 0 6px; border-radius: 6px; font-size: 0.9rem; font-weight: 700; color: var(--ink); text-align: left; overflow-wrap: anywhere; }
 
 .panel {
   background: var(--surface);
@@ -384,6 +405,7 @@ code { font: 0.88em ui-monospace, SFMono-Regular, Menlo, monospace; background: 
 .steps li + li { margin-top: 6px; }
 
 @media (max-width: 560px) {
+  .tabs { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); position: relative; }
   h1 { font-size: 1.5rem; }
   .project-body { padding-left: 14px; }
   .sheet { width: 100vw; max-width: 100vw; max-height: 100dvh; height: 100dvh; margin: 0; border-radius: 0; border: 0; }

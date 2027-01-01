@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { normalizeRepos, normalizeWatched, parseForMarkers, buildModel, hasWork, issueGroups } from '../scripts/lib/model.mjs';
+import { normalizeRepos, normalizeUpstream, normalizeWatched, parseForMarkers, buildModel, hasWork, issueGroups } from '../scripts/lib/model.mjs';
 import { parseHeader } from '../scripts/lib/notes.mjs';
 
 const pages = JSON.parse(readFileSync(new URL('./fixtures/repos-pages.json', import.meta.url)));
@@ -110,6 +110,37 @@ test('readyIdle ignores PRs in untracked repos', () => {
   assert.deepEqual(readyNames(m), ['secret-repo ×1']);
 });
 
+test('readyIdle leaves out a PR that is on hold, and one stacked on an open PR', () => {
+  const held = structuredClone(pages);
+  const nodes = held[0].data.user.repositories.nodes.find((r) => r.name === 'app-one').pullRequests.nodes;
+  nodes.find((p) => p.number === 1).labels = { nodes: [{ name: 'hold' }] };
+  nodes.find((p) => p.number === 6).title = 'Second step (stacked on #1)';
+  const m = buildModel({ repos: normalizeRepos(held), notes: [], now: NOW, owner: 'ChadFarrow' });
+  assert.deepEqual(readyNames(m), ['secret-repo ×1']);
+});
+
+test('a private PR keeps the kind of its hold, never its label or its title', () => {
+  const held = structuredClone(pages);
+  const nodes = held[1].data.user.repositories.nodes.find((r) => r.name === 'secret-repo').pullRequests.nodes;
+  Object.assign(nodes.find((p) => p.number === 4), { title: 'Secret words (alpha)', labels: { nodes: [{ name: 'secret label' }] } });
+  const p = project(buildModel({ repos: normalizeRepos(held), notes: [], now: NOW, owner: 'ChadFarrow' }), 'secret-repo');
+  assert.equal(p.prStates.filter((s) => s.hold === 'test').length, 1);
+  assert.doesNotMatch(JSON.stringify(p), /Secret words|secret label/);
+});
+
+// ---------- work in other accounts ----------
+
+test('normalizeUpstream keeps the public facts, newest first, and drops the body and own repos', () => {
+  const item = (repo, number, updated, extra = {}) => ({
+    repository_url: `https://api.github.com/repos/${repo}`, number, title: `T${number}`, html_url: `https://github.com/${repo}/issues/${number}`,
+    comments: 1, body: 'Body text', created_at: '2026-09-01T00:00:00Z', updated_at: updated, ...extra,
+  });
+  const list = normalizeUpstream([item('a/b', 1, '2026-09-02T00:00:00Z'), item('chadfarrow/own', 2, '2026-09-09T00:00:00Z'),
+    item('c/d', 3, '2026-09-05T00:00:00Z', { pull_request: {}, draft: true })], 'ChadFarrow');
+  assert.deepEqual(list.map((i) => [i.repo, i.kind, i.number, i.isDraft]), [['c/d', 'PR', 3, true], ['a/b', 'issue', 1, false]]);
+  assert.ok(!JSON.stringify(list).includes('Body text'));
+});
+
 // ---------- Uses, Used by, For ----------
 
 test('uses resolves names without case and reports unknown and self names', () => {
@@ -151,9 +182,9 @@ test('a private project keeps counts and PR states, and no title or branch name'
   assert.deepEqual([p.prs, p.issues, p.orphanBranches], [[], [], []]);
   assert.deepEqual([p.prsTotal, p.issuesTotal, p.orphanBranchesTotal], [3, 2, 1]);
   assert.deepEqual(p.prStates, [
-    { isDraft: false, mergeable: 'MERGEABLE', checks: 'SUCCESS' },
-    { isDraft: false, mergeable: 'MERGEABLE', checks: 'SUCCESS' },
-    { isDraft: true, mergeable: 'CONFLICTING', checks: 'FAILURE' },
+    { isDraft: false, mergeable: 'MERGEABLE', checks: 'SUCCESS', hold: null, waits: false },
+    { isDraft: false, mergeable: 'MERGEABLE', checks: 'SUCCESS', hold: null, waits: false },
+    { isDraft: true, mergeable: 'CONFLICTING', checks: 'FAILURE', hold: 'draft', waits: false },
   ]);
   assert.ok(!JSON.stringify(p).match(/Secret|secret-(ready|draft|orphan)|Helper/), 'a title or branch name is left');
   assert.equal(project(model(), 'app-one').countsOnly, false);

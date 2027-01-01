@@ -290,10 +290,11 @@ const pick = (o, keys) => Object.fromEntries(keys.map((k) => [k, o[k]]));
 
 // What INDEX.md shows for every repo, tracked or not.
 const INDEX_FACTS = ['name', 'url', 'description', 'language', 'isFork', 'parent', 'isPrivate', 'category', 'track'];
-const PR_FIELDS = ['number', 'title', 'url', 'isDraft', 'createdAt', 'mergeable', 'checks', 'author', 'for'];
+const PR_FIELDS = ['number', 'title', 'url', 'isDraft', 'createdAt', 'mergeable', 'checks', 'author', 'labels', 'for'];
 const ISSUE_FIELDS = ['number', 'title', 'url', 'createdAt', 'author', 'comments', 'for'];
 const ELSEWHERE_FIELDS = ['repo', 'kind', 'number', 'title', 'url', 'createdAt'];
 const COUNTED_FIELDS = ['repo', 'kind', 'countsOnly'];
+const UPSTREAM_FIELDS = ['repo', 'kind', 'number', 'title', 'url', 'isDraft', 'comments', 'createdAt'];
 const WATCH_FIELDS = ['repo', 'url', 'isPrivate', 'prsTotal', 'issuesTotal', 'issuesMine'];
 
 const noteFileOf = (p) => p.noteFile ?? `${p.name}.md`;
@@ -364,6 +365,7 @@ export function renderSiteData(model, { generatedAt, generatedAtIso, degradedRea
       byProject: issues.byProject.map((g) => ({ repo: g.project.name, numbers: g.issues.map((i) => i.number) })),
       counted: issues.counted.map((g) => ({ repo: g.project.name, count: g.count })),
     },
+    upstream: model.upstream.map((i) => pick(i, UPSTREAM_FIELDS)),
     stale: model.stale.map((p) => ({ repo: p.name, pushedAt: p.pushedAt })),
     problems,
   };

@@ -11,8 +11,8 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { gitIgnored } from './lib/gitignored.mjs';
-import { fetchRepos, fetchStars, fetchWatched, pickToken, probeToken } from './lib/github.mjs';
-import { normalizeRepos, normalizeWatched } from './lib/model.mjs';
+import { fetchRepos, fetchStars, fetchUpstream, fetchWatched, pickToken, probeToken } from './lib/github.mjs';
+import { normalizeRepos, normalizeUpstream, normalizeWatched } from './lib/model.mjs';
 import { parseHeader, TODO_FILE } from './lib/notes.mjs';
 import { buildOutputs } from './lib/render.mjs';
 import { buildSiteFiles, siteDirProblem } from './lib/site.mjs';
@@ -57,6 +57,7 @@ const roadmapFiles = roadmapPaths.filter((rel) => !ignoredRoadmaps.has(rel)).sor
 // Fetch everything before writing anything: a failed fetch must leave the repo untouched.
 const repos = normalizeRepos(await fetchRepos(token, OWNER));
 const stars = await fetchStars(token, OWNER);
+const upstream = normalizeUpstream(await fetchUpstream(token, OWNER), OWNER);
 const watchNames = [...new Map(notes.flatMap((n) => parseHeader(n.text).watch).map((w) => [w.toLowerCase(), w])).values()];
 const watched = watchNames.length ? normalizeWatched(await fetchWatched(token, watchNames, OWNER), watchNames) : new Map();
 // A repo whose To do note the .gitignore lists is private to the dashboard as well: counts
@@ -76,6 +77,7 @@ const { files, problems, siteData } = buildOutputs({
   todoFiles,
   listedPrivate,
   roadmapFiles,
+  upstream,
 });
 
 let changed = 0;

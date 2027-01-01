@@ -4,7 +4,7 @@
 // Every string from GitHub goes into the page through textContent or a Text node,
 // never as HTML: PR and issue titles are written by other people.
 
-import { applyNoteForm, conflictingFields, diffNoteForm, groupTodo, matchCategory, readNoteForm, readTodoTitles, removeTodoItem, TODO_FILE, TODO_PLACES, todoFileUrlPath, todoMark, todoProjects, todoRefUrl, todoTitleQuery } from './lib/notes.js?v=__BUILD__';
+import { applyNoteForm, conflictingFields, diffNoteForm, groupTodo, matchCategory, prGroup, prHold, readNoteForm, readTodoTitles, removeTodoItem, stackedOn, TODO_FILE, TODO_PLACES, todoFileUrlPath, todoMark, todoProjects, todoRefUrl, todoTitleQuery } from './lib/notes.js?v=__BUILD__';
 
 const REPO = 'ChadFarrow/project-notes';
 const API = 'https://api.github.com';
@@ -29,10 +29,12 @@ const STATUS_FILTERS = [
   ['all', 'All PRs', null],
   ['conflict', 'Merge conflict', 'bad'],
   ['failing', 'Checks failing', 'bad'],
+  ['test', 'Test first', 'wait'],
+  ['hold', 'On hold', 'draft'],
   ['draft', 'Draft', 'draft'],
   ['ready', 'Ready', 'good'],
 ];
-const LAMP_WORDS = { bad: 'needs a fix', wait: 'checks running', draft: 'draft', good: 'ready' };
+const LAMP_WORDS = { bad: 'needs a fix', wait: 'checks running', draft: 'on hold', good: 'ready' };
 const TRACK_CHOICES = [
   ['yes', 'Show on the dashboard', null],
   ['upstream', 'Show, without branches or the stale warning', 'For a fork that you contribute upstream from.'],
@@ -126,6 +128,18 @@ function setStatus(el, tone, text) {
 
 // ---------- PR status ----------
 
+// Each PR gets its group once: 'ready', 'fix' (fix or wait first) or 'hold' (do not merge), and
+// `after`, the open PR that it is stacked on. The rules are in notes.mjs, shared with the sync.
+function markPrs() {
+  for (const p of data.projects) {
+    const open = new Set((p.prs || []).map((pr) => pr.number));
+    for (const pr of prList(p)) {
+      pr.group = prGroup(pr, open);
+      pr.after = open.has(stackedOn(pr)) ? stackedOn(pr) : null;
+    }
+  }
+}
+
 function prState(pr) {
   const conflict = pr.mergeable === 'CONFLICTING';
   const failing = pr.checks === 'FAILURE' || pr.checks === 'ERROR';
@@ -134,6 +148,9 @@ function prState(pr) {
   if (conflict) badges.push(['bad', 'Merge conflict']);
   if (failing) badges.push(['bad', 'Checks failing']);
   if (pending) badges.push(['wait', 'Checks running']);
+  const hold = prHold(pr);
+  if (pr.after) badges.push(['wait', `Merge #${pr.after} first`]);
+  if (hold && hold.kind !== 'draft') badges.push([hold.kind === 'test' ? 'wait' : 'draft', hold.text]);
   if (pr.isDraft) badges.push(['draft', 'Draft']);
   if (pr.checks === 'SUCCESS') badges.push(['good', 'Checks passing']);
   if (pr.author && pr.author !== data.owner) badges.push(['other', `By ${pr.author}`]);
@@ -141,8 +158,10 @@ function prState(pr) {
   if (conflict) kinds.push('conflict');
   if (failing) kinds.push('failing');
   if (pr.isDraft) kinds.push('draft');
-  if (!conflict && !failing && !pending && !pr.isDraft) kinds.push('ready');
-  const lamp = conflict || failing ? 'bad' : pending ? 'wait' : pr.isDraft ? 'draft' : 'good';
+  if (hold) kinds.push('hold');
+  if (hold?.kind === 'test') kinds.push('test');
+  if (pr.group === 'ready') kinds.push('ready');
+  const lamp = conflict || failing ? 'bad' : hold ? 'draft' : pr.group === 'ready' ? 'good' : 'wait';
   return { badges, kinds, lamp };
 }
 
@@ -154,16 +173,18 @@ const badgeList = (badges) => h('span', { class: 'badges' }, badges.map(([tone, 
 let data = null;
 let token = store.get('token', '');
 let readToken = store.get('readToken', '');
-const view = { q: '', status: 'all', category: 'all', ...store.get('view', {}) };
+const view = { q: '', status: 'all', category: 'all', tab: 'all', ...store.get('view', {}) };
 const todoView = { project: 'all', place: 'all', ...store.get('todoView', {}) };
 const opened = new Set(store.get('open', []));
+// Chad's own marks, 'now' or 'later', by `markKey`. They live in this browser only.
+const marks = store.get('marks', {});
 // Titles and states of the PRs the to-do list names. They live in this page's memory only:
 // a private repo's title must never reach a file. null = not loaded (no read token, or a failure).
 let todoTitles = null;
 let todoNote = null; // null, 'auth', or the reason the titles did not load
 let titleRun = 0;
 
-const saveView = () => store.set('view', { q: view.q, status: view.status, category: view.category });
+const saveView = () => store.set('view', { q: view.q, status: view.status, category: view.category, tab: view.tab });
 const saveTodoView = () => store.set('todoView', { project: todoView.project, place: todoView.place });
 const saveOpened = () => store.set('open', [...opened]);
 
@@ -190,6 +211,8 @@ async function start() {
     return;
   }
   hideRemovedTodos();
+  markPrs();
+  dropOldMarks();
   renderHeader();
   setupControls();
   renderContent();
@@ -295,13 +318,22 @@ const visibleActive = () => data.projects.filter((p) => hasWork(p) && matches(p)
 // ---------- the board ----------
 
 function renderContent() {
+  renderTabs();
+  const project = tabProject();
+  $('#board-controls').hidden = view.tab !== 'all';
+  if (project || view.tab === OTHERS) {
+    $('#content').replaceChildren(...(project ? repoPage(project) : othersPage()).filter(Boolean));
+    return;
+  }
   const byName = new Map(data.projects.map((p) => [p.name, p]));
   const visible = new Set(data.projects.filter((p) => p.track !== 'no' && matches(p)));
   const active = visibleActive();
 
-  const out = [todoSection(), h('h2', { text: 'Needs you now' }), readySection(visible, byName)];
+  const out = [h('h2', { text: 'Needs you now' }), nowSection(visible), ...prSections(visible)];
   if (view.status === 'all') out.push(issuesSection(visible, byName));
   else out.push(h('p', { class: 'note-line', text: 'Issues are hidden while a PR filter is on.' }));
+
+  out.push(todoSection());
 
   out.push(h('h2', { text: 'Projects' }));
   if (active.length) {
@@ -446,12 +478,16 @@ function todoNoteLine() {
   }
   return h('p', { class: 'note-line todo-note', text: `Titles did not load (${todoNote}).` });
 }
+// On a repo's tab the list holds that repo's sections only, and the two filters do not apply.
 function todoPanel() {
+  const project = tabProject();
+  const wanted = project ? { project: 'all', place: 'all' } : todoView;
   const panel = h('div', { class: 'panel', id: 'todo-panel' }, todoNoteLine());
-  const groups = groupTodo(data.todo || [], todoView);
+  const groups = groupTodo(project ? repoTodo(project) : data.todo || [], wanted)
+    .filter((g) => !project || g.items.length);
   if (!groups.some((g) => g.items.length)) panel.append(h('p', { class: 'empty', text: 'None.' }));
   for (const group of groups) {
-    if (!group.items.length && todoView.place !== 'all') continue;
+    if (!group.items.length && wanted.place !== 'all') continue;
     panel.append(h('p', { class: 'group-title', text: `${group.title} (${group.items.length})` }));
     if (!group.items.length) {
       panel.append(h('p', { class: 'empty todo-empty', text: 'None.' }));
@@ -482,7 +518,7 @@ function todoPanel() {
         list = h('ul', { class: 'list' });
         panel.append(list);
       }
-      const row = todoRow(top, todoView.project === 'all' ? section : null);
+      const row = todoRow(top, !project && wanted.project === 'all' ? section : null);
       if (subs.length) row.append(h('ul', { class: 'list todo-subs' }, subs.map((sub) => todoRow(sub))));
       list.append(row);
     }
@@ -490,9 +526,8 @@ function todoPanel() {
   return panel;
 }
 function todoSection() {
-  const heading = h('h2', { text: 'To do' });
   const sections = data.todo || [];
-  if (!sections.length) return h('section', { id: 'todo-list' }, heading, h('p', { class: 'empty', text: 'None.' }));
+  if (!sections.length) return h('section', { id: 'todo-list' }, h('h2', { text: 'To do' }), h('p', { class: 'empty', text: 'None.' }));
   const projects = todoProjects(sections);
   if (todoView.project !== 'all' && !projects.some((p) => p.title === todoView.project)) todoView.project = 'all';
   if (todoView.place !== 'all' && !TODO_PLACES[todoView.place]) todoView.place = 'all';
@@ -510,48 +545,228 @@ function todoSection() {
     Object.entries(TODO_PLACES).map(([key, [mark, name]]) => h('option', { value: key, text: `${mark} ${name}` })));
   place.value = todoView.place;
   place.addEventListener('change', () => { todoView.place = place.value; redraw(); });
-  return h('section', { id: 'todo-list' }, heading,
-    h('div', { class: 'todo-filters' }, project, place), todoPanel());
+  // Closed at first: each repo's tab shows its own part, and the whole list is long.
+  const items = groupTodo(sections).flatMap((g) => g.items).filter(({ top }) => top.type === 'item').length;
+  return fold('todo', `To do (${items})`, h('section', { id: 'todo-list' },
+    h('div', { class: 'todo-filters' }, project, place), todoPanel()));
 }
 
-// A private repo's ready PRs are one row: a count (`count`), and the idle days of the newest
-// (`minIdleDays`) and the oldest (`idleDays`).
-const idleText = (r) => (r.count > 1 && r.minIdleDays !== r.idleDays
-  ? `idle ${r.minIdleDays} to ${plural(r.idleDays, 'day')}` : `idle ${plural(r.idleDays, 'day')}`);
+const GROUPS = [
+  ['ready', 'Ready to merge'],
+  ['fix', 'Fix or wait first'],
+  ['hold', 'On hold: do not merge'],
+];
 
-function readySection(visible, byName) {
-  const rows = data.readyIdle
-    .map((r) => {
-      const project = byName.get(r.repo);
-      return { ...r, project, pr: project && !r.count ? (project.prs || []).find((x) => x.number === r.number) : null };
-    })
-    .filter((r) => (r.pr || r.count) && visible.has(r.project))
-    // Every PR in a count row is ready: not a draft, no conflict, checks passing or none.
-    .filter((r) => view.status === 'all' || (r.pr ? prState(r.pr).kinds : ['ready']).includes(view.status));
-  const total = rows.reduce((n, r) => n + (r.pr ? 1 : r.count), 0);
-  const title = h('h3', { text: `Ready to merge, idle ${data.thresholds.idleDays}+ days (${total})` });
-  if (!rows.length) return h('section', {}, title, h('p', { class: 'empty', text: 'None.' }));
-  return h('section', {}, title, h('div', { class: 'panel' }, h('ul', { class: 'list' }, rows.map((r) => h('li', { class: 'item' },
-    lamp('good', 'ready'),
-    h('div', {},
-      h('div', { class: 'item-title' }, h('span', { class: 'repo-tag', text: r.repo }), ' ',
-        r.pr ? h('a', { href: r.pr.url }, `#${r.pr.number} ${r.pr.title}`)
-          : h('a', { href: `${r.project.url}/pulls` }, plural(r.count, 'PR'))),
-      h('div', { class: 'item-meta' },
-        h('span', { text: idleText(r) }),
-        badgeList(!r.pr ? [['draft', 'Private repo: counts only']]
-          : r.pr.checks === 'SUCCESS' ? [['good', 'Checks passing']] : [['draft', 'No checks']]))))))));
+// ---------- Now and Later ----------
+
+const markKey = (repo, kind, number) => `${repo}#${kind}${number}`;
+
+// A mark goes when its item is no longer open. A degraded run does not know the private repos,
+// and it also lists no item of them, so nothing is lost there.
+function dropOldMarks() {
+  const open = new Set(data.projects.flatMap((p) => [
+    ...(p.prs || []).map((x) => markKey(p.name, 'PR', x.number)),
+    ...(p.issues || []).map((x) => markKey(p.name, 'issue', x.number))]));
+  for (const key of Object.keys(marks)) if (!open.has(key)) delete marks[key];
+  store.set('marks', marks);
 }
 
-function issueItem(issue, extra = []) {
+function markButtons(repo, kind, item) {
+  const key = markKey(repo, kind, item.number);
+  return h('span', { class: 'marks', role: 'group', 'aria-label': `Your mark for #${item.number}` },
+    [['now', 'Now'], ['later', 'Later']].map(([value, word]) => h('button', {
+      type: 'button', class: `mark ${value}`, 'aria-pressed': String(marks[key] === value), 'data-mark': `${value}:${key}`,
+      onclick: () => {
+        if (marks[key] === value) delete marks[key];
+        else marks[key] = value;
+        store.set('marks', marks);
+        const top = window.scrollY;
+        renderContent();
+        window.scrollTo(0, top);
+        document.querySelector(`[data-mark="${CSS.escape(`${value}:${key}`)}"]`)?.focus({ preventScroll: true });
+      },
+    }, word)));
+}
+
+// Now first, Later last, and the rest in between, each in its old order.
+const markRank = (key) => ({ now: 0, later: 2 }[marks[key]] ?? 1);
+const byMark = (repo, kind, items) => [...items]
+  .sort((a, b) => markRank(markKey(repo, kind, a.number)) - markRank(markKey(repo, kind, b.number)));
+
+// ---------- the PRs by group ----------
+
+const repoTag = (p) => h('button', { type: 'button', class: 'repo-tag', title: `Open the ${p.name} tab`, onclick: () => openTab(p.name) }, p.name);
+
+function prItem(p, pr, { tag = false } = {}) {
+  const s = prState(pr);
+  const meta = [badgeList(s.badges), h('span', { text: `opened ${ago(pr.createdAt)}` })];
+  const idle = data.readyIdle.find((r) => r.repo === p.name && r.number === pr.number);
+  if (idle) meta.push(h('span', { text: `idle ${plural(idle.idleDays, 'day')}` }));
+  if (pr.for.length) meta.push(h('span', { text: `for ${pr.for.join(', ')}` }));
+  return h('li', { class: 'item', 'data-pr': `${p.name}#${pr.number}` }, lamp(s.lamp, LAMP_WORDS[s.lamp]),
+    h('div', {}, h('div', { class: 'item-title' }, tag ? [repoTag(p), ' '] : null,
+      h('a', { href: pr.url }, `#${pr.number} ${pr.title}`)),
+    h('div', { class: 'item-meta' }, meta, markButtons(p.name, 'PR', pr))));
+}
+
+// A private repo's PRs of one group: one row with a count, and a link to the list on GitHub.
+function countedPrs(p, prs, { tag = false } = {}) {
+  const tests = prs.filter((pr) => prHold(pr)?.kind === 'test').length;
+  const fixes = prs.filter((pr) => prState(pr).lamp === 'bad').length;
+  const badges = [['draft', 'Private repo: counts only']];
+  if (tests) badges.push(['wait', `${tests} to test first`]);
+  if (fixes) badges.push(['bad', `${fixes} with a conflict or failing checks`]);
+  return h('li', { class: 'item' }, lamp({ ready: 'good', fix: 'wait', hold: 'draft' }[prs[0].group]),
+    h('div', {}, h('div', { class: 'item-title' }, tag ? [repoTag(p), ' '] : null, h('a', { href: `${p.url}/pulls` }, plural(prs.length, 'PR'))),
+      h('div', { class: 'item-meta' }, badgeList(badges))));
+}
+
+function groupRows(p, group, options) {
+  const q = view.q.trim().toLowerCase();
+  const prs = prList(p).filter((pr) => pr.group === group && (view.status === 'all' || prState(pr).kinds.includes(view.status)));
+  if (p.countsOnly) return { count: prs.length, rows: prs.length ? [countedPrs(p, prs, options)] : [] };
+  // A search for a repo's name shows all its PRs; any other search shows the PRs that match.
+  const found = !q || p.name.toLowerCase().includes(q) ? prs : prs.filter((pr) => `#${pr.number} ${pr.title}`.toLowerCase().includes(q));
+  return { count: found.length, rows: byMark(p.name, 'PR', found).map((pr) => prItem(p, pr, options)) };
+}
+
+// A part of a page that closes. It stays as the reader left it, and a filter or a search opens it.
+function fold(key, title, content, className = '') {
+  const details = h('details', { class: `more-section ${className}`, open: store.get(`section:${key}`, false) || filtering() },
+    h('summary', {}, title), content);
+  details.addEventListener('toggle', () => { if (!filtering()) store.set(`section:${key}`, details.open); });
+  return details;
+}
+
+// The All tab: the PRs of every repo, by group. The held ones are closed, so they never sit
+// between the ones that can merge.
+function prSections(visible) {
+  return GROUPS.map(([group, words]) => {
+    const parts = [...visible].map((p) => groupRows(p, group, { tag: true }));
+    const count = parts.reduce((n, x) => n + x.count, 0);
+    const panel = count ? h('div', { class: 'panel' }, h('ul', { class: 'list' }, parts.map((x) => x.rows)))
+      : h('p', { class: 'empty', text: 'None.' });
+    if (group === 'hold' && count) return fold('held', `${words} (${count})`, panel, 'group-hold');
+    return h('section', { class: `group-${group}` }, h('h3', { text: `${words} (${count})` }), panel);
+  });
+}
+
+// What Chad marked Now, from every repo.
+function nowSection(visible) {
+  if (view.status !== 'all') return null;
+  const rows = [...visible].flatMap((p) => [
+    ...(p.prs || []).filter((x) => marks[markKey(p.name, 'PR', x.number)] === 'now').map((pr) => prItem(p, pr, { tag: true })),
+    ...(p.issues || []).filter((x) => marks[markKey(p.name, 'issue', x.number)] === 'now').map((i) => issueItem(i, [repoTag(p), ' '], p.name))]);
+  return rows.length ? h('section', { id: 'now-list' }, h('h3', { text: `Working on now (${rows.length})` }),
+    h('div', { class: 'panel' }, h('ul', { class: 'list' }, rows))) : null;
+}
+
+// ---------- the tabs ----------
+
+const OTHERS = '\u0000others';
+const openCount = (p) => p.prsTotal + p.issuesTotal;
+const tabProjects = () => data.projects.filter((p) => p.track !== 'no' && openCount(p));
+const tabProject = () => tabProjects().find((p) => p.name === view.tab) || null;
+
+function openTab(tab, { focus = false } = {}) {
+  view.tab = tab;
+  saveView();
+  renderContent();
+  const button = $('#tabs [aria-selected="true"]');
+  if (focus) button?.focus({ preventScroll: true });
+  const top = $('#tabs').getBoundingClientRect().top;
+  if (top < 0) window.scrollBy(0, top);
+}
+
+// One tab for each repo with an open PR or issue, in the order of the newest work. A green lamp
+// says that the repo has a PR that can merge now.
+function renderTabs() {
+  const others = data.upstream || [];
+  const list = [{ id: 'all', name: 'All', count: data.totals.prs + data.totals.issues },
+    ...tabProjects().map((p) => ({ id: p.name, name: p.name, count: openCount(p), ready: prList(p).filter((pr) => pr.group === 'ready').length })),
+    ...(others.length ? [{ id: OTHERS, name: 'Waiting on others', count: others.length }] : [])];
+  if (!list.some((t) => t.id === view.tab)) view.tab = 'all';
+  const bar = $('#tabs');
+  const left = bar.scrollLeft;
+  bar.hidden = false;
+  bar.replaceChildren(...list.map((t, i) => h('button', {
+    type: 'button', role: 'tab', class: 'tab', 'data-tab': t.id === OTHERS ? 'others' : t.id, 'aria-controls': 'content',
+    'aria-selected': String(t.id === view.tab), tabindex: t.id === view.tab ? '0' : '-1',
+    onclick: () => openTab(t.id, { focus: true }),
+    onkeydown: (e) => {
+      const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: list.length - 1 }[e.key];
+      if (to === undefined) return;
+      e.preventDefault();
+      openTab(list[(to + list.length) % list.length].id, { focus: true });
+    },
+  }, t.ready ? lamp('good', `${t.ready} ready to merge`) : null, h('span', { text: t.name }), ' ', h('span', { class: 'tab-count', text: `(${t.count})` }),
+  t.ready ? h('span', { class: 'visually-hidden', text: `, ${t.ready} ready to merge` }) : null)));
+  bar.scrollLeft = left;
+  const on = bar.querySelector('[aria-selected="true"]');
+  if (on.offsetLeft < bar.scrollLeft || on.offsetLeft + on.offsetWidth > bar.scrollLeft + bar.clientWidth) bar.scrollLeft = on.offsetLeft - 16;
+}
+
+// The to-do sections whose items belong to this repo.
+const repoTodo = (p) => (data.todo || []).filter((s) => s.entries.some((e) => e.repo === `${data.owner}/${p.name}`));
+
+function repoPage(p) {
+  const q = view.q.trim().toLowerCase();
+  const out = [h('div', { class: 'repo-head' }, h('h2', {}, h('a', { href: p.url }, p.name)),
+    h('button', { type: 'button', class: 'quiet-button edit-button', 'aria-label': `Edit ${p.name}`, onclick: () => openEditor(p) }, 'Edit')),
+  repoFacts(p)];
+  for (const [group, words] of GROUPS) {
+    const { count, rows } = groupRows(p, group);
+    out.push(h('section', { class: `group-${group}` }, h('h3', { text: `${words} (${count})` }),
+      rows.length ? h('div', { class: 'panel' }, h('ul', { class: 'list' }, rows)) : null));
+  }
+  if (p.prsTotal > prList(p).length) out.push(h('p', { class: 'note-line' }, h('a', { href: `${p.url}/pulls` }, `All ${p.prsTotal} PRs on GitHub`)));
+  if (view.status !== 'all') {
+    out.push(h('p', { class: 'note-line', text: 'Issues and the to-do list are hidden while a PR filter is on.' }));
+    return out;
+  }
+  const issues = byMark(p.name, 'issue', p.issues).filter((i) => !q || p.name.toLowerCase().includes(q) || `#${i.number} ${i.title}`.toLowerCase().includes(q));
+  const issueRows = p.countsOnly && p.issuesTotal ? [countedIssues(p)] : issues.map((i) => issueItem(i, [], p.name));
+  out.push(h('section', {}, h('h3', { text: `Open issues (${p.countsOnly ? p.issuesTotal : issues.length})` }),
+    issueRows.length ? h('div', { class: 'panel' }, h('ul', { class: 'list' }, issueRows)) : h('p', { class: 'empty', text: 'None.' })));
+  if (repoTodo(p).length) out.push(h('section', { id: 'todo-list' }, h('h3', { text: 'To do' }), todoPanel()));
+  const elsewhere = elsewhereItems(p);
+  if (elsewhere.length) out.push(h('section', {}, h('h3', { text: 'Opened elsewhere for this project' }), h('div', { class: 'panel' }, h('ul', { class: 'list' }, elsewhere))));
+  const branches = p.countsOnly && branchCount(p)
+    ? [h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }), h('a', { href: `${p.url}/branches` }, 'The list is on GitHub'))]
+    : branchItems(p);
+  if (branches.length) out.push(fold('branches', `Branches with no PR (${branchCount(p)})`, h('div', { class: 'panel' }, h('ul', { class: 'list' }, branches))));
+  return out;
+}
+
+// What Chad opened in other accounts' public repos: the next step is theirs.
+function othersPage() {
+  const q = view.q.trim().toLowerCase();
+  const items = (data.upstream || []).filter((i) => !q || `${i.repo} #${i.number} ${i.title}`.toLowerCase().includes(q));
+  const part = (kind, title) => {
+    const rows = items.filter((i) => i.kind === kind);
+    return h('section', {}, h('h3', { text: `${title} (${rows.length})` }), rows.length ? h('div', { class: 'panel' }, h('ul', { class: 'list' },
+      rows.map((i) => h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }),
+        h('div', {}, h('div', { class: 'item-title' }, h('a', { href: i.url }, `${i.repo} #${i.number} ${i.title}`)),
+          h('div', { class: 'item-meta' }, i.isDraft ? badgeList([['draft', 'Draft']]) : null, h('span', { text: `opened ${ago(i.createdAt)}` }),
+            i.comments ? h('span', { text: plural(i.comments, 'comment') }) : null)))))) : h('p', { class: 'empty', text: 'None.' }));
+  };
+  return [h('h2', { text: 'Waiting on others' }), h('p', { class: 'note-line', text: 'You opened these in public repos of other people. The PR filters do not apply here.' }),
+    part('PR', 'PRs'), part('issue', 'Issues')];
+}
+
+function issueItem(issue, extra = [], repo = null) {
   const meta = [h('span', { text: `opened ${ago(issue.createdAt)}` })];
   if (issue.author && issue.author !== data.owner) meta.push(h('span', { text: `by ${issue.author}` }));
   if (issue.comments) meta.push(h('span', { text: plural(issue.comments, 'comment') }));
   if (issue.for && issue.for.length) meta.push(h('span', { text: `for ${issue.for.join(', ')}` }));
   return h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }),
     h('div', {}, h('div', { class: 'item-title' }, ...extra, h('a', { href: issue.url }, `#${issue.number} ${issue.title}`)),
-      h('div', { class: 'item-meta' }, meta)));
+      h('div', { class: 'item-meta' }, meta, repo ? markButtons(repo, 'issue', issue) : null)));
 }
+
+const countedIssues = (p) => h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }),
+  h('div', {}, h('div', { class: 'item-title' }, h('a', { href: `${p.url}/issues` }, plural(p.issuesTotal, 'open issue'))),
+    h('div', { class: 'item-meta', text: COUNTS_ONLY })));
 
 function issuesSection(visible, byName) {
   const shared = data.issues.shared.filter((g) => g.items.some((i) => visible.has(byName.get(i.repo))));
@@ -564,8 +779,8 @@ function issuesSection(visible, byName) {
     .filter((g) => g.project && visible.has(g.project));
   const count = shared.reduce((n, g) => n + g.items.length, 0)
     + groups.reduce((n, g) => n + g.numbers.length, 0) + counted.reduce((n, g) => n + g.count, 0);
-  const title = h('h3', { text: `Open issues (${count})` });
-  if (!count) return h('section', {}, title, h('p', { class: 'empty', text: 'None.' }));
+  const title = `Open issues (${count})`;
+  if (!count) return h('section', {}, h('h3', { text: title }), h('p', { class: 'empty', text: 'None.' }));
 
   const panel = h('div', { class: 'panel' });
   if (shared.length) {
@@ -576,15 +791,12 @@ function issuesSection(visible, byName) {
   }
   for (const g of groups) {
     const issues = g.numbers.map((n) => g.project.issues.find((i) => i.number === n)).filter(Boolean);
-    panel.append(h('p', { class: 'group-title', text: g.project.name }), h('ul', { class: 'list' }, issues.map((i) => issueItem(i))));
+    panel.append(h('p', { class: 'group-title', text: g.project.name }), h('ul', { class: 'list' }, issues.map((i) => issueItem(i, [], g.project.name))));
   }
   for (const g of counted) {
-    panel.append(h('p', { class: 'group-title', text: g.project.name }), h('ul', { class: 'list' }, h('li', { class: 'item' },
-      h('span', { class: 'dot', 'aria-hidden': 'true' }),
-      h('div', {}, h('div', { class: 'item-title' }, h('a', { href: `${g.project.url}/issues` }, plural(g.count, 'open issue'))),
-        h('div', { class: 'item-meta', text: COUNTS_ONLY })))));
+    panel.append(h('p', { class: 'group-title', text: g.project.name }), h('ul', { class: 'list' }, countedIssues(g.project)));
   }
-  return h('section', {}, title, panel);
+  return fold('issues', title, panel);
 }
 
 function countsText(p) {
@@ -635,8 +847,7 @@ function projectRow(p) {
     body);
 }
 
-function projectDetails(p, states) {
-  const parts = [];
+function repoFacts(p) {
   const facts = [];
   if (p.uses.length) {
     facts.push(h('span', {}, h('strong', { text: 'Uses ' }), p.uses.map((u, i) => [i ? ', ' : '', u.name,
@@ -648,8 +859,48 @@ function projectDetails(p, states) {
       h('a', { href: w.url }, w.repo), ` (${[w.isPrivate ? 'private' : '', workText(w) || 'no open work',
         w.issuesMine ? `${w.issuesMine} opened by you` : ''].filter(Boolean).join(' · ')})`])));
   }
-  if (facts.length) parts.push(h('p', { class: 'facts' }, facts.map((f, i) => [i ? '. ' : '', f]), '.'));
+  return facts.length ? h('p', { class: 'facts' }, facts.map((f, i) => [i ? '. ' : '', f]), '.') : null;
+}
 
+// What other repos opened for this project, and its branches with no PR.
+function elsewhereItems(p) {
+  const items = [];
+  const counted = new Map();
+  for (const e of p.openedElsewhere) {
+    if (e.countsOnly) {
+      // Opened in a private repo: counted by repo below, with no title.
+      if (!counted.has(e.repo)) counted.set(e.repo, { PR: 0, issue: 0 });
+      counted.get(e.repo)[e.kind]++;
+      continue;
+    }
+    items.push(h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }),
+      h('div', {}, h('div', { class: 'item-title' }, h('a', { href: e.url }, `${e.repo} #${e.number} ${e.title}`)),
+        h('div', { class: 'item-meta' }, h('span', { text: `${e.kind} opened in ${e.repo} for this project, ${ago(e.createdAt)}` })))));
+  }
+  for (const [repo, n] of [...counted].sort(([a], [b]) => a.localeCompare(b))) {
+    items.push(h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }),
+      h('div', {}, h('div', { class: 'item-title', text: `${repo}: ${[n.PR ? plural(n.PR, 'PR') : '', n.issue ? plural(n.issue, 'issue') : ''].filter(Boolean).join(', ')}` }),
+        h('div', { class: 'item-meta', text: `Opened in ${repo} for this project. ${COUNTS_ONLY}` }))));
+  }
+  return items;
+}
+
+function branchItems(p) {
+  const items = [];
+  for (const b of p.orphanBranches.slice(0, MAX_BRANCHES)) {
+    items.push(h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }),
+      h('div', {}, h('div', { class: 'item-title' }, 'Branch ', h('a', { href: b.url }, h('code', { text: b.name }))),
+        h('div', { class: 'item-meta', text: 'No PR' }))));
+  }
+  if (p.orphanBranches.length > MAX_BRANCHES) {
+    items.push(h('li', { class: 'item' }, h('span'), h('a', { href: noteUrl(p) },
+      `${plural(p.orphanBranches.length - MAX_BRANCHES, 'more branch', 'more branches')} in the note`)));
+  }
+  return items;
+}
+
+function projectDetails(p, states) {
+  const parts = [repoFacts(p)].filter(Boolean);
   const items = [];
   if (p.countsOnly) {
     // A private repo: its counts, each a link to its list on GitHub, and the PR states as counts.
@@ -665,41 +916,10 @@ function projectDetails(p, states) {
     }
   }
   const shown = p.countsOnly ? [] : view.status === 'all' ? states : states.filter(({ s }) => s.kinds.includes(view.status));
-  for (const { pr, s } of shown) {
-    const meta = [badgeList(s.badges), h('span', { text: `opened ${ago(pr.createdAt)}` })];
-    if (pr.for.length) meta.push(h('span', { text: `for ${pr.for.join(', ')}` }));
-    items.push(h('li', { class: 'item' }, lamp(s.lamp, LAMP_WORDS[s.lamp]),
-      h('div', {}, h('div', { class: 'item-title' }, h('a', { href: pr.url }, `#${pr.number} ${pr.title}`)),
-        h('div', { class: 'item-meta' }, meta))));
-  }
+  for (const { pr } of shown) items.push(prItem(p, pr));
   if (view.status === 'all') {
-    for (const issue of p.issues) items.push(issueItem(issue, [h('span', { class: 'badge', text: 'Issue' }), ' ']));
-    const counted = new Map();
-    for (const e of p.openedElsewhere) {
-      if (e.countsOnly) {
-        // Opened in a private repo: counted by repo below, with no title.
-        if (!counted.has(e.repo)) counted.set(e.repo, { PR: 0, issue: 0 });
-        counted.get(e.repo)[e.kind]++;
-        continue;
-      }
-      items.push(h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }),
-        h('div', {}, h('div', { class: 'item-title' }, h('a', { href: e.url }, `${e.repo} #${e.number} ${e.title}`)),
-          h('div', { class: 'item-meta' }, h('span', { text: `${e.kind} opened in ${e.repo} for this project, ${ago(e.createdAt)}` })))));
-    }
-    for (const [repo, n] of [...counted].sort(([a], [b]) => a.localeCompare(b))) {
-      items.push(h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }),
-        h('div', {}, h('div', { class: 'item-title', text: `${repo}: ${[n.PR ? plural(n.PR, 'PR') : '', n.issue ? plural(n.issue, 'issue') : ''].filter(Boolean).join(', ')}` }),
-          h('div', { class: 'item-meta', text: `Opened in ${repo} for this project. ${COUNTS_ONLY}` }))));
-    }
-    for (const b of p.orphanBranches.slice(0, MAX_BRANCHES)) {
-      items.push(h('li', { class: 'item' }, h('span', { class: 'dot', 'aria-hidden': 'true' }),
-        h('div', {}, h('div', { class: 'item-title' }, 'Branch ', h('a', { href: b.url }, h('code', { text: b.name }))),
-          h('div', { class: 'item-meta', text: 'No PR' }))));
-    }
-    if (p.orphanBranches.length > MAX_BRANCHES) {
-      items.push(h('li', { class: 'item' }, h('span'), h('a', { href: noteUrl(p) },
-        `${plural(p.orphanBranches.length - MAX_BRANCHES, 'more branch', 'more branches')} in the note`)));
-    }
+    for (const issue of p.issues) items.push(issueItem(issue, [h('span', { class: 'badge', text: 'Issue' }), ' '], p.name));
+    items.push(...elsewhereItems(p), ...branchItems(p));
   }
   if (items.length) parts.push(h('ul', { class: 'list' }, items));
   return parts;
