@@ -94,6 +94,8 @@ Questions for a design session with Chad.
 
 Milestones, newest first. Older work is in the merged PRs.
 
+- 2027-01-01, on alpha only, in the UI batch https://github.com/ChadFarrow/boostmebitch/pull/1167: "Try all again once" goes on when one receiver fails with an odd error, and an empty wallet keeps the list https://github.com/ChadFarrow/boostmebitch/pull/1163
+- 2027-01-01, in the UI batch (alpha and beta): the channel that names the song of a live show opens again at PLAY and at a return to the app, and the playback log has its times https://github.com/ChadFarrow/boostmebitch/pull/1165
 - 2027-01-01, on alpha only: the app asks "You were listening to this on another device. Pick up where you left off?" before it takes the other device's episode (https://github.com/ChadFarrow/boostmebitch/pull/1166, in the UI batch https://github.com/ChadFarrow/boostmebitch/pull/1167). The PR lists what the other sites still need
 - 2027-01-01: the UI batch https://github.com/ChadFarrow/boostmebitch/pull/1155 is on `main`, so on boostmebitch.com and boostmebuddy.com. Streaming sats pays per minute or per track ([#1142](https://github.com/ChadFarrow/boostmebitch/pull/1142)), and the meter counts only what arrived and names who got nothing ([#1162](https://github.com/ChadFarrow/boostmebitch/pull/1162)). The own relay, clips, the synced bookmarks and the record of a streamed payment stay on alpha
 - 2027-01-01, on alpha only: "Did not arrive" in Settings › Wallet and payments lists the shares of streamed payments that did not arrive, with one button that tries them all one time https://github.com/ChadFarrow/boostmebitch/pull/1162
