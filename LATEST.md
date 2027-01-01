@@ -1,6 +1,6 @@
-# Dashboard — 2027-01-01 18:16 UTC
+# Dashboard — 2027-01-01 18:21 UTC
 
-30 open PRs · 16 open issues · 288 branches with no PR · 53 tracked repos (12 not tracked)
+29 open PRs · 16 open issues · 288 branches with no PR · 53 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -95,13 +95,12 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-5 PRs · 2 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
+4 PRs · 2 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
 
 - PR [#1167 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1167) — opened 1 hour ago · draft
-- PR [#1163 The second try of streamed shares: an address's own text stops nothing (alpha)](https://github.com/ChadFarrow/boostmebitch/pull/1163) — opened 3 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 15 days ago · draft
-- PR [#1164 The window of one show: nothing is locked, and "Use default amounts" is a button](https://github.com/ChadFarrow/boostmebitch/pull/1164) — opened 1 hour ago · draft
-- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 42 days ago · draft
+- PR [#1164 The window of one show: nothing is locked, and "Use default amounts" is a button](https://github.com/ChadFarrow/boostmebitch/pull/1164) — opened 2 hours ago · draft
+- PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 42 days ago · draft · merge conflict
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 11 days ago
 - Opened elsewhere: [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 26 days ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
