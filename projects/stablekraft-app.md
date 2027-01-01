@@ -24,9 +24,10 @@ Stablekraft application
 - **Uses:** [msp-podping-service](msp-podping-service.md) (no open work), [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [lnurl-test-feed](lnurl-test-feed.md) (no open work)
 - **Used by:** [boostmebitch](boostmebitch.md), [PC20-Nostr](PC20-Nostr.md)
 
-### Pull requests (1)
+### Pull requests (2)
 
-- [#424 Skill auth-and-security: a limit counts on x-real-ip](https://github.com/ChadFarrow/stablekraft-app/pull/424) — opened 2026-12-31 · draft · checks pending
+- [#427 Keysend works with every wallet that offers it over Nostr Wallet Connect](https://github.com/ChadFarrow/stablekraft-app/pull/427) — opened 2027-01-01 · draft
+- [#426 Another account that signs in starts with no wallet and the default boost settings](https://github.com/ChadFarrow/stablekraft-app/pull/426) — opened 2027-01-01 · draft
 
 ### Branches with no open PR (2)
 
