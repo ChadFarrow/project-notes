@@ -1,3 +1,6 @@
+- [ ] Before merge: #1163 "Try all again once" on alpha: an empty wallet keeps the list, and an error at one receiver does not stop the others. It is payment code, so the merge into `ui-batch` is yours
+  - [ ] Computer: read the three rules in the PR text. If they are right, remove the `hold` label, mark it ready and merge it into `ui-batch`
+
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
