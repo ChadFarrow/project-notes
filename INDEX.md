@@ -92,6 +92,7 @@ One note per repository in [`projects/`](projects/). The [dashboard](LATEST.md) 
 - [registry-of-kinds](projects/registry-of-kinds.md) - No description (`JavaScript`) · fork
 - [shrincs.review](projects/shrincs.review.md) - No description (`TypeScript`) · fork
 - [small-group-scoop](projects/small-group-scoop.md) · fork · private
+- [software-overview](projects/software-overview.md) · private
 - [sovereign-feeds](projects/sovereign-feeds.md) · private
 - [vibe-kit](projects/vibe-kit.md) · private
 - [zap-tag](projects/zap-tag.md) · private

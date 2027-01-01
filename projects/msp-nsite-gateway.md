@@ -29,5 +29,7 @@ To start it again, when a musician asks for nsite feeds (Chad's steps take about
 
 - **Repo:** [ChadFarrow/msp-nsite-gateway](https://github.com/ChadFarrow/msp-nsite-gateway) · Shell
 
-_No open work._
+### Pull requests (1)
+
+- [#3 Bump hzrd149/nsite-gateway from \`ef34889\` to \`41d8735\`](https://github.com/ChadFarrow/msp-nsite-gateway/pull/3) — opened 2027-01-01 · by dependabot
 <!-- AUTO:END -->

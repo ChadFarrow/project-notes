@@ -35,15 +35,16 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (no open work)
 
-### Pull requests (3)
+### Pull requests (5)
 
-- [#1155 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1155) — opened 2026-12-31 · draft
-- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft · merge conflict
+- [#1167 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1167) — opened 2027-01-01 · draft
+- [#1164 The window of one show: nothing is locked, and "Use default amounts" is a button](https://github.com/ChadFarrow/boostmebitch/pull/1164) — opened 2027-01-01 · draft
+- [#1163 The second try of streamed shares: an address's own text stops nothing (alpha)](https://github.com/ChadFarrow/boostmebitch/pull/1163) — opened 2027-01-01 · draft
+- [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft
 
-### Issues (3)
+### Issues (2)
 
-- [#1145 The first public record of a listen can lack its session tag on a slow device](https://github.com/ChadFarrow/boostmebitch/issues/1145) — opened 2026-12-30
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
 
@@ -52,7 +53,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
 
-### Branches with no open PR (15)
+### Branches with no open PR (17)
 
 - [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha)
 - [`auto-nostr-choice`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-choice)
@@ -65,8 +66,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [`libre-l3-streaming`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l3-streaming)
 - [`libre-l4-wallet`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l4-wallet)
 - [`libre-l5-remove`](https://github.com/ChadFarrow/boostmebitch/tree/libre-l5-remove)
+- [`other-device-popup`](https://github.com/ChadFarrow/boostmebitch/tree/other-device-popup)
 - [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists)
 - [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page)
+- [`pr-1162-pictures`](https://github.com/ChadFarrow/boostmebitch/tree/pr-1162-pictures)
 - [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch)
 - [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag)
 <!-- AUTO:END -->

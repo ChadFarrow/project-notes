@@ -22,5 +22,7 @@
 
 - **Repo:** [ChadFarrow/project-notes](https://github.com/ChadFarrow/project-notes) · JavaScript
 
-_No open work._
+### Branches with no open PR (1)
+
+- [`repo-tabs`](https://github.com/ChadFarrow/project-notes/tree/repo-tabs)
 <!-- AUTO:END -->

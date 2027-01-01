@@ -27,16 +27,8 @@ Experimental non-custodial Bitcoin Lightning wallet (LDK WASM) for Podcasting 2.
 
 - **Repo:** [ChadFarrow/libre-listener-wallet-monorepo](https://github.com/ChadFarrow/libre-listener-wallet-monorepo) · TypeScript · fork of satsandsteel/libre-listener-wallet-monorepo
 
-### Pull requests (9)
+### Pull requests (1)
 
-- [#100 deps(ldk): lightningdevkit 0.1.0 → 0.1.1-2.0 (LDK 0.1.12), proven cross-version on regtest (stacked on #99)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/100) — opened 2026-11-28
-- [#99 deps(zod): 3.25 → 4.6.7 for GHSA-mrhx-c7xc-m3w5 (stacked on #95)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/99) — opened 2026-11-28
-- [#98 feat(embed): approvalMode "reject" — fail at once instead of opening an approval sheet (stacked on #97)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/98) — opened 2026-11-28
-- [#97 feat(embed): dispose() reports the Drive save result, so a host never wipes unsaved state](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/97) — opened 2026-11-28
-- [#96 fix(drive): refuse an OAuth redirect token whose state this origin did not store (login CSRF)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/96) — opened 2026-11-28
-- [#95 chore(deps): vitest 4 + vite 6 (dev/build tools; audit critical 5 → 0) — stacked on #94](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/95) — opened 2026-11-28
-- [#94 chore(deps): patch + minor updates and in-range audit fixes (audit 65 → 34, prod 10 → 1)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/94) — opened 2026-11-28
-- [#93 feat(servers): User-Agent on gateway and dev-LSP HTTP requests (rule 17)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/93) — opened 2026-11-28
 - [#9 \[Info\] Mobile browser extension feasibility note (not for merge)](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/pull/9) — opened 2026-07-05 · draft
 
 ### Issues (2)
@@ -44,7 +36,15 @@ Experimental non-custodial Bitcoin Lightning wallet (LDK WASM) for Podcasting 2.
 - [#14 move NWC connects to setting page with webLN](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/issues/14) — opened 2026-07-06
 - [#13 clear invoices in extension when paid](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/issues/13) — opened 2026-07-06
 
-### Branches with no open PR (1)
+### Branches with no open PR (9)
 
+- [`chore/server-user-agent`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/chore/server-user-agent)
+- [`deps/ldk-0.1.12`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/deps/ldk-0.1.12)
+- [`deps/patch-minor-2026-11`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/deps/patch-minor-2026-11)
+- [`deps/vitest-4`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/deps/vitest-4)
+- [`deps/zod-4`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/deps/zod-4)
+- [`feat/embed-approval-reject-mode`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/feat/embed-approval-reject-mode)
+- [`feat/embed-dispose-save-result`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/feat/embed-dispose-save-result)
 - [`feat/lsps2-jit-m1`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/feat/lsps2-jit-m1)
+- [`fix/drive-oauth-state`](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/tree/fix/drive-oauth-state)
 <!-- AUTO:END -->
