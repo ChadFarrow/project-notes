@@ -1,6 +1,3 @@
-- [ ] Before merge: #1181 the Live page asks Podcast Index far less often. Everything passed; it is on hold for one line of `CLAUDE.md` that only you approve (it puts the new file in the list of files that get a security review)
-  - [ ] Computer: when the line is OK, remove the label `hold`, press Ready for review and merge it into `ui-batch`. When it is not OK, tell Claude: put the line back
-
 - [ ] In development: #583 check which v4vmusic.com tags mark spam (it already hides feeds like The Board Game Design Lab), so /demu can use those tags to hide feeds as well as its own hide list in `lib/demu-hide-list.ts`
 
 - [ ] After merge: #540 the boost note for a song from a playlist, now in the shared wording (#588) with the stamp (#590). It shipped to main in #633 (2026-11-20). The playlists are on both live sites since 2026-12-02
