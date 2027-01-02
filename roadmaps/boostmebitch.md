@@ -94,6 +94,7 @@ Questions for a design session with Chad.
 
 Milestones, newest first. Older work is in the merged PRs.
 
+- 2027-01-01: the app's own Nostr relay works on boostmebitch.com and boostmebuddy.com too ([#1182](https://github.com/ChadFarrow/boostmebitch/pull/1182)). Podcast posts, and the favorites and settings of signed-in people, also go to relay.boostmebitch.com and are read from there. The privacy page of each site says what it keeps.
 - 2027-01-01, in the UI batch https://github.com/ChadFarrow/boostmebitch/pull/1167: sound on an iPhone never starts muted, because iOS ends an MP3 that does; that stopped each start at a saved place. `npm run ios:start` runs the real app on the simulated iPhone (all sites with the batch; not yet proved on a real iPhone) https://github.com/ChadFarrow/boostmebitch/pull/1178
 - 2027-01-01, on alpha only, in the UI batch https://github.com/ChadFarrow/boostmebitch/pull/1167: "Try all again once" goes on when one receiver fails with an odd error, and an empty wallet keeps the list https://github.com/ChadFarrow/boostmebitch/pull/1163
 - 2027-01-01, in the UI batch (alpha and beta): the channel that names the song of a live show opens again at PLAY and at a return to the app, and the playback log has its times https://github.com/ChadFarrow/boostmebitch/pull/1165

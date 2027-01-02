@@ -1,6 +1,3 @@
-- [ ] Before merge: #1182 the app's own Nostr relay on the main site, beta and Boost Me Buddy. Tests and reviews passed; it is on hold because it changes the public privacy page of both sites
-  - [ ] Computer: read the new words in the PR text. When they are right, remove the label `hold`, press Ready for review and merge it into `main`. When not, tell Claude the words that you want
-
 - [ ] Before merge: #1181 the Live page asks Podcast Index far less often. Everything passed; it is on hold for one line of `CLAUDE.md` that only you approve (it puts the new file in the list of files that get a security review)
   - [ ] Computer: when the line is OK, remove the label `hold`, press Ready for review and merge it into `ui-batch`. When it is not OK, tell Claude: put the line back
 
