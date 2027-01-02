@@ -35,8 +35,10 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - **Repo:** [ChadFarrow/boostmebitch](https://github.com/ChadFarrow/boostmebitch) · JavaScript
 - **Uses:** [boostbox](boostbox.md) (1 PR), [chadf-musicl-playlists](chadf-musicl-playlists.md) (no open work), [stablekraft-app](stablekraft-app.md) (no open work)
 
-### Pull requests (3)
+### Pull requests (5)
 
+- [#1182 The app's own Nostr relay works on the main site, beta and Boost Me Buddy too](https://github.com/ChadFarrow/boostmebitch/pull/1182) — opened 2027-01-02 · draft · checks pending
+- [#1181 Live page: far fewer calls to Podcast Index](https://github.com/ChadFarrow/boostmebitch/pull/1181) — opened 2027-01-02 · draft
 - [#1167 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1167) — opened 2027-01-01 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
 - [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 2026-11-20 · draft · merge conflict
@@ -50,10 +52,11 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 2026-11-08
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 2026-10-02
 
-### Opened elsewhere for this project (2)
+### Opened elsewhere for this project (3)
 
 - [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 2026-12-20
 - [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 2026-12-05
+- [chadf-server](chadf-server.md) — 1 PR · private repo, counts only
 
 ### Branches with no open PR (17)
 
