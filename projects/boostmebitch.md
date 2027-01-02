@@ -37,7 +37,7 @@ V4V podcast/music player. Searches via Podcast Index, plays episodes, sends Ligh
 
 ### Pull requests (5)
 
-- [#1182 The app's own Nostr relay works on the main site, beta and Boost Me Buddy too](https://github.com/ChadFarrow/boostmebitch/pull/1182) — opened 2027-01-02 · draft · checks pending
+- [#1182 The app's own Nostr relay works on the main site, beta and Boost Me Buddy too](https://github.com/ChadFarrow/boostmebitch/pull/1182) — opened 2027-01-02 · draft
 - [#1181 Live page: far fewer calls to Podcast Index](https://github.com/ChadFarrow/boostmebitch/pull/1181) — opened 2027-01-02 · draft
 - [#1167 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1167) — opened 2027-01-01 · draft
 - [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 2026-12-16 · draft
