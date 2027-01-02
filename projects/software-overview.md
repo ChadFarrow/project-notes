@@ -21,7 +21,7 @@
 ## Live status
 
 - **Repo:** [ChadFarrow/software-overview](https://github.com/ChadFarrow/software-overview) · private
-- **Open work:** [1 branch with no PR](https://github.com/ChadFarrow/software-overview/branches)
+- **Open work:** [3 branches with no PR](https://github.com/ChadFarrow/software-overview/branches)
 
 _A private repo: this public note shows counts only, never a title or a branch name._
 <!-- AUTO:END -->

@@ -1,6 +1,6 @@
-# Dashboard — 2027-01-01 19:14 UTC
+# Dashboard — 2027-01-02 00:58 UTC
 
-29 open PRs · 16 open issues · 287 branches with no PR · 53 tracked repos (12 not tracked)
+28 open PRs · 20 open issues · 290 branches with no PR · 53 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -10,17 +10,21 @@
 
 - **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 41 days · private repo, counts only
 
-### Open issues (16)
+### Open issues (20)
 
 **[boostmebitch](projects/boostmebitch.md)**
 
+- [#1176 \[BMB\] Playback bug](https://github.com/ChadFarrow/boostmebitch/issues/1176) — opened 2 hours ago · 1 comment
+- [#1175 \[BMB\] Playback](https://github.com/ChadFarrow/boostmebitch/issues/1175) — opened 2 hours ago · 1 comment
+- [#1172 \[BMB\] Playback on ios](https://github.com/ChadFarrow/boostmebitch/issues/1172) — opened 4 hours ago · 1 comment
+- [#1171 \[BMB\] Cross device sync](https://github.com/ChadFarrow/boostmebitch/issues/1171) — opened 4 hours ago · 1 comment
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 54 days ago · 6 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 3 months ago · 1 comment
 
 **[MSP-2.0](projects/MSP-2.0.md)**
 
-- [#182 Publisher roles: add engineer, studio, songwriter, composer, musician and a custom role](https://github.com/ChadFarrow/MSP-2.0/issues/182) — opened 45 days ago · 1 comment
-- [#179 Podping: offer to send a feed URL with spaces as %20, or keep refusing it?](https://github.com/ChadFarrow/MSP-2.0/issues/179) — opened 56 days ago
+- [#182 Publisher roles: add engineer, studio, songwriter, composer, musician and a custom role](https://github.com/ChadFarrow/MSP-2.0/issues/182) — opened 46 days ago · 1 comment
+- [#179 Podping: offer to send a feed URL with spaces as %20, or keep refusing it?](https://github.com/ChadFarrow/MSP-2.0/issues/179) — opened 57 days ago
 - [#21 Make feed layout match the DeMu template.](https://github.com/ChadFarrow/MSP-2.0/issues/21) — opened 11 months ago
 - [#13 Support \<podcast:category\> - RFC](https://github.com/ChadFarrow/MSP-2.0/issues/13) — opened 11 months ago · by Kolomona
 
@@ -30,8 +34,8 @@
 
 **[libre-listener-wallet-monorepo](projects/libre-listener-wallet-monorepo.md)**
 
-- [#14 move NWC connects to setting page with webLN](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/issues/14) — opened 5 months ago
-- [#13 clear invoices in extension when paid](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/issues/13) — opened 5 months ago
+- [#14 move NWC connects to setting page with webLN](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/issues/14) — opened 6 months ago
+- [#13 clear invoices in extension when paid](https://github.com/ChadFarrow/libre-listener-wallet-monorepo/issues/13) — opened 6 months ago
 
 **[RSS-music-site-template](projects/RSS-music-site-template.md)**
 
@@ -95,16 +99,16 @@
 
 #### [boostmebitch](projects/boostmebitch.md)
 
-4 PRs · 2 issues · 16 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
+3 PRs · 6 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
 
-- PR [#1169 PICK UP starts the sound at the place, and the question is a pop-up in the middle](https://github.com/ChadFarrow/boostmebitch/pull/1169) — opened 35 minutes ago · draft
-- PR [#1167 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1167) — opened 2 hours ago · draft
+- PR [#1167 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1167) — opened 7 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 16 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 42 days ago · draft · merge conflict
-- Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 11 days ago
-- Opened elsewhere: [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 26 days ago
+- Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 12 days ago
+- Opened elsewhere: [PC20-Nostr #55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — PR · opened 27 days ago
 - Branch [`beta`](https://github.com/ChadFarrow/boostmebitch/tree/beta) — no PR
 - Branch [`alpha`](https://github.com/ChadFarrow/boostmebitch/tree/alpha) — no PR
+- Branch [`iphone-muted-picture`](https://github.com/ChadFarrow/boostmebitch/tree/iphone-muted-picture) — no PR
 - Branch [`pr-1162-pictures`](https://github.com/ChadFarrow/boostmebitch/tree/pr-1162-pictures) — no PR
 - Branch [`auto-nostr-page-trial`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-page-trial) — no PR
 - Branch [`auto-nostr-choice`](https://github.com/ChadFarrow/boostmebitch/tree/auto-nostr-choice) — no PR
@@ -112,8 +116,7 @@
 - Branch [`playlists`](https://github.com/ChadFarrow/boostmebitch/tree/playlists) — no PR
 - Branch [`playlists-directory-page`](https://github.com/ChadFarrow/boostmebitch/tree/playlists-directory-page) — no PR
 - Branch [`preview/demu-no-podhome-epoch`](https://github.com/ChadFarrow/boostmebitch/tree/preview/demu-no-podhome-epoch) — no PR
-- Branch [`spark-retired-tag`](https://github.com/ChadFarrow/boostmebitch/tree/spark-retired-tag) — no PR
-- [6 more branches with no PR](projects/boostmebitch.md)
+- [7 more branches with no PR](projects/boostmebitch.md)
 
 #### [stablekraft-app](projects/stablekraft-app.md)
 
@@ -136,8 +139,8 @@
 
 - PR [#216 Preliminary person feeds (namespace #800), do not merge](https://github.com/ChadFarrow/MSP-2.0/pull/216) — opened 20 days ago · draft · merge conflict
 - PR [#254 Add your songs: all the music of an artist, from the files on their computer, hidden at /add](https://github.com/ChadFarrow/MSP-2.0/pull/254) — opened 10 days ago · draft
-- PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 10 days ago · draft · merge conflict
-- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 10 days ago · draft · merge conflict
+- PR [#253 First release setup for new artists, hidden at /start](https://github.com/ChadFarrow/MSP-2.0/pull/253) — opened 11 days ago · draft · merge conflict
+- PR [#251 Add a public API that builds album and artist feeds from JSON (/api/v1, beta)](https://github.com/ChadFarrow/MSP-2.0/pull/251) — opened 11 days ago · draft · merge conflict
 - PR [#206 Move guide: hidden /move page for moving a release to MSP (not live)](https://github.com/ChadFarrow/MSP-2.0/pull/206) — opened 26 days ago · draft · merge conflict
 - PR [#177 Add MSP Studio, a WordPress plugin built from this repo](https://github.com/ChadFarrow/MSP-2.0/pull/177) — opened 59 days ago · draft · merge conflict
 - Branch [`drop-songs-preview`](https://github.com/ChadFarrow/MSP-2.0/tree/drop-songs-preview) — no PR
@@ -168,8 +171,8 @@
 
 2 PRs · 1 issue · uses [stablekraft-app](projects/stablekraft-app.md) (no open work)
 
-- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 11 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
-- PR [#55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 26 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
+- PR [#64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — opened 12 days ago · draft · merge conflict · for [boostmebitch](projects/boostmebitch.md)
+- PR [#55 Up Next queue (draft): one private list per app, and a small add note from other apps](https://github.com/ChadFarrow/PC20-Nostr/pull/55) — opened 27 days ago · draft · for [boostmebitch](projects/boostmebitch.md)
 
 ### Podcasting 2.0 reference
 
@@ -207,13 +210,13 @@
 
 ### Uncategorized
 
-#### [software-overview](projects/software-overview.md)
-
-[1 branch with no PR](https://github.com/ChadFarrow/software-overview/branches) · private repo, counts only
-
 #### [vibe-kit](projects/vibe-kit.md)
 
-[1 PR](https://github.com/ChadFarrow/vibe-kit/pulls) (1 draft) · private repo, counts only
+[1 PR](https://github.com/ChadFarrow/vibe-kit/pulls) (1 with checks pending) · private repo, counts only
+
+#### [software-overview](projects/software-overview.md)
+
+[3 branches with no PR](https://github.com/ChadFarrow/software-overview/branches) · private repo, counts only
 
 #### [C3](projects/C3.md)
 
@@ -223,7 +226,7 @@
 
 1 PR
 
-- PR [#3 Bump hzrd149/nsite-gateway from \`ef34889\` to \`41d8735\`](https://github.com/ChadFarrow/msp-nsite-gateway/pull/3) — opened 2 hours ago · by dependabot
+- PR [#3 Bump hzrd149/nsite-gateway from \`ef34889\` to \`41d8735\`](https://github.com/ChadFarrow/msp-nsite-gateway/pull/3) — opened 8 hours ago · by dependabot
 
 #### [chadf-server](projects/chadf-server.md)
 
