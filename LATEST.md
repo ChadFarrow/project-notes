@@ -1,6 +1,6 @@
-# Dashboard — 2027-01-02 03:09 UTC
+# Dashboard — 2027-01-02 10:57 UTC
 
-28 open PRs · 20 open issues · 291 branches with no PR · 53 tracked repos (12 not tracked)
+29 open PRs · 20 open issues · 291 branches with no PR · 53 tracked repos (12 not tracked)
 
 [Project index](INDEX.md) · [Dashboard history](audits/README.md)
 
@@ -8,16 +8,16 @@
 
 ### Ready to merge — idle 7+ days (1)
 
-- **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 41 days · private repo, counts only
+- **small-group-scoop** [1 PR](https://github.com/ChadFarrow/small-group-scoop/pulls) — idle 42 days · private repo, counts only
 
 ### Open issues (20)
 
 **[boostmebitch](projects/boostmebitch.md)**
 
-- [#1176 \[BMB\] Playback bug](https://github.com/ChadFarrow/boostmebitch/issues/1176) — opened 4 hours ago · 1 comment
-- [#1175 \[BMB\] Playback](https://github.com/ChadFarrow/boostmebitch/issues/1175) — opened 4 hours ago · 1 comment
-- [#1172 \[BMB\] Playback on ios](https://github.com/ChadFarrow/boostmebitch/issues/1172) — opened 6 hours ago · 1 comment
-- [#1171 \[BMB\] Cross device sync](https://github.com/ChadFarrow/boostmebitch/issues/1171) — opened 6 hours ago · 1 comment
+- [#1176 \[BMB\] Playback bug](https://github.com/ChadFarrow/boostmebitch/issues/1176) — opened 12 hours ago · 1 comment
+- [#1175 \[BMB\] Playback](https://github.com/ChadFarrow/boostmebitch/issues/1175) — opened 12 hours ago · 1 comment
+- [#1172 \[BMB\] Playback on ios](https://github.com/ChadFarrow/boostmebitch/issues/1172) — opened 14 hours ago · 1 comment
+- [#1171 \[BMB\] Cross device sync](https://github.com/ChadFarrow/boostmebitch/issues/1171) — opened 14 hours ago · 1 comment
 - [#523 Sync the Up Next queue through Nostr, so another app (OnlyBoosts) can add to it](https://github.com/ChadFarrow/boostmebitch/issues/523) — opened 55 days ago · 6 comments
 - [#471 Look into syncing ✓ PLAYED (and maybe resume positions) across devices via Nostr](https://github.com/ChadFarrow/boostmebitch/issues/471) — opened 3 months ago · 1 comment
 
@@ -101,7 +101,7 @@
 
 3 PRs · 6 issues · 17 branches with no PR · uses [boostbox](projects/boostbox.md) (1 PR), [chadf-musicl-playlists](projects/chadf-musicl-playlists.md) (no open work), [stablekraft-app](projects/stablekraft-app.md) (no open work)
 
-- PR [#1167 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1167) — opened 10 hours ago · draft
+- PR [#1167 UI batch: changes for Chad to test](https://github.com/ChadFarrow/boostmebitch/pull/1167) — opened 17 hours ago · draft
 - PR [#947 feat(community): collect other apps' playlists from lists, pointers and podpings (plan PR 6, parked)](https://github.com/ChadFarrow/boostmebitch/pull/947) — opened 16 days ago · draft
 - PR [#629 iOS test build: Capacitor shell for Boost Me Buddy](https://github.com/ChadFarrow/boostmebitch/pull/629) — opened 42 days ago · draft · merge conflict
 - Opened elsewhere: [PC20-Nostr #64 Draft: podcast clips on Nostr, kind 35333](https://github.com/ChadFarrow/PC20-Nostr/pull/64) — PR · opened 12 days ago
@@ -128,12 +128,6 @@
 
 ### Music publishing
 
-#### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
-
-1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (6 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
-
-- Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
-
 #### [MSP-2.0](projects/MSP-2.0.md)
 
 6 PRs · 4 issues · 7 branches with no PR · uses [msp-podping-service](projects/msp-podping-service.md) (no open work) · used by [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md) · watches [InTheMorning/musicindex-studio](https://github.com/InTheMorning/musicindex-studio) (no open work)
@@ -151,6 +145,12 @@
 - Branch [`docs/host-connect-plan`](https://github.com/ChadFarrow/MSP-2.0/tree/docs/host-connect-plan) — no PR
 - Branch [`feat/move-tour`](https://github.com/ChadFarrow/MSP-2.0/tree/feat/move-tour) — no PR
 - Branch [`new-onboarding-v2`](https://github.com/ChadFarrow/MSP-2.0/tree/new-onboarding-v2) — no PR
+
+#### [MSP-2.0-Desktop-App](projects/MSP-2.0-Desktop-App.md)
+
+1 branch with no PR · uses [MSP-2.0](projects/MSP-2.0.md) (6 PRs, 4 issues), [msp-podping-service](projects/msp-podping-service.md) (no open work)
+
+- Branch [`claude/skip-duplicate-test-runs`](https://github.com/ChadFarrow/MSP-2.0-Desktop-App/tree/claude/skip-duplicate-test-runs) — no PR
 
 #### [RSS-music-site-template](projects/RSS-music-site-template.md)
 
@@ -211,13 +211,17 @@
 
 ### Uncategorized
 
+#### [chadf-server](projects/chadf-server.md)
+
+[2 PRs](https://github.com/ChadFarrow/chadf-server/pulls) (2 drafts) · [3 issues](https://github.com/ChadFarrow/chadf-server/issues) · private repo, counts only
+
+#### [small-group-scoop](projects/small-group-scoop.md)
+
+[10 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) (9 merge conflicts) · private repo, counts only · watches [SpencerPearson/small-group-scoop](https://github.com/SpencerPearson/small-group-scoop) (private · 2 PRs, 6 issues · 4 opened by you)
+
 #### [software-overview](projects/software-overview.md)
 
 [4 branches with no PR](https://github.com/ChadFarrow/software-overview/branches) · private repo, counts only
-
-#### [chadf-server](projects/chadf-server.md)
-
-[1 PR](https://github.com/ChadFarrow/chadf-server/pulls) (1 draft) · [3 issues](https://github.com/ChadFarrow/chadf-server/issues) · private repo, counts only
 
 #### [C3](projects/C3.md)
 
@@ -227,7 +231,7 @@
 
 1 PR
 
-- PR [#3 Bump hzrd149/nsite-gateway from \`ef34889\` to \`41d8735\`](https://github.com/ChadFarrow/msp-nsite-gateway/pull/3) — opened 10 hours ago · by dependabot
+- PR [#3 Bump hzrd149/nsite-gateway from \`ef34889\` to \`41d8735\`](https://github.com/ChadFarrow/msp-nsite-gateway/pull/3) — opened 18 hours ago · by dependabot
 
 #### [zap-tag](projects/zap-tag.md)
 
@@ -283,10 +287,6 @@
 #### [onlyboosts-security-2026-12](projects/onlyboosts-security-2026-12.md)
 
 [1 issue](https://github.com/ChadFarrow/onlyboosts-security-2026-12/issues) · private repo, counts only
-
-#### [small-group-scoop](projects/small-group-scoop.md)
-
-[10 PRs](https://github.com/ChadFarrow/small-group-scoop/pulls) (9 merge conflicts) · private repo, counts only · watches [SpencerPearson/small-group-scoop](https://github.com/SpencerPearson/small-group-scoop) (private · 2 PRs, 6 issues · 4 opened by you)
 
 #### [docs-api](projects/docs-api.md)
 
